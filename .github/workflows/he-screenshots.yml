@@ -1,0 +1,76 @@
+name: Hebrew screenshots (fork only)
+
+on:
+  push:
+    branches: [ "preview/he-screenshots" ]
+
+permissions:
+  contents: read
+
+jobs:
+  shots:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      PLAID_CLIENT_ID: foo
+      PLAID_SECRET: bar
+      DATABASE_URL: postgres://postgres:postgres@localhost:5432/sure_development # pipelock:ignore
+      REDIS_URL: redis://localhost:6379
+      RAILS_ENV: development
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+        ports:
+          - 5432:5432
+        options: --health-cmd="pg_isready" --health-interval=10s --health-timeout=5s --health-retries=3
+      redis:
+        image: redis
+        ports:
+          - 6379:6379
+        options: --health-cmd="redis-cli ping" --health-interval=10s --health-timeout=5s --health-retries=3
+    steps:
+      - name: Install packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install --no-install-recommends -y google-chrome-stable curl libvips postgresql-client libpq-dev fonts-noto-core
+          sudo rm -f /usr/bin/chromedriver
+      - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5.0.1
+        with:
+          persist-credentials: false
+      - uses: ruby/setup-ruby@f9c4492e86def3e644ab32a0ef185eda5b0c20d0 # v1.342.0
+        with:
+          ruby-version: .ruby-version
+          bundler-cache: true
+      - name: Database and demo data
+        run: |
+          bin/rails db:create
+          bin/rails db:schema:load db:seed
+          SEED=1 bin/rails demo_data:default
+      - name: Start app
+        run: |
+          bin/rails tailwindcss:build
+          nohup bundle exec sidekiq > tmp/sidekiq.log 2>&1 &
+          nohup bin/rails server -p 3000 > tmp/server.log 2>&1 &
+          for i in $(seq 1 60); do curl -sf -o /dev/null http://localhost:3000/sessions/new && break; sleep 3; done
+          bin/rails runner 'Family.find_each(&:sync_later)'
+          sleep 120
+      - name: Switch demo users to Hebrew
+        run: |
+          bin/rails runner 'User.update_all(locale: "he"); Family.update_all(locale: "he")
+            fam = User.find_by!(email: "user@example.com").family
+            ids = %w[Depository Investment CreditCard Loan].to_h { |t| [ t.underscore, fam.accounts.visible.find_by(accountable_type: t)&.id ] }.compact
+            File.write("tmp/he-ids.json", ids.to_json)'
+      - name: Capture screens
+        run: bundle exec ruby script/preview/he_screenshots.rb
+      - name: Server errors
+        if: always()
+        run: grep -nE "Completed 5[0-9][0-9]|Error \(|translation missing" tmp/server.log log/development.log | head -60 || true
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        if: always()
+        with:
+          name: he-shots
+          path: tmp/he-shots
+          retention-days: 7
