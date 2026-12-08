@@ -175,7 +175,8 @@ module LanguagesHelper
     "hu",   # Hungarian
     "vi",   # Vietnamese
     "uk",   # Ukrainian
-    "id"    # Indonesian
+    "id",   # Indonesian
+    "he"    # Hebrew
   ].freeze
 
   COUNTRY_MAPPING = {
