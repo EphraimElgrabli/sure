@@ -1,0 +1,128 @@
+---
+he:
+  providers:
+    akahu:
+      name: Akahu
+      description: חיבור חשבונות בנק מניו זילנד דרך Akahu
+  family:
+    akahu:
+      create_akahu_item:
+        default_name: חיבור Akahu
+  akahu_account:
+    fallback: חשבון Akahu
+  akahu_entry:
+    notes:
+      reference: אסמכתה
+      particulars: פרטים
+      code: קוד
+      other_account: חשבון נגדי
+  akahu_item:
+    errors:
+      account_processing_failed: לא ניתן היה לסנכרן את חשבון Akahu
+      account_sync_schedule_failed: לא ניתן היה לתזמן את הסנכרון של חשבון Akahu
+      pending_transactions_failed: לא ניתן היה לאחזר את התנועות הממתינות מ-Akahu
+      transactions_failed: לא ניתן היה לאחזר את התנועות מ-Akahu
+      sync_failed: לא ניתן היה לסנכרן את החיבור ל-Akahu
+    sync_status:
+      no_accounts: לא נמצאו חשבונות
+      all_synced:
+        one: חשבון אחד סונכרן
+        other: "%{count} חשבונות סונכרנו"
+      partial: "סונכרנו: %{linked}, דורשים הגדרה: %{unlinked}"
+    institution_summary:
+      none: אין מוסדות פיננסיים מחוברים
+      one: מוסד פיננסי אחד
+      count:
+        one: מוסד פיננסי אחד
+        other: "%{count} מוסדות פיננסיים"
+  akahu_items:
+    provider_panel:
+      default_connection_name: חיבור Akahu
+      add_connection: הוספת חיבור Akahu
+      update_connection: עדכון החיבור
+      connection_name_label: שם החיבור
+      connection_name_placeholder: Akahu ראשי
+      app_token_label: טוקן אפליקציה
+      app_token_placeholder: יש להדביק את טוקן האפליקציה של Akahu
+      keep_app_token_placeholder: יש להשאיר ריק כדי לשמור את טוקן האפליקציה הקיים
+      user_token_label: טוקן משתמש
+      user_token_placeholder: יש להדביק את טוקן המשתמש של Akahu
+      keep_user_token_placeholder: יש להשאיר ריק כדי לשמור את טוקן המשתמש הקיים
+      setup_accounts: הגדרת חשבונות
+      syncing: מתבצע סנכרון...
+      sync: סנכרון
+      disconnect: ניתוק
+      disconnect_confirm: "לנתק את %{name}?"
+    create:
+      success: החיבור ל-Akahu נשמר.
+    update:
+      success: החיבור ל-Akahu עודכן.
+    destroy:
+      success: החיבור ל-Akahu תוזמן למחיקה.
+      unlink_failed: לא ניתן היה לנתק את החיבור ל-Akahu
+    select_accounts:
+      title: חיבור חשבונות Akahu
+      description: יש לבחור אילו חשבונות Akahu להוסיף.
+      no_accounts_found: לא נמצאו חשבונות Akahu שאינם מחוברים.
+      no_credentials_configured: יש להגדיר קודם את Akahu בהגדרות הספקים.
+      cancel: ביטול
+      link_accounts: חיבור חשבונות
+    link_accounts:
+      success:
+        one: חשבון Akahu אחד חובר.
+        other: "%{count} חשבונות Akahu חוברו."
+      no_accounts_selected: נא לבחור לפחות חשבון אחד.
+      no_credentials_configured: יש להגדיר קודם את Akahu בהגדרות הספקים.
+      unsupported_account_type: Akahu לא תומכת בסוג החשבון הזה.
+      link_failed: לא חובר אף חשבון.
+    select_existing_account:
+      title: "חיבור חשבון Akahu לחשבון %{account_name}"
+      description: יש לבחור חשבון Akahu שאינו מחובר, כדי לחבר אותו לחשבון הזה.
+      no_accounts_found: לא נמצאו חשבונות Akahu שאינם מחוברים.
+      no_credentials_configured: יש להגדיר קודם את Akahu בהגדרות הספקים.
+      account_already_linked: החשבון הזה כבר מחובר לספק.
+      cancel: ביטול
+      link_account: חיבור חשבון
+    link_existing_account:
+      success: "חשבון Akahu חובר לחשבון %{account_name}."
+      account_already_linked: החשבון הזה כבר מחובר לספק.
+      akahu_account_already_linked: חשבון ה-Akahu הזה כבר מחובר.
+    setup_accounts:
+      title: הגדרת חשבונות Akahu
+      subtitle: יש לבחור איך כל חשבון Akahu יופיע ב-Sure.
+      no_credentials: יש להגדיר קודם את פרטי הגישה של Akahu.
+      api_error: לא ניתן היה לאחזר את חשבונות Akahu.
+      fetch_failed: לא ניתן היה לאחזר את החשבונות
+      no_accounts_to_setup: אין חשבונות להגדרה
+      all_accounts_linked: כל חשבונות Akahu כבר מחוברים.
+      choose_account_type: בחירת סוג חשבון
+      choose_account_type_description: אפשר לדלג על חשבונות שלא רוצים לעקוב אחריהם.
+      account_type_label: סוג חשבון
+      account_types:
+        skip: דילוג
+        depository: מזומן
+        credit_card: כרטיס אשראי
+        investment: השקעה
+        loan: הלוואה
+      create_accounts: יצירת חשבונות
+      cancel: ביטול
+    complete_account_setup:
+      success:
+        one: נוצר חשבון Akahu אחד.
+        other: "נוצרו %{count} חשבונות Akahu."
+      all_skipped: לא נוצרו חשבונות Akahu.
+      no_accounts: לא נבחרו חשבונות Akahu.
+      creation_failed: לא ניתן היה ליצור את חשבונות Akahu.
+    akahu_item:
+      deletion_in_progress: מתבצעת מחיקה
+      syncing: מתבצע סנכרון
+      error: שגיאה
+      status: "סנכרון אחרון לפני %{timestamp}"
+      status_with_summary: "סנכרון אחרון לפני %{timestamp} · %{summary}"
+      status_never: טרם בוצע סנכרון
+      delete: מחיקה
+      setup_needed: נדרשת הגדרת חשבון
+      setup_description: "%{linked} מתוך %{total} חשבונות מחוברים."
+      setup_action: הגדרת חשבונות
+      no_accounts_title: עדיין לא יובאו חשבונות
+      no_accounts_description: יש לאחזר את חשבונות Akahu ולבחור אילו מהם לחבר.

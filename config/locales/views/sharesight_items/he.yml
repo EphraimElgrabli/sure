@@ -1,0 +1,156 @@
+---
+he:
+  providers:
+    sharesight:
+      name: Sharesight
+      connection_description: חיבור תיקי ההשקעות שלך ב-Sharesight דרך ה-API של Sharesight
+      institution_name: Sharesight
+  sharesight_accounts:
+    settings_fields:
+      title: מזומן ודיבידנדים ב-Sharesight
+      description: כאן קובעים היכן נמצאים המזומן והדיבידנדים של התיק, כדי ש-Sure לא תספור אותם פעמיים.
+      cash_mode: מזומן
+      cash_modes:
+        broker: מוחזק אצל הברוקר
+        settlement: נסלק דרך חשבון אחר
+        untracked: ללא מעקב (מניות בלבד)
+      cash_mode_help: >-
+        כשהסליקה היא דרך חשבון אחר, או כשאין מעקב אחר המזומן, בחשבון הזה מוצגות מניות בלבד. המזומן של כל פעולת מסחר
+        מקוזז באמצעות העברה, שמקושרת לחשבון שדרכו הוא נסלק.
+      settlement_account: חשבון סליקה
+      settlement_starts_on: נסלק שם החל מתאריך
+      settlement_window_days: כמה ימים עשויים לעבור עד שהתנועה תופיע בבנק
+      settlement_help: >-
+        כל קנייה ומכירה, וכל דיבידנד שמשולם לשם, מותאמים לפי סכום לתנועה באותו חשבון ומקושרים כהעברה.
+        בחשבון ידני התנועה נרשמת אוטומטית. לפני תאריך ההתחלה, המזומן הוחזק אצל הברוקר.
+      choose_account: בחירת חשבון
+      no_account: ללא
+      funding_account: חשבון מימון
+      funding_match_terms: טקסט בתנועות המימון
+      funding_match_terms_placeholder: CMC Share Transfer, CMC Markets
+      funding_help: >-
+        הפקדות ומשיכות בחשבון המימון, שהשם או ההערות שלהן מכילים אחד מהביטויים האלה (מופרדים בפסיקים),
+        משתקפות כאן ומקושרות כהעברות.
+      cash_anchor_amount: מזומן אצל הברוקר
+      cash_anchor_on: "נכון לתאריך"
+      cash_anchor_help: >-
+        עבור מזומן ש-Sharesight לא רואה: היתרה בתאריך הזה, ועליה מצטבר כל מה שנרשם כאן מאז.
+        כדאי לעדכן אותה בכל פעם שבודקים אצל הברוקר.
+      dividend_mode: דיבידנדים וחלוקות
+      dividend_modes:
+        with_cash: היכן שנמצא המזומן
+        other_account: משולמים לחשבון אחר
+        skip: ללא ייבוא (מוצגים דרך חיבור אחר)
+      dividend_mode_help: >-
+        דיבידנדים שמועברים אל מחוץ לחשבון עדיין נספרים כאן כהכנסה, ואז מקושרים להפקדה בחשבון שאליו שולמו.
+      dividend_account: משולמים לחשבון
+      sync_start_date: ייבוא פעילות החל מתאריך
+      sync_start_date_help: פעולות מסחר ודיבידנדים ישנים יותר לא ייכללו, ואלה שכבר יובאו יוסרו.
+    errors:
+      settlement_account_missing: יש לבחור את החשבון שדרכו התיק נסלק.
+      dividend_account_missing: יש לבחור את החשבון שאליו משולמים הדיבידנדים.
+      cash_anchor_incomplete: יש להזין גם את סכום המזומן אצל הברוקר וגם את התאריך שבו הוא נבדק.
+      invalid_date:
+        settlement_starts_on: תאריך תחילת הסליקה בחשבון אינו תקין.
+        cash_anchor_on: התאריך שבו נבדק המזומן אצל הברוקר אינו תקין.
+        sync_start_date: התאריך שממנו לייבא פעילות אינו תקין.
+      account_not_in_family: "החשבון %{name} אינו אחד מהחשבונות שלך."
+      account_is_portfolio: "החשבון %{name} הוא החשבון של התיק הזה עצמו."
+    notices:
+      unsettled_debit: "בחשבון %{account} עדיין אין חיוב של %{amount} עבור %{description} מתאריך %{date}."
+      unsettled_credit: "בחשבון %{account} עדיין אין זיכוי של %{amount} עבור %{description} מתאריך %{date}."
+      units_drift: "%{account}: כמות היחידות של %{ticker} ב-Sharesight היא %{held}, אבל פעולות המסחר מסתכמות ב-%{traded}."
+  sharesight_items:
+    defaults:
+      name: Sharesight
+      portfolio_name: תיק Sharesight %{id}
+    sharesight_item:
+      deletion_in_progress: מתבצעת מחיקה
+      syncing: מתבצע סנכרון
+      requires_update: פרטי הגישה ל-API דורשים טיפול
+      error: שגיאה
+      synced: סנכרון אחרון לפני %{time}. %{summary}.
+      never_synced: טרם בוצע סנכרון.
+      setup_accounts: הגדרת תיקים
+      delete: מחיקה
+      accounts_need_setup: יש תיקים שדורשים הגדרה
+      accounts_need_setup_description: יש לחבר את התיקים שלך ב-Sharesight לחשבונות ב-Sure.
+      no_accounts_discovered: עדיין לא אותרו תיקים ב-Sharesight.
+      no_accounts_discovered_description: לאחר שמירת פרטי הגישה ל-API, יש להריץ סנכרון כדי לאתר את התיקים שלך.
+    setup_accounts:
+      page_title: הגדרת תיקי Sharesight
+      dialog_title: הגדרת התיקים שלך ב-Sharesight
+      subtitle: חיבור התיקים שלך ב-Sharesight לחשבונות השקעות.
+      info_box:
+        title: ייבוא דרך ה-API של Sharesight
+        items:
+          item_1: אחזקות נוכחיות כולל מחירים וכמויות, ושווי התיק
+          item_2: קניות, מכירות, יתרות פתיחה, החזרי הון ודיבידנדים, כולל דיבידנדים שהושקעו מחדש
+          item_3: הפקדות, משיכות, ריבית ועמלות מכל חשבון מזומנים ב-Sharesight
+      status:
+        fetching_accounts: אחזור תיקים מ-Sharesight...
+        no_accounts_found_title: לא נמצאו תיקים.
+        no_accounts_found_description: Sure לא מצאה תיקים ב-Sharesight. יש לוודא שפרטי הגישה ל-API תקינים.
+      available_accounts:
+        title: תיקים זמינים
+        account_type_investment: השקעה
+        account_summary: "%{account_type} • יתרה: %{balance}"
+        account_id: "מזהה תיק: %{account_id}"
+      link_existing:
+        description: אפשר גם לחבר תיק שאותר לחשבון השקעות ידני קיים.
+        manual_account_option: "%{name} (%{balance})"
+        select_prompt: בחירת חשבון...
+      linked_accounts:
+        title: כבר מחוברים
+        linked_to_html: "מחובר אל: %{account}"
+      buttons:
+        refresh: רענון
+        cancel: ביטול
+        back_to_settings: חזרה להגדרות
+        create_selected_accounts: יצירת החשבונות שנבחרו
+        link: חיבור
+        done: סיום
+    sync:
+      status:
+        checking_credentials: בדיקת פרטי הגישה ל-Sharesight...
+        importing_portfolios: ייבוא תיקים מ-Sharesight...
+        checking_configuration: בדיקת הגדרות התיקים...
+        accounts_need_setup:
+          one: תיק Sharesight אחד דורש הגדרה...
+          other: "%{count} תיקי Sharesight דורשים הגדרה..."
+        processing_activity: עיבוד אחזקות ופעילות...
+        calculating_balances: חישוב יתרות...
+    sync_status:
+      no_accounts: עדיין לא אותרו תיקים ב-Sharesight
+      all_linked:
+        one: תיק אחד מחובר
+        other: "%{count} תיקים מחוברים"
+      partial: "מחוברים: %{linked}, דורשים הגדרה: %{unlinked}"
+    select_existing_account:
+      title: חיבור תיק Sharesight
+      no_accounts_available: עדיין אין תיקי Sharesight פנויים לחיבור.
+      run_sync_hint: "לאחר שמירת פרטי הגישה ל-API, יש להריץ סנכרון מתוך הגדרות ← ספקים."
+      wait_for_sync: יש להמתין לסיום הסנכרון שמאתר את התיקים.
+      balance: יתרה
+      link: חיבור
+      cancel: ביטול
+    create:
+      success: Sharesight הוגדרה בהצלחה.
+    update:
+      success: ההגדרות של Sharesight עודכנו בהצלחה.
+    destroy:
+      success: החיבור ל-Sharesight תוזמן למחיקה.
+    select_accounts:
+      not_configured: Sharesight לא הוגדרה.
+    link_existing_account:
+      not_found: החשבון או תיק Sharesight לא נמצאו.
+      only_manual_investment: אפשר לחבר ל-Sharesight רק חשבונות השקעות ידניים.
+      already_linked: תיק ה-Sharesight הזה כבר מחובר.
+      success: החיבור לתיק Sharesight בוצע בהצלחה.
+      failed: חיבור תיק Sharesight נכשל.
+    complete_account_setup:
+      success:
+        one: חשבון Sharesight אחד נוצר בהצלחה.
+        other: "%{count} חשבונות Sharesight נוצרו בהצלחה."
+      none_selected: לא נבחרו תיקים.
+      none_created: לא נוצרו חשבונות.

@@ -1,0 +1,117 @@
+---
+he:
+  providers:
+    up:
+      name: Up
+      description: חיבור חשבונות בבנק האוסטרלי Up באמצעות טוקן גישה אישי
+  family:
+    up:
+      create_up_item:
+        default_name: חיבור Up
+  up_account:
+    fallback: חשבון Up
+  up_item:
+    errors:
+      account_processing_failed: לא ניתן היה לסנכרן את חשבון Up
+      account_sync_schedule_failed: לא ניתן היה לתזמן את הסנכרון של חשבון Up
+      transactions_failed: לא ניתן היה לאחזר את התנועות מ-Up
+      sync_failed: לא ניתן היה לסנכרן את החיבור ל-Up
+    sync_status:
+      no_accounts: לא נמצאו חשבונות
+      all_synced:
+        one: חשבון אחד סונכרן
+        other: "%{count} חשבונות סונכרנו"
+      partial: "סונכרנו: %{linked}, דורשים הגדרה: %{unlinked}"
+    institution_summary:
+      none: אין מוסדות פיננסיים מחוברים
+      one: מוסד פיננסי אחד
+      count:
+        one: מוסד פיננסי אחד
+        other: "%{count} מוסדות פיננסיים"
+  up_items:
+    provider_panel:
+      default_connection_name: חיבור Up
+      add_connection: הוספת חיבור Up
+      update_connection: עדכון החיבור
+      connection_name_label: שם החיבור
+      connection_name_placeholder: Up ראשי
+      access_token_label: טוקן גישה אישי
+      access_token_placeholder: יש להדביק את טוקן הגישה האישי של Up
+      keep_access_token_placeholder: יש להשאיר ריק כדי לשמור את הטוקן הקיים
+      setup_accounts: הגדרת חשבונות
+      syncing: מתבצע סנכרון...
+      sync: סנכרון
+      disconnect: ניתוק
+      disconnect_confirm: "לנתק את %{name}?"
+    create:
+      success: החיבור ל-Up נשמר.
+    update:
+      success: החיבור ל-Up עודכן.
+    destroy:
+      success: החיבור ל-Up תוזמן למחיקה.
+      unlink_failed: לא ניתן היה לנתק את החיבור ל-Up
+    select_accounts:
+      title: חיבור חשבונות Up
+      description: יש לבחור אילו חשבונות Up להוסיף.
+      no_accounts_found: לא נמצאו חשבונות Up שאינם מחוברים.
+      no_credentials_configured: יש להגדיר קודם את Up בהגדרות הספקים.
+      cancel: ביטול
+      link_accounts: חיבור חשבונות
+    link_accounts:
+      success:
+        one: חשבון Up אחד חובר.
+        other: "%{count} חשבונות Up חוברו."
+      no_accounts_selected: נא לבחור לפחות חשבון אחד.
+      no_credentials_configured: יש להגדיר קודם את Up בהגדרות הספקים.
+      unsupported_account_type: Up לא תומכת בסוג החשבון הזה.
+      link_failed: לא חובר אף חשבון.
+    select_existing_account:
+      title: "חיבור חשבון Up לחשבון %{account_name}"
+      description: יש לבחור חשבון Up שאינו מחובר, כדי לחבר אותו לחשבון הזה.
+      no_accounts_found: לא נמצאו חשבונות Up שאינם מחוברים.
+      no_credentials_configured: יש להגדיר קודם את Up בהגדרות הספקים.
+      account_already_linked: החשבון הזה כבר מחובר לספק.
+      cancel: ביטול
+      link_account: חיבור חשבון
+    link_existing_account:
+      success: "חשבון Up חובר לחשבון %{account_name}."
+      account_already_linked: החשבון הזה כבר מחובר לספק.
+      up_account_already_linked: חשבון ה-Up הזה כבר מחובר.
+      no_account_selected: יש לבחור חשבון Up לחיבור.
+    setup_accounts:
+      title: חיבור חשבונות Up
+      subtitle: יש לבחור איך כל חשבון Up יופיע ב-Sure.
+      no_credentials: יש להגדיר קודם את פרטי הגישה של Up.
+      api_error: לא ניתן היה לאחזר את חשבונות Up.
+      fetch_failed: לא ניתן היה לאחזר את החשבונות
+      no_accounts_to_setup: אין חשבונות להגדרה
+      all_accounts_linked: כל חשבונות Up כבר מחוברים.
+      choose_account_type: בחירת סוג חשבון
+      choose_account_type_description: אפשר לדלג על חשבונות שלא רוצים לעקוב אחריהם.
+      account_type_label: סוג חשבון
+      account_types:
+        skip: דילוג
+        depository: מזומן
+        loan: הלוואה
+      create_accounts: יצירת חשבונות
+      cancel: ביטול
+    complete_account_setup:
+      success:
+        one: נוצר חשבון Up אחד.
+        other: "נוצרו %{count} חשבונות Up."
+      all_skipped: לא נוצרו חשבונות Up.
+      no_accounts: לא נבחרו חשבונות Up.
+      creation_failed: לא ניתן היה ליצור את חשבונות Up.
+    up_item:
+      deletion_in_progress: מתבצעת מחיקה
+      syncing: מתבצע סנכרון
+      error: שגיאה
+      status: "סנכרון אחרון לפני %{timestamp}"
+      status_with_summary: "סנכרון אחרון לפני %{timestamp} · %{summary}"
+      status_never: טרם בוצע סנכרון
+      delete: מחיקה
+      setup_needed: נדרשת הגדרת חשבון
+      setup_description: "%{linked} מתוך %{total} חשבונות מחוברים."
+      setup_action: הגדרת חשבונות
+      no_accounts_title: עדיין לא יובאו חשבונות
+      no_accounts_description: יש לאחזר את חשבונות Up ולבחור אילו מהם לחבר.
