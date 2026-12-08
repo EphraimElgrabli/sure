@@ -211,21 +211,12 @@ class I18nTest < ActiveSupport::TestCase
     end
   end
 
-  # A placeholder the English string does not have is never passed by the
-  # caller, so I18n raises MissingInterpolationArgument and the page or flash
-  # breaks for Dutch users only. Plural forms always receive %{count}, so the
-  # Dutch "one" form may use it where English spells out "1".
   def test_dutch_strings_use_no_placeholders_english_lacks
-    english = locale_leaves("en")
-    extra = locale_leaves("nl").filter_map do |key, value|
-      next unless value.is_a?(String) && english[key].is_a?(String)
+    assert_no_placeholders_english_lacks("nl")
+  end
 
-      unknown = value.scan(/%\{\w+\}/) - english[key].scan(/%\{\w+\}/)
-      unknown -= [ "%{count}" ] if key.match?(/\.(zero|one|two|few|many|other)\z/)
-      "#{key}: #{unknown.uniq.join(", ")}" if unknown.any?
-    end
-
-    assert_empty extra, "nl placeholders missing from en:\n#{extra.join("\n")}"
+  def test_hebrew_strings_use_no_placeholders_english_lacks
+    assert_no_placeholders_english_lacks("he")
   end
 
   # The depository, investment and loan forms label their subtype select with
@@ -304,6 +295,23 @@ class I18nTest < ActiveSupport::TestCase
   end
 
   private
+    # A placeholder the English string does not have is never passed by the
+    # caller, so I18n raises MissingInterpolationArgument and the page or flash
+    # breaks for that locale's users only. Plural forms always receive %{count},
+    # so a "one" form may use it where English spells out "1".
+    def assert_no_placeholders_english_lacks(locale)
+      english = locale_leaves("en")
+      extra = locale_leaves(locale).filter_map do |key, value|
+        next unless value.is_a?(String) && english[key].is_a?(String)
+
+        unknown = value.scan(/%\{\w+\}/) - english[key].scan(/%\{\w+\}/)
+        unknown -= [ "%{count}" ] if key.match?(/\.(zero|one|two|few|many|other)\z/)
+        "#{key}: #{unknown.uniq.join(", ")}" if unknown.any?
+      end
+
+      assert_empty extra, "#{locale} placeholders missing from en:\n#{extra.join("\n")}"
+    end
+
     # Key paths of every nested hash in a locale tree.
     def hash_paths(tree, prefix = [])
       tree.flat_map do |key, value|

@@ -65,6 +65,13 @@ class LocalizeTest < ActionDispatch::IntegrationTest
     assert_select "meta[name='text-direction'][content='rtl']"
   end
 
+  test "renders right-to-left for a Hebrew browser" do
+    get new_session_url, headers: { "Accept-Language" => "he-IL,he;q=0.9,en-US;q=0.8" }
+
+    assert_response :success
+    assert_select "html[lang='he'][dir='rtl']"
+  end
+
   test "marks the document left-to-right for a left-to-right locale" do
     get new_session_url(locale: "en")
 
