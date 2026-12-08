@@ -54,7 +54,7 @@
       &middot; <%= progress %>
     <% end %>
     <% unless series.active? %>&middot; <%= t("recurring_transactions.status.#{series.status}") %><% end %>
-    <% if series.account %>&middot; <%= series.account.name %><% end %>
+    <% if series.account %>&middot; <bdi><%= series.account.name %></bdi><% end %>
     <% if (autopay = bills_autopay_label(series)) %>&middot; <%= autopay %><% end %>
   </p>
 

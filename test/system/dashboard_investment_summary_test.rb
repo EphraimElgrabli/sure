@@ -145,8 +145,8 @@ class DashboardInvestmentSummaryTest < ApplicationSystemTestCase
     assert_selector "#investment-summary .bg-container-inset > #{REGION.delete_prefix("#investment-summary ")}"
     assert_equal "16px", styles["frame_margin_left"]
     assert_equal "16px", styles["frame_margin_right"]
-    assert_equal "right", styles["value_align"]
-    assert_equal "right", styles["return_align"]
+    assert_equal "end", styles["value_align"]
+    assert_equal "end", styles["return_align"]
     assert_equal "nowrap", styles["value_white_space"]
   end
 

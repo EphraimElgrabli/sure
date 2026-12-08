@@ -2,8 +2,8 @@
   <% dialog.with_header(custom_header: true) do %>
     <div class="flex items-center justify-between">
       <div>
-        <%= tag.h3 @holding.name, class: "text-2xl font-medium text-primary" %>
-        <%= tag.p @holding.ticker, class: "text-sm text-secondary" %>
+        <%= tag.h3 tag.bdi(@holding.name), class: "text-2xl font-medium text-primary" %>
+        <%= tag.p tag.bdi(@holding.ticker), class: "text-sm text-secondary" %>
       </div>
       <div class="flex items-center gap-3">
         <% if (logo = @holding.security.display_logo_url).present? %>
@@ -59,7 +59,7 @@
             <div data-holding-security-remap-target="form" class="hidden mt-3 space-y-3">
               <% if Security.providers.any? %>
                 <%= styled_form_with url: remap_security_holding_path(@holding), method: :patch, class: "space-y-3" do |f| %>
-                  <div class="form-field combobox">
+                  <div class="form-field combobox" <%= tag.attributes(style: combobox_handle_style) %>>
                     <%= f.combobox :security_id,
                                   securities_path(country_code: Current.family.country),
                                   label: t(".search_security"),
@@ -114,7 +114,7 @@
                 <% if @holding.cost_basis_source.present? %>
                   <span class="text-xs text-secondary">(<%= @holding.cost_basis_source_label %>)</span>
                 <% end %>
-                <button type="button" class="ml-1" data-action="click->drawer-cost-basis#toggle" data-drawer-cost-basis-target="opener">
+                <button type="button" class="ms-1" data-action="click->drawer-cost-basis#toggle" data-drawer-cost-basis-target="opener">
                   <%= icon "pencil", size: "xs", class: "text-secondary hover:text-primary" %>
                 </button>
               </dd>
@@ -195,7 +195,7 @@
                 <p class="text-secondary"><%= t(".switch_provider_description", provider: @holding.security.price_provider&.humanize || "Unknown") %></p>
                 <% if Security.providers.any? %>
                   <%= form_with url: remap_security_holding_path(@holding), method: :patch, data: { controller: "auto-submit-form", "auto-submit-form-trigger-event-value": "change" } do |f| %>
-                    <div class="form-field combobox mt-2">
+                    <div class="form-field combobox mt-2" <%= tag.attributes(style: combobox_handle_style) %>>
                       <%= f.combobox :security_id,
                                     securities_path(country_code: Current.family.country),
                                     id: "switch_provider_security_id",

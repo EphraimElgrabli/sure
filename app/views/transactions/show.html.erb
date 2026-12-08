@@ -19,8 +19,8 @@
               <div class="mt-3 p-3 rounded bg-container border border-primary">
                 <div class="flex items-center justify-between">
                   <div>
-                    <p class="text-sm font-medium text-primary"><%= potential_match.name %></p>
-                    <p class="text-xs text-secondary"><%= potential_match.date.strftime("%b %d, %Y") %> • <%= potential_match.account.name %></p>
+                    <p class="text-sm font-medium text-primary"><bdi><%= potential_match.name %></bdi></p>
+                    <p class="text-xs text-secondary"><%= potential_match.date.strftime("%b %d, %Y") %> • <bdi><%= potential_match.account.name %></bdi></p>
                   </div>
                   <p class="text-sm font-medium privacy-sensitive <%= potential_match.amount.negative? ? "text-green-600" : "text-primary" %>">
                     <%= format_money(-potential_match.amount_money) %>
@@ -453,7 +453,7 @@
                 <% occurrence = allocation.recurring_occurrence %>
                 <div class="flex items-center justify-between gap-2 text-sm">
                   <div>
-                    <%= link_to occurrence.recurring_transaction.display_name,
+                    <%= link_to tag.bdi(occurrence.recurring_transaction.display_name),
                                 bill_path(occurrence.recurring_transaction, occurrence: occurrence.id),
                                 class: "text-primary font-medium hover:underline",
                                 data: { turbo_frame: "drawer", turbo_prefetch: false } %>

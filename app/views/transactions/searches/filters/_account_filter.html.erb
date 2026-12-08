@@ -20,7 +20,7 @@
                            },
                            account.name,
                            nil %>
-        <%= form.label :accounts, account.name, value: account.name, class: "text-sm text-primary" %>
+        <%= form.label :accounts, tag.bdi(account.name), value: account.name, class: "text-sm text-primary" %>
       </div>
     <% end %>
   </div>

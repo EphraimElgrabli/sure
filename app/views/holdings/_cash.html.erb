@@ -24,15 +24,15 @@
     <%= tag.p number_to_percentage(cash_weight, precision: 1) %>
   </div>
 
-  <div class="col-span-2 text-right">
+  <div class="col-span-2 text-end">
     <%= tag.p "--", class: "text-secondary" %>
   </div>
 
-  <div class="col-span-2 text-right">
+  <div class="col-span-2 text-end">
     <%= tag.p format_money(account.cash_balance_money), class: "privacy-sensitive" %>
   </div>
 
-  <div class="col-span-2 text-right">
+  <div class="col-span-2 text-end">
     <%= tag.p "--", class: "text-secondary" %>
   </div>
 </div>

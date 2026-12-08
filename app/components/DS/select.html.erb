@@ -34,10 +34,10 @@
           <% if trigger_logo? %>
             <span class="flex items-center gap-2 min-w-0">
               <%= logo_markup(selected_item) %>
-              <span class="truncate"><%= selected_item[:label] %></span>
+              <span class="truncate rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= selected_item[:label] %></span>
             </span>
           <% else %>
-            <%= selected_item&.dig(:label) || @placeholder %>
+            <%= selected_item&.dig(:label) ? label_markup(selected_item) : @placeholder %>
           <% end %>
         </button>
     </div>
@@ -83,11 +83,11 @@
 
           <% case variant %>
           <% when :simple %>
-            <%= item[:label] %>
+            <%= label_markup(item) %>
 
           <% when :logo %>
             <%= logo_markup(item) unless item[:value].nil? %>
-            <%= item[:label] %>
+            <%= label_markup(item) %>
 
           <% when :badge %>
             <% hex_color = color_for(item) %>
@@ -101,7 +101,7 @@
               <% else %>
                 <span class="size-1.5 rounded-full" style="background-color: <%= hex_color %>;"></span>
               <% end %>
-              <%= item[:label] %>
+              <%= label_markup(item) %>
             </span>
           <% end %>
         </div>

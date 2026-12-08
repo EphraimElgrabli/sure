@@ -69,7 +69,7 @@
           <table class="w-full">
             <thead>
               <tr class="text-xs uppercase font-medium text-secondary border-b border-divider">
-                <th class="text-left py-3 pl-4 pr-2 w-8">
+                <th class="text-start py-3 ps-4 pe-2 w-8">
                   <%= check_box_tag "select_all", "1", false,
                       class: "checkbox checkbox--light",
                       data: {
@@ -78,10 +78,10 @@
                       },
                       aria: { label: t("auto_matches.bulk_actions.select_all") } %>
                 </th>
-                <th class="text-left py-3 px-2"><%= t("auto_matches.table.from") %></th>
-                <th class="text-left py-3 px-2"><%= t("auto_matches.table.to") %></th>
-                <th class="text-left py-3 px-2"><%= t("auto_matches.table.date") %></th>
-                <th class="text-right py-3 px-2"><%= t("auto_matches.table.actions") %></th>
+                <th class="text-start py-3 px-2"><%= t("auto_matches.table.from") %></th>
+                <th class="text-start py-3 px-2"><%= t("auto_matches.table.to") %></th>
+                <th class="text-start py-3 px-2"><%= t("auto_matches.table.date") %></th>
+                <th class="text-end py-3 px-2"><%= t("auto_matches.table.actions") %></th>
               </tr>
             </thead>
             <tbody>

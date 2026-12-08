@@ -10,7 +10,7 @@
           <%= button_to preview_wallet_onchain_wallet_items_path,
                         method: :post,
                         params: { address: @address, chain: candidate.key },
-                        class: "w-full flex items-center justify-between gap-3 p-3 border border-primary rounded-lg hover:bg-surface text-left",
+                        class: "w-full flex items-center justify-between gap-3 p-3 border border-primary rounded-lg hover:bg-surface text-start",
                         form: { data: { turbo_frame: "modal" } } do %>
             <span class="font-medium text-primary"><%= candidate.label %></span>
             <% if @detection.detected?(candidate) %>

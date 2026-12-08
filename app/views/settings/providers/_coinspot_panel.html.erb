@@ -28,7 +28,7 @@
               <div class="flex items-center gap-3 min-w-0">
                 <%= render ProviderLogo.new(provider_key: :coinspot) %>
                 <div class="min-w-0">
-                  <p class="font-medium text-primary truncate"><%= item.name %></p>
+                  <p class="font-medium text-primary truncate rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= item.name %></p>
                   <p class="text-xs text-secondary">
                     <% if item.syncing? %>
                       <%= t("settings.providers.coinspot_panel.syncing") %>

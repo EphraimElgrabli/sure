@@ -15,20 +15,24 @@
             }
           ) do |form| %>
         <div class="relative">
+          <%# A signed number keeps its sign in front in right-to-left too. %>
+          <% numeric = %i[amount qty price].include?(key) %>
           <%= form.text_field key,
+                dir: ("ltr" if numeric),
                 "data-auto-submit-form-target": "auto",
                 "data-action": "focus->mobile-cell-interaction#highlightCell blur->mobile-cell-interaction#unhighlightCell touchstart->mobile-cell-interaction#handleCellTouch",
                 "data-mobile-cell-interaction-target": "field",
                 class: [
                   cell_class(row, key),
-                  idx == 0 ? "group-first:rounded-tl-lg group-last:rounded-bl-lg" : "",
-                  idx == row.import.column_keys.count - 1 ? "group-first:rounded-tr-lg group-last:rounded-br-lg" : "",
+                  idx == 0 ? "group-first:rounded-ss-lg group-last:rounded-es-lg" : "",
+                  idx == row.import.column_keys.count - 1 ? "group-first:rounded-se-lg group-last:rounded-ee-lg" : "",
                   "focus:outline-none focus:z-10 relative",
+                  ("rtl:text-right" if numeric),
                 ],
                 disabled: row.import.complete? %>
 
           <% if !cell_is_valid?(row, key) %>
-            <span class="absolute right-2 top-1/2 -translate-y-1/2 text-destructive md:hidden"
+            <span class="absolute end-2 top-1/2 -translate-y-1/2 text-destructive md:hidden"
                   data-action="click->mobile-cell-interaction#toggleErrorMessage"
               data-mobile-cell-interaction-target="errorIcon">
               <%= icon "alert-circle", size: "sm", color: "destructive" %>

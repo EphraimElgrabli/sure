@@ -50,7 +50,7 @@
       <%= form.label amount_method, class: class_names("form-field__label", options[:label_class]) do %>
         <%= options[:label] || t(".label") %>
         <% if options[:required] %>
-          <span class="text-destructive ml-0.5">*</span>
+          <span class="text-destructive ms-0.5">*</span>
         <% end %>
       <% end %>
       <div class="form-field__actions">
@@ -69,7 +69,7 @@
       <%= form.label amount_method, class: class_names("form-field__label", options[:label_class]) do %>
         <%= options[:label] || t(".label") %>
         <% if options[:required] %>
-          <span class="text-destructive ml-0.5">*</span>
+          <span class="text-destructive ms-0.5">*</span>
         <% end %>
       <% end %>
     <% end %>
@@ -111,7 +111,7 @@
           result appears. In a narrow field (a phone, or a narrow column) it
           takes its own line instead, so a long expression keeps the full
           width of the row. %>
-      <span class="min-w-20 text-right text-sm text-success tabular-nums privacy-sensitive @max-sm:order-last @max-sm:basis-full @max-sm:empty:hidden"
+      <span class="min-w-20 text-right rtl:text-left text-sm text-success tabular-nums privacy-sensitive @max-sm:order-last @max-sm:basis-full @max-sm:empty:hidden"
             dir="ltr"
             data-money-field-target="preview"></span>
 
@@ -142,7 +142,7 @@
                         currency_picker_options_for_family(extra: currency.iso_code),
                         { inline: true, selected: currency.iso_code },
                         {
-                          class: "w-fit pr-5 disabled:text-subdued form-field__input",
+                          class: "w-fit pe-5 disabled:text-subdued form-field__input",
                           disabled: options[:disable_currency],
                           data: currency_data
                         } %>

@@ -10,7 +10,7 @@
       <div class="text-inverse opacity-70">
         <%= t(".cash") %>
       </div>
-      <div class="text-inverse ml-auto">
+      <div class="text-inverse ms-auto">
         <%= tag.p format_money(cash, precision: 0) %>
       </div>
     </div>
@@ -18,7 +18,7 @@
       <div class="text-inverse opacity-70">
         <%= t(".holdings") %>
       </div>
-      <div class="text-inverse ml-auto">
+      <div class="text-inverse ms-auto">
         <%= tag.p format_money(holdings, precision: 0) %>
       </div>
     </div>
@@ -29,7 +29,7 @@
       <div class="text-inverse opacity-70">
         <%= t(".total") %>
       </div>
-      <div class="text-inverse font-bold ml-auto">
+      <div class="text-inverse font-bold ms-auto">
         <%= tag.p format_money(balance, precision: 0) %>
       </div>
     </div>
@@ -39,7 +39,7 @@
         <div class="text-inverse opacity-70">
           <%= t(".scheduled") %>
         </div>
-        <div class="text-inverse ml-auto privacy-sensitive">
+        <div class="text-inverse ms-auto privacy-sensitive">
           <%= tag.p format_money(scheduled, precision: 0, prefix: ("+" if scheduled.amount.positive?)) %>
         </div>
       </div>
@@ -50,7 +50,7 @@
         <div class="text-inverse opacity-70">
           <%= t(".projected") %>
         </div>
-        <div class="text-inverse font-bold ml-auto privacy-sensitive">
+        <div class="text-inverse font-bold ms-auto privacy-sensitive">
           <%= tag.p format_money(projected, precision: 0) %>
         </div>
       </div>

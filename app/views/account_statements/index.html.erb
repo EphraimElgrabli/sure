@@ -8,7 +8,7 @@
           <p class="text-sm font-medium text-primary"><%= t(".upload_title") %></p>
           <p class="text-xs text-secondary"><%= t(".upload_description") %></p>
         </div>
-        <div class="text-right">
+        <div class="text-end">
           <p class="text-xs text-secondary"><%= t(".storage_used") %></p>
           <p class="text-sm font-medium text-primary"><%= number_to_human_size(@total_storage_bytes) %></p>
         </div>
@@ -47,10 +47,10 @@
           <table class="w-full">
             <thead>
               <tr class="text-xs uppercase font-medium text-secondary border-b border-divider">
-                <th class="px-3 py-3 text-left min-w-56"><%= t("account_statements.table.file") %></th>
-                <th class="px-3 py-3 text-left min-w-44"><%= t("account_statements.table.period") %></th>
-                <th class="px-3 py-3 text-left min-w-48"><%= t("account_statements.table.suggestion") %></th>
-                <th class="px-3 py-3 text-right min-w-24"><%= t("account_statements.table.actions") %></th>
+                <th class="px-3 py-3 text-start min-w-56"><%= t("account_statements.table.file") %></th>
+                <th class="px-3 py-3 text-start min-w-44"><%= t("account_statements.table.period") %></th>
+                <th class="px-3 py-3 text-start min-w-48"><%= t("account_statements.table.suggestion") %></th>
+                <th class="px-3 py-3 text-end min-w-24"><%= t("account_statements.table.actions") %></th>
               </tr>
             </thead>
             <tbody>
@@ -125,10 +125,10 @@
           <table class="w-full">
             <thead>
               <tr class="text-xs uppercase font-medium text-secondary border-b border-divider">
-                <th class="px-3 py-3 text-left min-w-56"><%= t("account_statements.table.file") %></th>
-                <th class="px-3 py-3 text-left min-w-44"><%= t("account_statements.table.account") %></th>
-                <th class="px-3 py-3 text-left min-w-44"><%= t("account_statements.table.period") %></th>
-                <th class="px-3 py-3 text-right min-w-24"><%= t("account_statements.table.actions") %></th>
+                <th class="px-3 py-3 text-start min-w-56"><%= t("account_statements.table.file") %></th>
+                <th class="px-3 py-3 text-start min-w-44"><%= t("account_statements.table.account") %></th>
+                <th class="px-3 py-3 text-start min-w-44"><%= t("account_statements.table.period") %></th>
+                <th class="px-3 py-3 text-end min-w-24"><%= t("account_statements.table.actions") %></th>
               </tr>
             </thead>
             <tbody>

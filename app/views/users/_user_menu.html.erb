@@ -23,9 +23,9 @@
         </div>
 
         <div class="overflow-hidden text-ellipsis text-sm">
-          <p class="font-medium"><%= user.display_name %></p>
+          <p class="font-medium rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= user.display_name %></p>
           <% if user.display_name != user.email %>
-            <p class="text-secondary"><%= user.email %></p>
+            <p class="text-secondary rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= user.email %></p>
           <% end %>
         </div>
       </div>

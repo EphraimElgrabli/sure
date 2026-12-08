@@ -28,7 +28,7 @@
                   border-color: color-mix(in oklab, <%= tag_color %> 20%, transparent);
                   color: <%= tag_color %>;">
                 <span class="size-1.5 rounded-full" style="background-color: <%= tag_color %>;"></span>
-            <%= tag.name %>
+            <bdi><%= tag.name %></bdi>
           </span>
         <% end %>
       </div>

@@ -3,7 +3,7 @@
     <div>
       <p class="text-sm text-secondary"><%= t(".category") %></p>
       <h3 class="text-2xl font-medium text-primary">
-        <%= @budget_category.category.display_name %>
+        <bdi><%= @budget_category.category.display_name %></bdi>
       </h3>
 
       <% if @budget_category.budget.initialized? %>
@@ -18,7 +18,7 @@
     </div>
 
     <% if @budget_category.budget.initialized? %>
-      <div class="ml-auto w-10 h-10">
+      <div class="ms-auto w-10 h-10">
         <%= render "budget_categories/budget_category_donut",
                     budget_category: @budget_category %>
       </div>
@@ -115,7 +115,7 @@
                       <p class="text-secondary text-xs uppercase">
                         <%= l(transaction.entry.date, format: :short) %>
                       </p>
-                      <%= link_to transaction.entry.name,
+                      <%= link_to tag.bdi(transaction.entry.name),
                                   transactions_path,
                                   class: "text-primary hover:underline",
                                   data: { turbo_frame: :_top } %>

@@ -42,7 +42,7 @@ class StyledFormBuilder < ActionView::Helpers::FormBuilder
   # utility's dark variant is a `:where()` selector, which cannot follow the
   # pseudo-element, so the chip kept its light-mode text on a dark ground.
   FILE_FIELD_CLASSES = "w-full text-sm text-primary cursor-pointer " \
-    "file:mr-2 file:px-2 file:rounded-md file:border-0 file:bg-container-inset " \
+    "file:me-2 file:px-2 file:rounded-md file:border-0 file:bg-container-inset " \
     "file:font-medium file:cursor-pointer hover:file:bg-container-inset-hover".freeze
 
   def file_field(method, options = {})
@@ -188,7 +188,7 @@ class StyledFormBuilder < ActionView::Helpers::FormBuilder
       if options[:required]
         label_text = @template.safe_join([
           label_text == true ? method.to_s.humanize : label_text,
-          @template.tag.span("*", class: "text-destructive ml-0.5")
+          @template.tag.span("*", class: "text-destructive ms-0.5")
         ])
       end
 

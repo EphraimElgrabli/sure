@@ -106,6 +106,12 @@ module DS
       obj&.respond_to?(:parent_id) && obj.parent_id.present?
     end
 
+    # A record's name keeps its own order on a right-to-left page; the other
+    # labels are translated text and follow the page.
+    def label_markup(item)
+      item[:object].is_a?(ActiveRecord::Base) ? tag.bdi(item[:label]) : item[:label]
+    end
+
     private
 
       def normalize_menu_placement(value)

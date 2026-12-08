@@ -25,8 +25,8 @@
             ) %>
           <% end %>
         </div>
-        <h3 class="flex-1 min-w-0 font-medium text-primary truncate"><%= category_display_name %></h3>
-        <div class="flex items-center gap-3 flex-shrink-0 ml-auto">
+        <h3 class="flex-1 min-w-0 font-medium text-primary truncate rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= category_display_name %></h3>
+        <div class="flex items-center gap-3 flex-shrink-0 ms-auto">
           <% if budget_category.over_budget? %>
             <%= render DS::Pill.new(label: t("reports.budget_performance.status.over"), tone: :error, marker: false, icon: "alert-circle") %>
           <% elsif budget_category.near_limit? %>
@@ -90,7 +90,7 @@
           </div>
         <% end %>
         <% end %>
-        <div class="whitespace-nowrap w-full sm:w-auto lg:ml-auto">
+        <div class="whitespace-nowrap w-full sm:w-auto lg:ms-auto">
           <% if budget_category.available_to_spend >= 0 %>
             <span class="text-sm text-secondary"><%= t("reports.budget_performance.remaining") %>:</span>
             <span class="font-medium <%= (budget_category.near_limit? ? "text-yellow-500" : "text-green-500") %> privacy-sensitive">
@@ -123,13 +123,13 @@
         </div>
 
         <div class="min-w-0 flex-1">
-          <p class="text-sm font-medium text-primary truncate"><%= category_display_name %></p>
+          <p class="text-sm font-medium text-primary truncate rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= category_display_name %></p>
           <p class="text-sm text-secondary font-medium privacy-sensitive">
             <%= t("budget_categories.budget_category_form.monthly_average", amount: budget_category.median_monthly_expense_money.format(precision: 0)) %>
           </p>
         </div>
 
-        <div class="ml-auto text-right flex-shrink-0">
+        <div class="ms-auto text-end flex-shrink-0">
           <p class="text-sm font-medium text-primary whitespace-nowrap privacy-sensitive"><%= format_money(budget_category.actual_spending_money) %></p>
         </div>
       </div>

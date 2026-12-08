@@ -15,7 +15,7 @@
         <% if account.pending_deletion? %>
           <p class="text-sm font-medium text-primary">
             <span>
-              <%= account.name %>
+              <%= isolate_name(account.name) %>
             </span>
             <span class="text-red-500 animate-pulse">
               (deletion in progress...)
@@ -23,7 +23,7 @@
           </p>
         <% else %>
           <div class="flex items-center gap-1.5">
-            <%= link_to account.name, account, class: [(account.active? ? "text-primary" : "text-subdued"), "text-sm font-medium hover:underline"], data: { turbo_frame: "_top", clickable_row_target: "link" } %>
+            <%= link_to isolate_name(account.name), account, class: [(account.active? ? "text-primary" : "text-subdued"), "text-sm font-medium hover:underline"], data: { turbo_frame: "_top", clickable_row_target: "link" } %>
 
             <% if account.exclude_from_reports? %>
               <%= render DS::Tooltip.new(
@@ -37,7 +37,7 @@
             <% end %>
 
             <% if account.institution_name.present? %>
-              <span class="hidden sm:inline text-secondary">• <%= account.institution_name %></span>
+              <span class="hidden sm:inline text-secondary">• <%= isolate_name(account.institution_name) %></span>
             <% end %>
           </div>
           <% if account.long_subtype_label %>
@@ -47,7 +47,7 @@
             <p class="text-xs text-secondary opacity-50"><%= t("accounts.account.default_label") %></p>
           <% end %>
           <% if account.institution_name.present? %>
-            <p class="sm:hidden text-sm text-secondary truncate"><%= account.institution_name %></p>
+            <p class="sm:hidden text-sm text-secondary truncate"><%= isolate_name(account.institution_name) %></p>
           <% end %>
         <% end %>
       </div>

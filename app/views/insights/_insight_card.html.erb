@@ -25,7 +25,7 @@
             acknowledge control, so the card's data and its escape hatch competed
             for the same spot. %>
         <% if (figure = insight_key_figure(insight)) %>
-          <div class="text-right shrink-0">
+          <div class="text-end shrink-0">
             <p class="text-sm font-mono font-medium privacy-sensitive <%= insight_sentiment(insight) == :positive ? "text-success" : "text-primary" %>"><%= figure.first %></p>
             <p class="text-xs text-subdued"><%= figure.last %></p>
           </div>

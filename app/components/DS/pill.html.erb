@@ -16,7 +16,10 @@
             style="width: <%= dot_size_px %>px; height: <%= dot_size_px %>px; background-color: <%= dot_color %>;"></span>
     <% end %>
     <% if truncate || label_testid %>
-      <%= tag.span label, class: ("min-w-0 truncate" if truncate), data: (label_testid ? { testid: label_testid } : nil) %>
+      <%= tag.span label, class: ("min-w-0 truncate rtl:text-right" if truncate), dir: (TextDirection.auto if truncate), data: (label_testid ? { testid: label_testid } : nil) %>
+    <% elsif custom_color.present? %>
+      <%# A custom color marks a user's category or tag, whose name keeps its own order. %>
+      <bdi><%= label %></bdi>
     <% else %>
       <%= label %>
     <% end %>

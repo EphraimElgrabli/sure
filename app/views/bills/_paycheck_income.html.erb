@@ -31,7 +31,7 @@
     <% occurrence = @next_income_by_series[series.id] %>
     <div class="flex items-center justify-between gap-3 py-2">
       <div class="min-w-0">
-        <p class="text-sm text-primary truncate">
+        <p class="text-sm text-primary truncate rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>>
           <%= link_to series.display_name, bill_path(series), data: { turbo_frame: "drawer", turbo_prefetch: false }, class: "hover:underline" %>
         </p>
         <p class="text-xs text-secondary truncate">

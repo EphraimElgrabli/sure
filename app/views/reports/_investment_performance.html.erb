@@ -85,8 +85,8 @@
                 </div>
               <% end %>
               <div>
-                <p class="font-medium text-primary"><%= holding.ticker %></p>
-                <p class="text-xs text-secondary"><%= truncate(holding.name, length: 25) %></p>
+                <p class="font-medium text-primary"><bdi><%= holding.ticker %></bdi></p>
+                <p class="text-xs text-secondary"><bdi><%= truncate(holding.name, length: 25) %></bdi></p>
               </div>
             </div>
           <% end %>
@@ -168,15 +168,15 @@
                       <p class="text-secondary font-medium"><%= t("reports.investment_performance.holdings") %></p>
                       <% data[:holdings].first(5).each do |holding| %>
                         <% gain = data[:unrealized_gain_by_holding][holding.id] %>
-                        <div class="flex justify-between pl-2">
-                          <span class="text-primary"><%= holding.ticker %></span>
+                        <div class="flex justify-between ps-2">
+                          <span class="text-primary"><bdi><%= holding.ticker %></bdi></span>
                           <span class="whitespace-nowrap <%= gain ? "" : "text-secondary" %>" style="<%= gain ? "color: #{holding.trend.color}" : "" %>">
                             <%= gain ? format_money(gain) : t("reports.investment_performance.no_data") %>
                           </span>
                         </div>
                       <% end %>
                       <% if data[:holdings].count > 5 %>
-                        <p class="text-secondary pl-2"><%= t("reports.investment_performance.and_more", count: data[:holdings].count - 5) %></p>
+                        <p class="text-secondary ps-2"><%= t("reports.investment_performance.and_more", count: data[:holdings].count - 5) %></p>
                       <% end %>
                     </div>
                   <% end %>
@@ -188,15 +188,15 @@
                         <% gain = trade.realized_gain_loss %>
                         <%# Converted in the controller, at the trade's own date: gain.value is carried in the currency the position is held in, and labelling it family currency here was reporting a EUR figure as USD. %>
                         <% amount = data[:realized_gain_by_trade][trade.id] %>
-                        <div class="flex justify-between pl-2" data-testid="realized-gain-line">
-                          <span class="text-primary"><%= trade.security.ticker %></span>
+                        <div class="flex justify-between ps-2" data-testid="realized-gain-line">
+                          <span class="text-primary"><bdi><%= trade.security.ticker %></bdi></span>
                           <span class="whitespace-nowrap <%= amount ? "" : "text-secondary" %>" style="<%= amount ? "color: #{gain.color}" : "" %>">
                             <%= amount ? format_money(amount) : t("reports.investment_performance.no_data") %>
                           </span>
                         </div>
                       <% end %>
                       <% if data[:sell_trades].count > 5 %>
-                        <p class="text-secondary pl-2"><%= t("reports.investment_performance.and_more", count: data[:sell_trades].count - 5) %></p>
+                        <p class="text-secondary ps-2"><%= t("reports.investment_performance.and_more", count: data[:sell_trades].count - 5) %></p>
                       <% end %>
                     </div>
                   <% end %>

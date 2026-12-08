@@ -30,11 +30,11 @@
   <div class="bg-container-inset rounded-lg p-3 space-y-3">
     <div class="flex items-start justify-between gap-3">
       <div class="min-w-0 space-y-0.5">
-        <p class="text-sm font-medium text-primary truncate"><%= entry.name %></p>
+        <p class="text-sm font-medium text-primary truncate rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= entry.name %></p>
         <p class="text-xs text-secondary">
           <%= l(entry.date, format: :short_with_year) %>
           <% if entry.account %>
-            &middot; <%= entry.account.name %>
+            &middot; <bdi><%= entry.account.name %></bdi>
           <% end %>
         </p>
       </div>
@@ -64,9 +64,9 @@
   <%= button_to recurring_occurrence_allocations_path(occurrence, entry_id: entry.id),
         form_class: "w-full",
         disabled: used_up,
-        class: "w-full text-left flex items-center justify-between gap-3 px-3 py-3 rounded-lg hover:bg-container-inset disabled:opacity-60 disabled:cursor-not-allowed disabled:hover:bg-transparent" do %>
+        class: "w-full text-start flex items-center justify-between gap-3 px-3 py-3 rounded-lg hover:bg-container-inset disabled:opacity-60 disabled:cursor-not-allowed disabled:hover:bg-transparent" do %>
     <span class="min-w-0">
-      <span class="block text-sm text-primary truncate"><%= entry.name %></span>
+      <span class="block text-sm text-primary truncate rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= entry.name %></span>
       <span class="block text-xs text-secondary truncate">
         <%= l(entry.date, format: :short_with_year) %><%= " · #{reasons.join(" · ")}" if reasons.any? %>
       </span>

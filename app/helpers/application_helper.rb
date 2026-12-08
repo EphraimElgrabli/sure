@@ -35,6 +35,18 @@ module ApplicationHelper
     t("shared.ai_suggestion_failure.generation_failed")
   end
 
+  # hotwire_combobox pins its chevron with a physical `right`; this moves it to
+  # the left in right-to-left text.
+  def combobox_handle_style
+    "--hw-handle-offset-right: calc(100% - var(--hw-handle-width))" if TextDirection.rtl?
+  end
+
+  # `name` isolated on right-to-left pages. Left-to-right markup stays as it
+  # was, which the provider card snapshots compare byte for byte.
+  def isolate_name(name)
+    TextDirection.rtl? ? tag.bdi(name) : name
+  end
+
   def product_name
     Rails.configuration.x.product_name
   end

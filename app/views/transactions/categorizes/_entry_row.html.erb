@@ -5,9 +5,9 @@
            checked class="checkbox checkbox--light shrink-0"
            aria-label="<%= t("transactions.categorizes.entry_row.include_checkbox", name: entry.name) %>"
            data-action="change->categorize#uncheckRule">
-    <span class="min-w-0 font-medium text-primary truncate"><%= entry.name %></span>
+    <span class="min-w-0 font-medium text-primary truncate rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= entry.name %></span>
     <span class="text-secondary whitespace-nowrap"><%= format_date(entry.date) %></span>
-    <span class="privacy-sensitive font-medium text-right whitespace-nowrap <%= entry.amount.negative? ? "text-green-600" : "text-primary" %>">
+    <span class="privacy-sensitive font-medium text-end whitespace-nowrap <%= entry.amount.negative? ? "text-green-600" : "text-primary" %>">
       <%= format_money(entry.amount_money.abs) %>
     </span>
     <%= select_tag "category_id",

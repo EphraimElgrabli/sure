@@ -20,7 +20,7 @@
       <% end %>
 
       <% if editable %>
-        <div class="ml-auto shrink-0">
+        <div class="ms-auto shrink-0">
           <%# The budget donut's trailing pencil (_budget_donut.html.erb) labels
               the VALUE itself ("$12,850 ✎" — click the number to edit it).
               This button's label is a static action ("Edit budget"), which
@@ -82,7 +82,7 @@
                 ) %>
               <% end %>
             </div>
-            <span class="flex-1 min-w-0 text-sm text-primary truncate"><%= budget_category.category.name %></span>
+            <span class="flex-1 min-w-0 text-sm text-primary truncate rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= budget_category.category.name %></span>
             <div class="hidden @sm:block w-24 shrink-0 h-1 bg-container-inset rounded-full overflow-hidden">
               <% bar_color = budget_category.over_budget? ? "bg-destructive" : (budget_category.near_limit? ? "bg-warning" : "bg-success") %>
               <div class="h-full <%= bar_color %> rounded-full" style="inline-size: <%= budget_category.bar_width_percent %>%"></div>

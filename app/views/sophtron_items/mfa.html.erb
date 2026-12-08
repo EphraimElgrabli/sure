@@ -34,7 +34,7 @@
                 <%= hidden_field_tag :mfa_type, "token_choice" %>
                 <%= hidden_field_tag :token_choice, method %>
                 <%= render "sophtron_items/mfa_context_fields" %>
-                <%= button_tag type: "submit", class: "w-full rounded-lg border border-primary bg-container-inset p-3 text-left text-sm text-primary transition-colors hover:bg-container-inset-hover" do %>
+                <%= button_tag type: "submit", class: "w-full rounded-lg border border-primary bg-container-inset p-3 text-start text-sm text-primary transition-colors hover:bg-container-inset-hover" do %>
                   <span class="font-medium"><%= method %></span>
                 <% end %>
               <% end %>

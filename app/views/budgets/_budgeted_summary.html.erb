@@ -18,7 +18,7 @@
           <div class="rounded-md h-1.5 bg-surface-inset" style="width: <%= 100 - budget.actual_income_percent %>%"></div>
         <% end %>
       </div>
-      <div class="flex justify-between text-sm privacy-sensitive">
+      <div class="flex justify-between text-sm privacy-sensitive rtl:flex-wrap rtl:gap-x-2">
         <p class="text-secondary"><%= t(".earned", amount: format_money(budget.actual_income_money)) %></p>
         <p class="font-medium">
           <% if budget.remaining_expected_income.negative? %>
@@ -48,7 +48,7 @@
           <div class="rounded-md h-1.5 bg-surface-inset" style="width: <%= 100 - budget.percent_of_budget_spent %>%"></div>
         <% end %>
       </div>
-      <div class="flex justify-between text-sm privacy-sensitive">
+      <div class="flex justify-between text-sm privacy-sensitive rtl:flex-wrap rtl:gap-x-2">
         <p class="text-secondary"><%= t(".spent", amount: format_money(budget.actual_spending_money)) %></p>
         <p class="font-medium">
           <% if budget.available_to_spend.negative? %>

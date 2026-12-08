@@ -18,7 +18,7 @@
         <div class="space-y-2 max-h-72 overflow-y-auto">
           <% @bulk.results.each do |result| %>
             <div class="flex items-center justify-between gap-2 bg-container p-3 shadow-border-xs rounded-lg">
-              <p class="text-primary text-sm truncate"><%= result.email %></p>
+              <p class="text-primary text-sm truncate rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= result.email %></p>
               <%= render DS::Pill.new(
                 label: t(".status.#{result.status}"),
                 tone: status_tones.fetch(result.status, :neutral),

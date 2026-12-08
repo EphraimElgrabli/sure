@@ -22,16 +22,16 @@
             <table class="w-full overflow-x-auto">
               <thead>
                 <tr class="text-xs uppercase font-medium text-secondary border-b border-divider">
-                  <th class="px-2 py-3 text-left min-w-44">
+                  <th class="px-2 py-3 text-start min-w-44">
                     <%= t("family_exports.table.header.date") %>
                   </th>
-                  <th class="px-2 py-3 text-left min-w-64">
+                  <th class="px-2 py-3 text-start min-w-64">
                     <%= t("family_exports.table.header.filename") %>
                   </th>
-                  <th class="px-2 py-3 text-left min-w-24">
+                  <th class="px-2 py-3 text-start min-w-24">
                     <%= t("family_exports.table.header.status") %>
                   </th>
-                  <th class="px-2 py-3 text-right min-w-20">
+                  <th class="px-2 py-3 text-end min-w-20">
                     <%= t("family_exports.table.header.actions") %>
                   </th>
                 </tr>
@@ -64,7 +64,7 @@
                       <% end %>
                     <% end %>
                   </td>
-                  <td class="px-2 py-3 text-right">
+                  <td class="px-2 py-3 text-end">
                     <% if export.processing? || export.pending? %>
                       <div class="flex items-center justify-end gap-2 text-secondary">
                         <% if export.presumed_lost? %>

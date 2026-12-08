@@ -9,7 +9,7 @@
 <div class="space-y-2">
   <div class="group relative">
     <%= render DS::SearchInput.new(
-      class: "[&_input]:pr-10",
+      class: "[&_input]:pe-10",
       placeholder: t("settings.settings_search.placeholder"),
       aria_label: t("settings.settings_search.aria_label"),
       role: "combobox",
@@ -21,7 +21,7 @@
         action: "input->settings-search#filter keydown->settings-search#keydown focus->settings-search#load"
       }
     ) %>
-    <kbd class="hidden md:block group-has-[input:not(:placeholder-shown)]:invisible absolute right-3 top-1/2 -translate-y-1/2 uppercase bg-surface-inset-hover rounded-sm px-1.5 py-0.5 text-xs text-secondary shadow-sm pointer-events-none">/</kbd>
+    <kbd class="hidden md:block group-has-[input:not(:placeholder-shown)]:invisible absolute end-3 top-1/2 -translate-y-1/2 uppercase bg-surface-inset-hover rounded-sm px-1.5 py-0.5 text-xs text-secondary shadow-sm pointer-events-none">/</kbd>
   </div>
 
   <div data-settings-search-target="results" class="hidden w-0 min-w-full">

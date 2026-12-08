@@ -24,7 +24,7 @@
             :first,
             { label: t(".country"), searchable: true },
             { data: { auto_submit_form_target: "auto" } } %>
-        <p class="text-xs italic pl-2 text-secondary"><%= t(".translations_notice") %></p>
+        <p class="text-xs italic ps-2 text-secondary"><%= t(".translations_notice") %></p>
       <% end %>
       <div class="flex items-center justify-between gap-4">
         <div class="space-y-1">
@@ -135,7 +135,7 @@
                 <div class="w-8 h-8 shrink-0 rounded-full bg-surface-inset flex items-center justify-center text-xs font-medium text-secondary">
                   <%= member.initials %>
                 </div>
-                <span class="text-sm text-primary truncate"><%= member.display_name %></span>
+                <span class="text-sm text-primary truncate rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= member.display_name %></span>
               </div>
               <label for="<%= select_id %>" class="sr-only"><%= t(".budget_sharing_permission_label", name: member.display_name) %></label>
               <select id="<%= select_id %>" name="budget_shares[members][<%= index %>][permission]" class="text-sm border border-primary rounded-lg px-3 py-1.5 bg-container text-primary" data-auto-submit-form-target="auto">
@@ -174,7 +174,7 @@
               <p class="text-sm text-secondary"><%= currency_label(@user.family.primary_currency_code) %></p>
             </div>
           </div>
-          <div class="md:border-l md:border-secondary md:pl-4">
+          <div class="md:border-s md:border-secondary md:ps-4">
             <p class="text-xs font-medium uppercase tracking-wide text-secondary"><%= t(".additional_currencies_label") %></p>
             <% if additional_preview_currencies.any? %>
               <div class="mt-2 flex flex-wrap gap-2">

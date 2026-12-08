@@ -57,7 +57,7 @@
                                     class: "checkbox checkbox--dark",
                                     data: { select_all_target: "checkbox" } %>
                   <div class="flex-1 min-w-0">
-                    <p class="font-medium text-primary truncate"><%= kraken_account.name %></p>
+                    <p class="font-medium text-primary truncate rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= kraken_account.name %></p>
                     <p class="text-xs text-secondary"><%= kraken_account.account_type %></p>
                   </div>
                   <%# Kraken reports in USD. Show the figure in the currency the account
@@ -72,7 +72,7 @@
                      rescue Money::ConversionError
                        Money.new(0, Current.family.currency)
                      end %>
-                  <div class="text-right flex-shrink-0">
+                  <div class="text-end flex-shrink-0">
                     <p class="text-sm font-medium text-primary"><%= format_money(display) %></p>
                     <p class="text-xs text-secondary"><%= display.currency.iso_code %></p>
                   </div>

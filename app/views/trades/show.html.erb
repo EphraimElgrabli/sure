@@ -1,7 +1,7 @@
 <%= render DS::Dialog.new(frame: "drawer", responsive: true) do |dialog| %>
   <% dialog.with_header(custom_header: true) do %>
     <div class="relative">
-      <div class="absolute right-0 top-0 z-10">
+      <div class="absolute end-0 top-0 z-10">
         <%= dialog.close_button %>
       </div>
       <%= render "trades/header", entry: @entry %>

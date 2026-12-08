@@ -21,8 +21,10 @@
 %>
 <%= link_to recurring_occurrence_path(occurrence),
       data: { turbo_frame: :drawer },
-      class: "block rounded px-1.5 py-0.5 text-xs truncate hover:opacity-80 #{chip_classes}",
+      class: "block rounded px-1.5 py-0.5 text-xs truncate hover:opacity-80 rtl:text-right #{chip_classes}",
+      dir: TextDirection.auto,
       title: series.display_name do %>
-  <span class="privacy-sensitive"><%= format_money(occurrence.resolved_expected_amount_money) %></span>
+  <%# Its own dir keeps a lettered symbol ("CA$") from setting the chip's direction. %>
+  <span class="privacy-sensitive" <%= tag.attributes(dir: TextDirection.auto) %>><%= format_money(occurrence.resolved_expected_amount_money) %></span>
   <%= series.display_name %>
 <% end %>

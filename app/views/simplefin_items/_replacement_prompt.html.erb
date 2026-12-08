@@ -33,7 +33,7 @@
                          params: { dormant_sfa_id: old_sfa.id, active_sfa_id: new_sfa.id },
                          method: :post,
                          form: { class: "inline shrink-0" },
-                         class: "-mt-1 -mr-1 p-1 rounded hover:bg-warning/20 text-secondary",
+                         class: "-mt-1 -me-1 p-1 rounded hover:bg-warning/20 text-secondary",
                          aria: { label: t("simplefin_items.replacement_prompt.dismiss_aria") } do %>
               <%= icon "x", size: "sm" %>
             <% end %>

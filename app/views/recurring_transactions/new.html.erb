@@ -24,7 +24,7 @@
               <%= link_to new_recurring_transaction_path(entry_id: candidate[:entry_id], income: params[:income].presence),
                     class: "flex items-center justify-between gap-3 px-3 py-2 hover:bg-surface-inset" do %>
                 <div class="min-w-0">
-                  <p class="text-sm text-primary truncate"><%= candidate[:name] %></p>
+                  <p class="text-sm text-primary truncate rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= candidate[:name] %></p>
                   <p class="text-xs text-secondary">
                     <%= t(".candidate_meta", count: candidate[:count], date: l(candidate[:last_date], format: :short_with_year)) %>
                   </p>

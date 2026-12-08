@@ -10,7 +10,7 @@
       <span class="text-xs text-subdued">· <%= t(".active_count", count: goals.size) %></span>
     <% end %>
     <% if goals.any? && linkable_account_count > 0 %>
-      <div class="ml-auto shrink-0">
+      <div class="ms-auto shrink-0">
         <%# Same weight as the budget card's edit control (DS::Link,
             secondary, sm) so the two cards' header actions read as one
             family, not two different conventions. %>
@@ -87,7 +87,7 @@
           <%= render Goals::AvatarComponent.new(goal: goal, size: "md") %>
           <div class="flex-1 min-w-0">
             <div class="flex items-center gap-2 mb-1">
-              <span class="text-sm font-medium text-primary truncate"><%= goal.name %></span>
+              <span class="text-sm font-medium text-primary truncate rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= goal.name %></span>
               <%= render Goals::StatusPillComponent.new(goal: goal) %>
               <% if goal.open_pledges.any? %>
                 <span class="text-xs text-warning shrink-0">· <%= t(".pending_marker") %></span>

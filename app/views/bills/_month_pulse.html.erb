@@ -101,7 +101,7 @@
                 &middot; <%= t("recurring_transactions.pay_action.autopay") %>
               <% end %>
             </p>
-            <p class="text-sm text-primary truncate"><%= series.display_name %></p>
+            <p class="text-sm text-primary truncate rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= series.display_name %></p>
             <p class="text-sm font-medium text-primary privacy-sensitive">
               <% if occurrence.partially_paid? %>
                 <%= format_money(occurrence.remaining_amount_money) %>

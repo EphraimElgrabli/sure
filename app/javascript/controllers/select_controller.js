@@ -134,14 +134,21 @@ export default class extends Controller {
   renderTrigger(selectedElement, label) {
     const logo = selectedElement.querySelector("[data-select-logo]")
     if (!logo) {
-      this.buttonTarget.textContent = label
+      if (selectedElement.querySelector("bdi")) {
+        const name = document.createElement("bdi")
+        name.textContent = label
+        this.buttonTarget.replaceChildren(name)
+      } else {
+        this.buttonTarget.textContent = label
+      }
       return
     }
 
     const wrapper = document.createElement("span")
     wrapper.className = "flex items-center gap-2 min-w-0"
     const text = document.createElement("span")
-    text.className = "truncate"
+    text.className = "truncate rtl:text-right"
+    if (document.documentElement.dir === "rtl") text.dir = "auto"
     text.textContent = label
     wrapper.append(logo.cloneNode(true), text)
     this.buttonTarget.replaceChildren(wrapper)

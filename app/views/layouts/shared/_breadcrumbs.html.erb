@@ -9,7 +9,8 @@
     <% if path.present? && index < breadcrumbs.size - 1 %>
       <%= link_to name, path, class: "text-sm text-secondary font-medium focus-ring rounded-sm" %>
     <% elsif index == breadcrumbs.size - 1 %>
-      <span class="text-primary font-medium text-sm"><%= name %></span>
+      <%# The current page may be named after a record, which keeps its own order. %>
+      <span class="text-primary font-medium text-sm"><bdi><%= name %></bdi></span>
     <% else %>
       <span class="text-sm text-secondary font-medium"><%= name %></span>
     <% end %>

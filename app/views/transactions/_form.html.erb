@@ -25,7 +25,7 @@
   </section>
 
   <section class="space-y-2">
-    <div class="form-field combobox">
+    <div class="form-field combobox" <%= tag.attributes(style: combobox_handle_style) %>>
       <%= f.combobox :name,
             name_suggestions_transactions_path,
             free_text: true,

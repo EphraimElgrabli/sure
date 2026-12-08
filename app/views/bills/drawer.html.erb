@@ -9,7 +9,7 @@
         <% if @series.category %>
           <%= render "categories/badge", category: @series.category %>
         <% end %>
-        <h2 id="<%= dialog.title_id %>" class="text-lg font-medium text-primary"><%= @series.display_name %></h2>
+        <h2 id="<%= dialog.title_id %>" class="text-lg font-medium text-primary"><bdi><%= @series.display_name %></bdi></h2>
       </div>
 
       <div class="flex items-center gap-1 shrink-0">
