@@ -1,0 +1,133 @@
+---
+he:
+  enable_banking_items:
+    errors:
+      api_error: "אירעה שגיאת תקשורת מול הבנק."
+      network_unreachable: "שירות הבנקאות אינו זמין כרגע. נא לנסות שוב מאוחר יותר."
+      session_invalid: "תוקף החיבור פג. נא לחבר מחדש את הבנק."
+      unexpected: "אירעה שגיאה לא צפויה במהלך הסנכרון."
+    authorize:
+      authorization_failed: "התחלת תהליך ההרשאה נכשלה: %{message}"
+      bank_required: נא לבחור בנק.
+      invalid_redirect: כתובת ההרשאה שהתקבלה אינה תקינה. נא לנסות שוב.
+      redirect_uri_not_allowed: ההפניה אינה מורשית. יש להגדיר את `%{callback_url}` בהגדרות האפליקציה שלך ב-Enable Banking.
+      unexpected_error: אירעה שגיאה לא צפויה. נא לנסות שוב.
+    callback:
+      authorization_error: ההרשאה נכשלה
+      invalid_callback: פרמטרי ה-callback אינם תקינים.
+      item_not_found: החיבור לא נמצא.
+      session_failed: לא ניתן היה להשלים את ההרשאה
+      success: החיבור לבנק שלך בוצע בהצלחה. החשבונות שלך מסתנכרנים כעת.
+      unexpected_error: אירעה שגיאה לא צפויה. נא לנסות שוב.
+    complete_account_setup:
+      all_skipped: בוצע דילוג על כל החשבונות. כדי להתחיל לסנכרן אחד מהם, אפשר לחבר אותו לחשבון בהמשך.
+      no_accounts: אין חשבונות זמינים להגדרה.
+      success: "חשבונות שנוצרו בהצלחה: %{count}!"
+    create:
+      success: ההגדרה של Enable Banking הושלמה בהצלחה.
+    destroy:
+      success: החיבור ל-Enable Banking נכנס לתור למחיקה.
+    link_accounts:
+      already_linked: החשבונות שנבחרו כבר מחוברים.
+      link_failed: חיבור החשבונות נכשל
+      no_accounts_selected: לא נבחרו חשבונות.
+      no_session: אין חיבור פעיל ל-Enable Banking. צריך לחבר קודם בנק.
+      success: "חשבונות שחוברו בהצלחה: %{count}."
+    link_existing_account:
+      success: החשבון חובר בהצלחה ל-Enable Banking
+      errors:
+        only_manual: אפשר לחבר רק חשבונות ידניים
+        invalid_enable_banking_account: חשבון Enable Banking שנבחר אינו תקין
+    enable_banking_item:
+      deletion_in_progress: מתבצעת מחיקה
+      provider_name: Enable Banking
+      syncing: מתבצע סנכרון...
+      reconnect: חיבור מחדש
+      last_synced: סנכרון אחרון לפני %{time}
+      never_synced: טרם בוצע סנכרון
+      update: עדכון
+      delete: מחיקה
+      setup_needed: נדרשת הגדרה
+      setup_needed_description:
+        one: חשבון אחד שיובא מ-Enable Banking דורש הגדרה
+        other: "%{count} חשבונות שיובאו מ-Enable Banking דורשים הגדרה"
+      set_up_accounts: הגדרת חשבונות
+      no_accounts_found: לא נמצאו חשבונות
+      no_accounts_found_description: לא נמצאו חשבונות ב-Enable Banking. כדאי לנסות לסנכרן שוב.
+    select_existing_account:
+      title: חיבור חשבון Enable Banking
+      all_linked: נראה שכל חשבונות Enable Banking כבר מחוברים.
+      try_after_sync: אם החיבור או הסנכרון בוצעו ממש עכשיו, אפשר לנסות שוב אחרי שהסנכרון יסתיים.
+      unlink_to_move: כדי לחבר חשבון אחר, צריך קודם לנתק אותו דרך תפריט הפעולות של החשבון.
+      balance: יתרה
+      link: חיבור
+      cancel: ביטול
+    setup_accounts:
+      title: הגדרת חשבונות Enable Banking שלך
+      header_subtitle: בחירת סוג החשבון המתאים לכל חשבון שיובא
+      choose_account_type: "יש לבחור את סוג החשבון המתאים לכל חשבון Enable Banking:"
+      skip_notice: "הדילוג נשמר: חשבונות שבוצע עליהם דילוג לא ייובאו ל-Sure עד שיחוברו לחשבון."
+      historical_data_range: "טווח הנתונים ההיסטוריים:"
+      sync_start_date_label: "סנכרון תנועות החל מתאריך:"
+      sync_start_date_help: לא חובה. אם השדה יישאר ריק, תיובא כל ההיסטוריה שהבנק מספק; כמה אחורה אפשר להגיע תלוי בבנק. אם נבחר תאריך, תנועות שקדמו לו לא ייובאו.
+      account_type_label: "סוג חשבון:"
+      account_types:
+        skip: דילוג על החשבון הזה
+        depository: חשבון עו״ש או חיסכון
+        credit_card: כרטיס אשראי
+        investment: חשבון השקעות
+        loan: הלוואה או משכנתא
+        other_asset: נכס אחר
+      subtype_labels:
+        depository: "תת-סוג חשבון:"
+        investment: "סוג השקעה:"
+        loan: "סוג הלוואה:"
+      subtype_messages:
+        credit_card: כרטיסי אשראי יוגדרו אוטומטית כחשבונות כרטיס אשראי.
+        other_asset: נכסים אחרים יוגדרו כנכסים כלליים.
+      balance: יתרה
+      create_accounts: יצירת חשבונות
+      creating_accounts: מתבצעת יצירת חשבונות...
+      cancel: ביטול
+      psd2_savings_notice: "לתשומת לבך: בחלק מחשבונות החיסכון המפוקחים בצרפת (Livret A, PEL, LEP, LDDS) הגישה דרך בנקאות פתוחה (PSD2) עשויה להיות מוגבלת או לא קיימת. אם חסר חשבון חיסכון, אפשר להוסיף אותו ידנית."
+      select_subtype: בחירת תת-סוג
+      select_type: בחירת סוג
+    new:
+      link_enable_banking_title: חיבור Enable Banking
+      session_expired: תוקף החיבור פג - נדרשת הרשאה מחדש
+      connected_bank: בנק מחובר
+      session_expires: "תוקף החיבור עד"
+      unknown: לא ידוע
+      connection: חיבור
+      configured: מוגדר
+      ready_to_connect: מוכן לחיבור בנק
+      sync: סנכרון
+      reconnect: חיבור מחדש
+      connect_bank: חיבור בנק
+      remove_confirm: להסיר את החיבור הזה?
+      remove: הסרה
+      add_connection: הוספת חיבור
+      not_configured: החיבור ל-Enable Banking לא הוגדר
+      not_configured_description: לפני שאפשר לחבר חשבונות Enable Banking, צריך להגדיר את החיבור ל-Enable Banking.
+      setup_steps_title: "שלבי ההגדרה:"
+      setup_step_1_html: "יש לעבור אל <strong>הגדרות ← ספקים</strong>"
+      setup_step_2_html: "יש לאתר את המקטע <strong>Enable Banking</strong>"
+      setup_step_3: יש להזין את פרטי הגישה שלך ל-Enable Banking
+      setup_step_4: יש לחזור לכאן כדי לחבר את החשבונות שלך
+      go_to_provider_settings: מעבר להגדרות הספקים
+    reauthorize:
+      invalid_redirect: כתובת ההרשאה שהתקבלה אינה תקינה. נא לנסות שוב.
+      reauthorization_failed: ההרשאה מחדש נכשלה
+    select_bank:
+      beta_label: בטא
+      cancel: ביטול
+      check_country: נא לבדוק את הגדרת קוד המדינה.
+      credentials_required: קודם יש להגדיר את פרטי הגישה ל-Enable Banking.
+      description: יש לבחור את הבנק שבו מנוהלים החשבונות שרוצים לחבר.
+      no_banks: אין בנקים זמינים במדינה או באזור הזה.
+      no_search_results: אין בנקים שתואמים לחיפוש.
+      search_label: חיפוש הבנק שלך
+      search_placeholder: חיפוש הבנק שלך...
+      title: בחירת הבנק שלך
+    update:
+      success: ההגדרות של Enable Banking עודכנו.

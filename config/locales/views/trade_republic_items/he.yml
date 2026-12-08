@@ -1,0 +1,179 @@
+---
+he:
+  providers:
+    trade_republic:
+      name: Trade Republic
+      connection_description: חיבור חשבון השקעות ב-Trade Republic באמצעות כניסה מאובטחת דרך האתר
+      institution_name: Trade Republic
+  trade_republic_items:
+    portfolio_categories:
+      brokerage: תיק מסחר
+      private_markets: שווקים פרטיים
+      interest_products: מוצרים נושאי ריבית
+      crypto_wallet: ארנק קריפטו
+    duplicate_connection: "החשבון הזה ב-Trade Republic כבר מחובר. החיבור החדש הוסר."
+    defaults:
+      name: Trade Republic
+    trade_republic_item:
+      deletion_in_progress: מתבצעת מחיקה
+      syncing: מתבצע סנכרון
+      requires_update: נדרש אימות מחדש
+      session_expires_in: "תוקף הכניסה יפוג בעוד %{time} (%{at})."
+      error: שגיאה
+      synced: סנכרון אחרון לפני %{time}. %{summary}.
+      never_synced: טרם בוצע סנכרון.
+      setup_accounts: הגדרת חשבונות
+      delete: מחיקה
+      accounts_need_setup: החשבון דורש הגדרה
+      accounts_need_setup_description: יש לחבר את חשבון Trade Republic שלך לחשבון ב-Sure.
+      no_accounts_discovered: עדיין לא אותר חשבון Trade Republic.
+      no_accounts_discovered_description: כדי לאתר את החשבון שלך, יש להשלים את הכניסה ולהפעיל סנכרון.
+      data_quality:
+        title: איכות הנתונים ופרטי הסנכרון
+        repair: תיקון הנתונים שיובאו
+        positions:
+          one: "אחזקה אחת"
+          other: "%{count} אחזקות"
+        unpriced:
+          one: "%{count} ללא מחיר עדכני"
+          other: "%{count} ללא מחיר עדכני"
+        events:
+          one: "פעולה אחת"
+          other: "%{count} פעולות"
+        unknown:
+          one: "פעולה לא מזוהה אחת"
+          other: "%{count} פעולות לא מזוהות"
+        pending_trade_details:
+          one: "פעולת השקעה אחת ממתינה לפרטים"
+          other: "%{count} פעולות השקעה ממתינות לפרטים"
+        expenses:
+          one: "הוצאה אחת ב-30 הימים האחרונים (%{amount})"
+          other: "%{count} הוצאות ב-30 הימים האחרונים (%{amount})"
+        reconciliation: "%{matched}/%{total} יתרות חשבון מותאמות"
+        sync_history: סנכרונים אחרונים
+        sync_status:
+          completed: הושלם
+          failed: נכשל
+          pending: ממתין
+          syncing: מתבצע סנכרון
+          stale: לא עדכני
+    setup_accounts:
+      page_title: הגדרת חשבון Trade Republic
+      dialog_title: הגדרת חשבון Trade Republic שלך
+      subtitle: חיבור חשבון ההשקעות שלך ב-Trade Republic.
+      info_box:
+        title: ייבוא מ-Trade Republic
+        items:
+          item_1: אחזקות נוכחיות עם מחירים וכמויות
+          item_2: פעולות מסחר שבוצעו (קניות ומכירות)
+          item_3: הפקדות, משיכות ותשלומי ריבית
+      status:
+        fetching_accounts: טעינת החשבון מ-Trade Republic...
+        no_accounts_found_title: לא נמצא חשבון.
+        no_accounts_found_description: לא נמצא חשבון Trade Republic. יש לוודא שהכניסה עדיין בתוקף.
+      available_accounts:
+        title: חשבון זמין
+        account_type_investment: תיק השקעות
+        account_type_cash: חשבון מזומן
+        account_type_crypto: חשבון קריפטו
+        account_summary: "%{account_type} • יתרה: %{balance}"
+        account_id: "מזהה חשבון: %{account_id}"
+      link_existing:
+        description: אפשר גם לחבר את חשבון Trade Republic שאותר לחשבון השקעות ידני קיים.
+        manual_account_option: "%{name} (%{balance})"
+        select_prompt: בחירת חשבון...
+      linked_accounts:
+        title: כבר מחוברים
+        linked_to_html: "מחובר אל: %{account}"
+      buttons:
+        refresh: רענון
+        cancel: ביטול
+        back_to_settings: חזרה להגדרות
+        create_selected_accounts: יצירת החשבונות שנבחרו
+        link: חיבור
+        done: סיום
+    sync:
+      errors:
+        phone_number_missing: חסר מספר הטלפון ל-Trade Republic.
+        reauthentication_required: אין כניסה פעילה ל-Trade Republic, או שתוקפה פג. יש לחבר מחדש דרך הגדרות ← ספקים.
+      status:
+        checking_credentials: בדיקת פרטי הגישה ל-Trade Republic...
+        importing_account: ייבוא חשבון Trade Republic...
+        checking_configuration: בדיקת הגדרות החשבונות...
+        accounts_need_setup:
+          one: חשבון Trade Republic אחד דורש הגדרה...
+          other: "%{count} חשבונות Trade Republic דורשים הגדרה..."
+        processing_activity: עיבוד אחזקות ופעולות...
+        calculating_balances: חישוב יתרות...
+    repair:
+      scheduled: תיקון הנתונים של Trade Republic תוזמן.
+    sync_status:
+      no_accounts: עדיין לא אותר חשבון Trade Republic
+      all_linked:
+        one: חשבון אחד מחובר
+        other: "%{count} חשבונות מחוברים"
+      partial: "מחוברים: %{linked}, דורשים הגדרה: %{unlinked}"
+    select_existing_account:
+      title: חיבור חשבון Trade Republic
+      no_accounts_available: עדיין אין חשבונות Trade Republic זמינים שאינם מחוברים.
+      run_sync_hint: "יש להשלים את הכניסה ולהפעיל סנכרון דרך הגדרות ← ספקים."
+      wait_for_sync: יש להמתין לסיום הסנכרון שמאתר את החשבון.
+      balance: יתרה
+      link: חיבור
+      cancel: ביטול
+    create:
+      success: פרטי Trade Republic נשמרו. כדי להשלים את החיבור, יש לאשר את הכניסה באפליקציית Trade Republic.
+    update:
+      success: ההגדרות של Trade Republic עודכנו בהצלחה.
+      pin_required: כדי לבצע אימות מחדש, יש להזין את קוד ה-PIN או הסיסמה ל-Trade Republic.
+    destroy:
+      success: החיבור ל-Trade Republic תוזמן למחיקה.
+      unlink_failed: לא ניתן היה לנתק את Trade Republic באופן מלא. החיבור נשמר כדי שאפשר יהיה לנסות שוב בבטחה.
+    select_accounts:
+      not_configured: Trade Republic לא הוגדרה.
+    initiate_login:
+      not_configured: Trade Republic לא הוגדרה.
+      pin_required: כדי להתחיל כניסה חדשה, יש להזין את קוד ה-PIN או הסיסמה ל-Trade Republic.
+      verification_required: "תהליך הכניסה התחיל. יש לאשר אותו (שיטת האימות: %{method}), ואז ללחוץ על ״אישור כניסה״."
+    initiate_qr_login:
+      not_configured: Trade Republic לא הוגדרה.
+    poll_login:
+      no_pending_login: אין כרגע כניסה שממתינה לאישור. יש להתחיל קודם כניסה חדשה.
+      login_expired: תוקף בקשת הכניסה פג. נא להתחיל מחדש.
+    poll_qr_login:
+      no_pending_login: אין כניסה באמצעות QR שממתינה לאישור.
+      success: החיבור ל-Trade Republic בוצע בהצלחה.
+    complete_login:
+      no_pending_login: אין כרגע כניסה שממתינה לאישור. יש להתחיל קודם כניסה חדשה.
+      approval_pending: הכניסה עדיין לא אושרה. יש לאשר אותה באפליקציית Trade Republic ואז לנסות שוב.
+      still_pending: הכניסה עדיין לא אושרה. יש לאשר אותה באפליקציית Trade Republic ואז לנסות שוב.
+      success: החיבור ל-Trade Republic בוצע בהצלחה.
+      login_expired: תוקף בקשת הכניסה פג. נא להתחיל מחדש.
+    link_existing_account:
+      not_found: החשבון או הגדרות Trade Republic לא נמצאו.
+      only_manual_investment: אפשר לחבר ל-Trade Republic רק חשבונות השקעות ידניים.
+      already_linked: החשבון הזה ב-Trade Republic כבר מחובר.
+      success: החיבור לחשבון Trade Republic בוצע בהצלחה.
+      processing_failed: החשבון חובר, אבל העיבוד הראשוני של הנתונים נכשל. תוזמן סנכרון; אם הנתונים נשארים חלקיים, כדאי לבדוק את יומן ניפוי השגיאות.
+      failed: חיבור חשבון Trade Republic נכשל.
+    complete_account_setup:
+      success:
+        one: חשבון Trade Republic אחד נוצר בהצלחה.
+        other: "%{count} חשבונות Trade Republic נוצרו בהצלחה."
+      none_selected: לא נבחרו חשבונות.
+      none_created: לא נוצרו חשבונות.
+      partial_failure:
+        one: לא ניתן היה להשלים את ההגדרה של אחד מחשבונות Trade Republic שנבחרו. כדאי לבדוק את יומן ניפוי השגיאות ולנסות שוב.
+        other: "לא ניתן היה להשלים את ההגדרה של %{count} מחשבונות Trade Republic שנבחרו. כדאי לבדוק את יומן ניפוי השגיאות ולנסות שוב."
+    activities:
+      labels:
+        contribution: הפקדה
+        withdrawal: משיכה
+        interest: ריבית
+        dividend: דיבידנד
+        card_payment: תשלום בכרטיס
+        cash_withdrawal: משיכת מזומן
+        card_fee: עמלת כרטיס
+        card_refund: זיכוי לכרטיס
+        tax_refund: החזר מס
+        round_up: עיגול כלפי מעלה
