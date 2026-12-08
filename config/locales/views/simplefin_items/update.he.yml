@@ -1,0 +1,7 @@
+he:
+  simplefin_items:
+    update:
+      success: "החיבור ל-SimpleFIN עודכן."
+      errors:
+        blank_token: "חסר טוקן גישה של SimpleFIN. כדי להמשיך, יש להזין טוקן או להשתמש ב״חיבור חשבונות קיימים״."
+        update_failed: "עדכון החיבור ל-SimpleFIN נכשל: %{message}"

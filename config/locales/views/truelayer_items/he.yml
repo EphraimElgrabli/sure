@@ -1,0 +1,113 @@
+---
+he:
+  truelayer_items:
+    default_name: חיבור TrueLayer
+    redirect_blocked: לא ניתן היה לפתוח את TrueLayer. נא לנסות שוב.
+    create:
+      success: פרטי הגישה של TrueLayer נשמרו. עכשיו אפשר לחבר בנק.
+    update:
+      success: פרטי הגישה של TrueLayer עודכנו.
+    destroy:
+      success: החיבור ל-TrueLayer תוזמן למחיקה.
+    connect:
+      credentials_required: יש להוסיף קודם את ה-Client ID ואת ה-Client secret של TrueLayer.
+    sync:
+      not_connected: יש לחבר בנק לפני הסנכרון.
+    callback:
+      authorization_error: "ההרשאה מול TrueLayer נכשלה: %{error}"
+      authorization_failed: "לא ניתן היה להשלים את החיבור ל-TrueLayer: %{message}"
+      invalid_callback: תוקף הכניסה ל-TrueLayer פג, או שהיא לא תואמת להפעלה הנוכחית. יש להתחיל מחדש.
+      success: הבנק חובר. החשבונות שלך מיובאים כעת, ואפשר יהיה להגדיר אותם בתום הסנכרון.
+    truelayer_item:
+      consent_expiring: "תוקף הגישה לבנק יפוג בתאריך %{date}"
+      delete: מחיקת החיבור
+      deletion_in_progress: מתבצעת מחיקה...
+      error: שגיאה
+      history_missed: היסטוריה ישנה יותר לא יובאה. יש לחבר מחדש כדי לאחזר אותה.
+      no_accounts_description: בחיבור הזה עדיין אין חשבונות מחוברים.
+      no_accounts_title: אין חשבונות
+      reconnect: חיבור מחדש
+      requires_update: יש לחבר את הבנק מחדש כדי להמשיך לסנכרן
+      setup_action: הגדרת חשבונות חדשים
+      setup_description: "%{linked} מתוך %{total} חשבונות מחוברים. יש לבחור סוג חשבון לכל אחד מחשבונות TrueLayer החדשים שיובאו."
+      setup_needed: חשבונות חדשים מוכנים להגדרה
+      status: "סנכרון אחרון לפני %{timestamp}"
+      status_never: טרם בוצע סנכרון
+      status_with_summary: "סנכרון אחרון לפני %{timestamp} • %{summary}"
+      syncing: מתבצע סנכרון...
+      sync_status:
+        no_accounts: לא נמצאו חשבונות
+        synced:
+          one: חשבון אחד סונכרן
+          other: "%{count} חשבונות סונכרנו"
+        partial_setup:
+          one: "סונכרנו: %{linked}, דורש הגדרה: %{unlinked}"
+          other: "סונכרנו: %{linked}, דורשים הגדרה: %{unlinked}"
+    subtype_select:
+      placeholder:
+        subtype: בחירת תת-סוג
+        type: בחירת סוג
+    setup_accounts:
+      account_type_label: "סוג חשבון:"
+      all_accounts_linked: כל החשבונות שלך ב-TrueLayer כבר הוגדרו.
+      cancel: ביטול
+      choose_account_type: "יש לבחור את סוג החשבון המתאים לכל חשבון TrueLayer:"
+      create_accounts: יצירת חשבונות
+      creating_accounts: מתבצעת יצירת חשבונות...
+      kind_account: חשבון בנק
+      kind_card: כרטיס
+      no_accounts_to_setup: אין חשבונות להגדרה
+      page_title: הגדרת חשבונות TrueLayer
+      subtitle: יש לבחור את סוג החשבון המתאים לכל אחד מהחשבונות שיובאו
+      sync_start_date_help: תנועות שקדמו לתאריך הזה לא ייכללו. אפשר להשאיר ריק כדי לשמור את כל מה שהבנק סיפק.
+      sync_start_date_label: ייבוא תנועות מתאריך
+      title: הגדרת החשבונות שלך ב-TrueLayer
+      account_types:
+        skip: דילוג על החשבון הזה
+        depository: חשבון עו״ש או חיסכון
+        credit_card: כרטיס אשראי
+        loan: הלוואה או משכנתא
+      subtype_labels:
+        depository: "תת-סוג חשבון:"
+        credit_card: ""
+        loan: "סוג הלוואה:"
+      subtype_messages:
+        credit_card: כרטיסי אשראי יוגדרו אוטומטית כחשבונות כרטיס אשראי.
+    complete_account_setup:
+      all_skipped: בוצע דילוג על כל החשבונות. לא נוצרו חשבונות.
+      creation_failed: "יצירת החשבונות נכשלה: %{error}"
+      success:
+        one: נוצר חשבון אחד.
+        other: נוצרו %{count} חשבונות.
+    select_existing_account:
+      cancel: ביטול
+      description: יש לבחור את חשבון TrueLayer לחיבור. התנועות שלו יסתנכרנו לחשבון הזה.
+      link_account: חיבור חשבון
+      no_accounts: אין חשבונות TrueLayer שאינם מחוברים. יש לחבר קודם בנק דרך הגדרות ← ספקים.
+      title: "חיבור החשבון %{account_name} ל-TrueLayer"
+    link_existing_account:
+      already_linked: חשבון ה-TrueLayer הזה כבר מחובר לחשבון אחר.
+      only_manual: אפשר לחבר ל-TrueLayer רק חשבונות ידניים.
+      success: "החשבון %{account_name} חובר ל-TrueLayer."
+  settings:
+    providers:
+      truelayer_panel:
+        client_id_label: Client ID
+        client_id_placeholder: לדוגמה sure-abc123 (ב-Mock Bank המזהה מתחיל ב-sandbox)
+        client_secret_label: Client secret
+        client_secret_placeholder_new: יש להדביק את ה-Client secret
+        client_secret_placeholder_update: יש להשאיר ריק כדי לשמור את ה-Client secret הנוכחי
+        connect_bank: חיבור בנק
+        consent_expires: "תוקף הגישה לבנק יפוג בתאריך %{date}"
+        reconnect: חיבור מחדש
+        reconnect_required: נדרש חיבור מחדש
+        remove: הסרה
+        remove_confirm: להסיר את החיבור לבנק הזה? החשבונות המחוברים ישמרו את ההיסטוריה שלהם, אבל יפסיקו להסתנכרן.
+        save_credentials: שמירת פרטי הגישה
+        step_1_html: "יש ליצור אפליקציה ב-%{link} ולהעתיק את ה-Client ID ואת ה-Client secret שלה."
+        step_2_html: "יש להוסיף את %{callback_url} לשדה Allowed redirect URIs של האפליקציה."
+        step_3: יש לשמור את פרטי הגישה למטה ואז לחבר בנק. ההיסטוריה המלאה מיובאת ל-Sure בדקות הספורות שאחרי אישור הגישה.
+        step_4: בנקים בבריטניה מבקשים לחבר מחדש כל 90 יום; לפני שתוקף הגישה פג, יופיע ב-Sure כפתור ״חיבור מחדש״.
+        sync: סנכרון
+        syncing: מתבצע סנכרון...
+        update_credentials: עדכון פרטי הגישה

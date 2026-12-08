@@ -1,0 +1,282 @@
+---
+he:
+  questrade_items:
+    default_name: "חיבור Questrade"
+    # Model method strings (i18n for item_model.rb)
+    sync_status:
+      no_accounts: "לא נמצאו חשבונות"
+      synced:
+        one: "חשבון אחד סונכרן"
+        other: "%{count} חשבונות סונכרנו"
+      synced_with_setup: "סונכרנו: %{linked}, דורשים הגדרה: %{unlinked}"
+    institution_summary:
+      none: "אין מוסדות פיננסיים מחוברים"
+      count:
+        one: "מוסד פיננסי אחד"
+        other: "%{count} מוסדות פיננסיים"
+    errors:
+      provider_not_configured: "הספק Questrade לא הוגדר"
+
+    # Syncer status messages
+    sync:
+      status:
+        importing: "ייבוא חשבונות מ-Questrade..."
+        processing: "עיבוד אחזקות ופעילות..."
+        calculating: "חישוב יתרות..."
+        importing_data: "ייבוא נתוני החשבונות..."
+        checking_setup: "בדיקת הגדרות החשבונות..."
+        needs_setup: "חשבונות שדורשים הגדרה: %{count}..."
+      success: "הסנכרון התחיל"
+
+    # Panel (settings view)
+    panel:
+      eyebrow: "הגדרה · ממחשב בלבד"
+      help_text: "תיעוד ה-API של Questrade"
+      disconnect: "ניתוק"
+      disconnect_confirm: "לנתק את Questrade? החיבור יוסר, והחשבונות שסונכרנו דרכו ינותקו."
+      steps:
+        s1_html: 'יש להיכנס מדפדפן במחשב אל <a href="https://my.questrade.com" target="_blank" rel="noopener noreferrer" class="text-primary font-medium underline">פורטל Questrade</a>. הגדרות ה-API לא זמינות באפליקציה לנייד.'
+        s2: "יש לפתוח את Settings, ותחת General settings לערוך את IQ API settings."
+        s3_html: "בחלון API access, יש ללחוץ על <strong>Manage</strong> תחת <strong>My applications</strong>."
+        s4: "יש לרשום אפליקציה אישית עם שם ותיאור, ואז לשמור."
+        s5: "יש להוסיף מכשיר חדש ולהפיק טוקן."
+        s6: "יש להדביק למטה את הטוקן שהופק ולשמור."
+      setup_instructions: "הוראות הגדרה:"
+      step_1: "יש להיכנס ללוח הבקרה של Questrade כדי לקבל את פרטי הגישה"
+      step_2: "יש להזין למטה את פרטי הגישה וללחוץ על כפתור השמירה"
+      step_3: "לאחר חיבור מוצלח, יש לעבור ללשונית ״חשבונות״ כדי להגדיר חשבונות חדשים"
+      field_descriptions: "תיאור השדות:"
+      optional: "(לא חובה)"
+      required: "(חובה)"
+      optional_with_default: "(לא חובה, ברירת המחדל: %{default_value})"
+      save_button: "שמירת ההגדרות"
+      update_button: "עדכון ההגדרות"
+      token_refresh_hint: "הטוקנים של Questrade מתחדשים אוטומטית בכל סנכרון של החשבונות. אם חיבור לא היה בשימוש יותר מ-7 ימים ותוקפו פג, אפשר להדביק כאן טוקן חדש ולהפעיל את החיבור מחדש בלי לנתק אותו."
+      status_configured_html: "ההגדרה הושלמה והחיבור מוכן לשימוש. אפשר לעבור ללשונית <a href=\"%{accounts_path}\" class=\"link\">חשבונות</a> כדי לנהל ולהגדיר חשבונות."
+      status_not_configured: "לא הוגדר"
+      fields:
+        refresh_token:
+          label: "טוקן רענון"
+          description: "טוקן הרענון שלך מ-Questrade"
+          placeholder_new: "יש להדביק כאן את טוקן הרענון"
+          placeholder_update: "כדי לעדכן, יש להזין טוקן רענון חדש"
+        api_server:
+          label: "שרת API"
+          description: "שרת ה-API שלך ב-Questrade"
+          placeholder_new: "יש להדביק כאן את שרת ה-API"
+          placeholder_update: "כדי לעדכן, יש להזין שרת API חדש"
+
+    # CRUD success messages
+    create:
+      success: "החיבור ל-Questrade נוצר בהצלחה"
+    update:
+      success: "החיבור ל-Questrade עודכן"
+    destroy:
+      success: "החיבור ל-Questrade הוסר"
+    index:
+      title: "חיבורי Questrade"
+
+    # Loading states
+    loading:
+      loading_message: "טעינת חשבונות Questrade..."
+      loading_title: "טעינה"
+
+    # Account linking
+    link_accounts:
+      all_already_linked:
+        one: "החשבון שנבחר (%{names}) כבר מחובר"
+        other: "כל %{count} החשבונות שנבחרו כבר מחוברים: %{names}"
+      api_error: "שגיאת API: %{message}"
+      invalid_account_names:
+        one: "לא ניתן לחבר חשבון ללא שם"
+        other: "לא ניתן לחבר %{count} חשבונות ללא שם"
+      link_failed: "חיבור החשבונות נכשל"
+      no_accounts_selected: "נא לבחור לפחות חשבון אחד"
+      no_api_key: "לא נמצא מפתח API של Questrade. יש להגדיר אותו בהגדרות הספקים."
+      partial_invalid: "חשבונות שחוברו בהצלחה: %{created_count}. חשבונות שכבר היו מחוברים: %{already_linked_count}. חשבונות עם שם לא תקין: %{invalid_count}"
+      partial_success: "חשבונות שחוברו בהצלחה: %{created_count}. חשבונות שכבר היו מחוברים (%{already_linked_count}): %{already_linked_names}"
+      success:
+        one: "חשבון אחד חובר בהצלחה"
+        other: "%{count} חשבונות חוברו בהצלחה"
+
+    # Provider item display (used in _item partial)
+    questrade_item:
+      kind: ברוקר
+      accounts_need_setup: "יש חשבונות שדורשים הגדרה"
+      delete: "מחיקת החיבור"
+      deletion_in_progress: "מתבצעת מחיקה..."
+      error: "שגיאה"
+      more_accounts_available:
+        one: "חשבון נוסף אחד זמין"
+        other: "%{count} חשבונות נוספים זמינים"
+      no_accounts_description: "בחיבור הזה עדיין אין חשבונות מחוברים."
+      no_accounts_title: "אין חשבונות"
+      provider_name: "Questrade"
+      requires_update: "החיבור דורש עדכון"
+      setup_action: "הגדרת חשבונות חדשים"
+      setup_description: "%{linked} מתוך %{total} חשבונות מחוברים. יש לבחור סוג חשבון לכל אחד מחשבונות Questrade החדשים שיובאו."
+      setup_needed: "חשבונות חדשים מוכנים להגדרה"
+      status: "סנכרון אחרון לפני %{timestamp}"
+      status_never: "טרם בוצע סנכרון"
+      status_with_summary: "סנכרון אחרון לפני %{timestamp} - %{summary}"
+      syncing: "מתבצע סנכרון..."
+      total: "סה״כ"
+      unlinked: "לא מחוברים"
+      update_credentials: "עדכון פרטי הגישה"
+
+    # Select accounts view
+    select_accounts:
+      accounts_selected: "חשבונות נבחרו"
+      api_error: "שגיאת API: %{message}"
+      cancel: "ביטול"
+      configure_name_in_provider: "לא ניתן לייבא - יש להגדיר שם לחשבון ב-Questrade"
+      description: "יש לבחור את החשבונות שרוצים לחבר לחשבון שלך ב-%{product_name}."
+      link_accounts: "חיבור החשבונות שנבחרו"
+      no_accounts_found: "לא נמצאו חשבונות. יש לבדוק את הגדרת מפתח ה-API."
+      no_api_key: "מפתח ה-API של Questrade לא הוגדר. יש להגדיר אותו בהגדרות."
+      no_credentials_configured: "יש להגדיר קודם את פרטי הגישה ל-Questrade בהגדרות הספקים."
+      no_name_placeholder: "(ללא שם)"
+      title: "בחירת חשבונות Questrade"
+
+    # Select existing account view
+    select_existing_account:
+      page_title: "חיבור חשבון Questrade"
+      dialog_title: "חיבור לחשבון Questrade"
+      linking_label: "החשבון לחיבור"
+      none_available: "אין חשבונות Questrade פנויים לחיבור."
+      buttons:
+        cancel: "ביטול"
+        link: "חיבור"
+      account_already_linked: "החשבון הזה כבר מחובר לספק"
+      all_accounts_already_linked: "כל חשבונות Questrade כבר מחוברים"
+      api_error: "שגיאת API: %{message}"
+      balance_label: "יתרה:"
+      cancel: "ביטול"
+      cancel_button: "ביטול"
+      configure_name_in_provider: "לא ניתן לייבא - יש להגדיר שם לחשבון ב-Questrade"
+      connect_hint: "יש לחבר חשבון Questrade כדי להפעיל סנכרון אוטומטי."
+      description: "יש לבחור חשבון Questrade לחיבור לחשבון הזה. התנועות יסונכרנו וכפילויות יוסרו אוטומטית."
+      header: "חיבור ל-Questrade"
+      link_account: "חיבור חשבון"
+      link_button: "חיבור החשבון הזה"
+      linking_to: "חיבור אל:"
+      no_account_specified: "לא צוין חשבון"
+      no_accounts: "לא נמצאו חשבונות Questrade פנויים לחיבור."
+      no_accounts_found: "לא נמצאו חשבונות Questrade. יש לבדוק את הגדרת מפתח ה-API."
+      no_api_key: "מפתח ה-API של Questrade לא הוגדר. יש להגדיר אותו בהגדרות."
+      no_credentials_configured: "יש להגדיר קודם את פרטי הגישה ל-Questrade בהגדרות הספקים."
+      no_name_placeholder: "(ללא שם)"
+      settings_link: "מעבר להגדרות הספקים"
+      subtitle: "חיבור החשבון הזה לאחד החשבונות שלך ב-Questrade"
+      title: "חיבור החשבון %{account_name} ל-Questrade"
+
+    # Link existing account
+    link_existing_account:
+      account_already_linked: "החשבון הזה כבר מחובר לספק"
+      api_error: "שגיאת API: %{message}"
+      invalid_account_name: "לא ניתן לחבר חשבון ללא שם"
+      provider_account_already_linked: "חשבון ה-Questrade הזה כבר מחובר לחשבון אחר"
+      provider_account_not_found: "חשבון Questrade לא נמצא"
+      missing_parameters: "חסרים פרמטרים נדרשים"
+      no_api_key: "לא נמצא מפתח API של Questrade. יש להגדיר אותו בהגדרות הספקים."
+      success: "החשבון %{account_name} חובר בהצלחה ל-Questrade"
+
+    # Setup accounts wizard
+    setup_accounts:
+      page_title: "הגדרת חשבונות Questrade"
+      dialog_title: "הגדרת החשבונות שלך ב-Questrade"
+      all_linked: "כל חשבונות Questrade כבר מחוברים."
+      import_as: "ייבוא בתור"
+      buttons:
+        cancel: "ביטול"
+        create: "יצירת חשבונות"
+        done: "סיום"
+      types:
+        investment: "השקעה"
+        depository: "מזומן / עו״ש"
+        skip: "דילוג על החשבון הזה"
+      account_type_label: "סוג חשבון:"
+      accounts_count:
+        one: "חשבון אחד זמין"
+        other: "%{count} חשבונות זמינים"
+      all_accounts_linked: "כל החשבונות שלך ב-Questrade כבר הוגדרו."
+      api_error: "שגיאת API: %{message}"
+      creating: "מתבצעת יצירת חשבונות..."
+      fetch_failed: "אחזור החשבונות נכשל"
+      import_selected: "ייבוא החשבונות שנבחרו"
+      instructions: "יש לבחור את החשבונות לייבוא מ-Questrade. אפשר לבחור כמה חשבונות."
+      no_accounts: "לא נמצאו בחיבור Questrade הזה חשבונות פנויים לחיבור."
+      no_accounts_to_setup: "אין חשבונות להגדרה"
+      no_api_key: "מפתח ה-API של Questrade לא הוגדר. יש לבדוק את הגדרות החיבור."
+      select_all: "בחירת הכול"
+      account_types:
+        skip: "דילוג על החשבון הזה"
+        depository: "חשבון עו״ש או חיסכון"
+        credit_card: "כרטיס אשראי"
+        investment: "חשבון השקעות"
+        crypto: "חשבון קריפטו"
+        loan: "הלוואה או משכנתא"
+        other_asset: "נכס אחר"
+      subtype_labels:
+        depository: "תת-סוג חשבון:"
+        credit_card: ""
+        investment: "סוג השקעה:"
+        crypto: ""
+        loan: "סוג הלוואה:"
+        other_asset: ""
+      subtype_messages:
+        credit_card: "כרטיסי אשראי יוגדרו אוטומטית כחשבונות כרטיס אשראי."
+        other_asset: "לנכסים אחרים אין צורך באפשרויות נוספות."
+        crypto: "חשבונות קריפטו יוגדרו למעקב אחר אחזקות ותנועות."
+      subtypes:
+        depository:
+          checking: "עו״ש"
+          savings: "חיסכון"
+          hsa: "חשבון חיסכון רפואי (HSA)"
+          cd: "תעודת פיקדון (CD)"
+          money_market: "חשבון שוק הכסף"
+        investment:
+          brokerage: "חשבון מסחר"
+          pension: "פנסיה"
+          retirement: "חיסכון לפרישה"
+          "401k": "\u200E401(k)"
+          roth_401k: "Roth 401(k)"
+          "403b": "\u200E403(b)"
+          tsp: "תוכנית החיסכון Thrift"
+          "529_plan": "תוכנית 529"
+          hsa: "חשבון חיסכון רפואי (HSA)"
+          mutual_fund: "קרן נאמנות"
+          ira: "IRA מסורתי"
+          roth_ira: "Roth IRA"
+          angel: "השקעת אנג׳ל"
+        loan:
+          mortgage: "משכנתא"
+          student: "הלוואת סטודנטים"
+          auto: "הלוואת רכב"
+          other: "הלוואה אחרת"
+      balance: "יתרה"
+      cancel: "ביטול"
+      choose_account_type: "יש לבחור את סוג החשבון המתאים לכל חשבון Questrade:"
+      create_accounts: "יצירת חשבונות"
+      creating_accounts: "מתבצעת יצירת חשבונות..."
+      historical_data_range: "טווח הנתונים ההיסטוריים:"
+      subtitle: "יש לבחור איך לייבא כל חשבון"
+      sync_start_date_help: "יש לבחור כמה זמן אחורה לסנכרן את היסטוריית התנועות."
+      sync_start_date_label: "סנכרון תנועות החל מתאריך:"
+      title: "הגדרת החשבונות שלך ב-Questrade"
+
+    # Complete account setup
+    setup_required:
+      title: קודם יש לחבר את Questrade
+      not_configured_title: Questrade עדיין לא מחוברת
+      not_configured_description: יש להוסיף את החיבור ל-Questrade בהגדרות הספקים, ואז לחזור לכאן כדי לחבר חשבונות.
+      go_to_provider_settings: מעבר להגדרות הספקים
+    complete_account_setup:
+      all_skipped: "בוצע דילוג על כל החשבונות. לא נוצרו חשבונות."
+      creation_failed: "יצירת החשבונות נכשלה: %{error}"
+      no_accounts: "אין חשבונות להגדרה."
+      success: "חשבונות שנוצרו בהצלחה: %{count}."
+
+    # Preload accounts
+    preload_accounts:
+      no_credentials_configured: "יש להגדיר קודם את פרטי הגישה ל-Questrade בהגדרות הספקים."

@@ -1,0 +1,135 @@
+---
+he:
+  providers:
+    monobank:
+      name: Monobank
+      description: חיבור כרטיסים וקופות של הבנק האוקראיני Monobank באמצעות טוקן API אישי
+  family:
+    monobank:
+      create_monobank_item:
+        default_name: חיבור Monobank
+  monobank_account:
+    jar_fallback: קופת Monobank
+    card_types:
+      black: כרטיס שחור
+      white: כרטיס לבן
+      platinum: כרטיס פלטינום
+      iron: כרטיס ברזל
+      yellow: כרטיס צהוב
+      eaid: כרטיס eAid
+      fop: חשבון עסקי
+      jar: קופה
+      unknown: כרטיס Monobank
+  monobank_item:
+    errors:
+      account_processing_failed: לא ניתן היה לסנכרן את חשבון Monobank
+      account_sync_schedule_failed: לא ניתן היה לתזמן את סנכרון חשבון Monobank
+      transactions_failed: לא ניתן היה לטעון את דף החשבון מ-Monobank
+      sync_failed: לא ניתן היה לסנכרן את החיבור ל-Monobank
+    sync:
+      status:
+        importing: ייבוא חשבונות מ-Monobank...
+        checking_setup: בדיקת הגדרות החשבונות...
+        needs_setup:
+          one: חשבון אחד דורש הגדרה...
+          other: "%{count} חשבונות דורשים הגדרה..."
+        processing: עיבוד תנועות...
+        calculating: חישוב יתרות...
+    sync_status:
+      no_accounts: לא נמצאו חשבונות
+      all_synced:
+        one: חשבון אחד סונכרן
+        other: "%{count} חשבונות סונכרנו"
+      partial: "סונכרנו: %{linked}, דורשים הגדרה: %{unlinked}"
+    institution_summary:
+      none: אין מוסדות פיננסיים מחוברים
+      one: מוסד פיננסי אחד
+      count:
+        one: מוסד פיננסי אחד
+        other: "%{count} מוסדות פיננסיים"
+  monobank_items:
+    provider_panel:
+      default_connection_name: חיבור Monobank
+      add_connection: הוספת חיבור Monobank
+      update_connection: עדכון החיבור
+      connection_name_label: שם החיבור
+      connection_name_placeholder: ה-Monobank שלי
+      access_token_label: טוקן API אישי
+      access_token_placeholder: הדבקת הטוקן האישי שלך מ-Monobank
+      keep_access_token_placeholder: יש להשאיר ריק כדי לשמור את הטוקן הקיים
+      setup_accounts: הגדרת חשבונות
+      syncing: מתבצע סנכרון...
+      sync: סנכרון
+      disconnect: ניתוק
+      disconnect_confirm: "לנתק את %{name}?"
+      rate_limit_notice: Monobank מאפשרת בקשה אחת בדקה, ולכן כל סנכרון טוען רק כמה חשבונות, וההיסטוריה הישנה יותר מגיעה לאורך כמה סנכרונים.
+    create:
+      success: החיבור ל-Monobank נשמר.
+    update:
+      success: החיבור ל-Monobank עודכן.
+    destroy:
+      success: החיבור ל-Monobank תוזמן למחיקה.
+      unlink_failed: לא ניתן היה לנתק את החיבור ל-Monobank
+    select_accounts:
+      title: חיבור חשבונות Monobank
+      description: יש לבחור את הכרטיסים או הקופות של Monobank להוספה.
+      no_accounts_found: לא נמצאו חשבונות Monobank שאינם מחוברים.
+      no_credentials_configured: קודם יש להגדיר את Monobank בהגדרות הספקים.
+      cancel: ביטול
+      link_accounts: חיבור חשבונות
+    link_accounts:
+      success:
+        one: חשבון Monobank אחד חובר.
+        other: "%{count} חשבונות Monobank חוברו."
+      no_accounts_selected: יש לבחור לפחות חשבון אחד.
+      no_credentials_configured: קודם יש להגדיר את Monobank בהגדרות הספקים.
+      unsupported_account_type: Monobank לא תומכת בסוג החשבון הזה.
+      link_failed: לא חובר אף חשבון.
+    select_existing_account:
+      title: "חיבור חשבון Monobank לחשבון %{account_name}"
+      description: יש לבחור חשבון Monobank שאינו מחובר, כדי לחבר אותו לחשבון הזה.
+      no_accounts_found: לא נמצאו חשבונות Monobank שאינם מחוברים.
+      no_credentials_configured: קודם יש להגדיר את Monobank בהגדרות הספקים.
+      account_already_linked: החשבון הזה כבר מחובר לספק.
+      cancel: ביטול
+      link_account: חיבור חשבון
+    link_existing_account:
+      success: "חשבון Monobank חובר לחשבון %{account_name}."
+      account_already_linked: החשבון הזה כבר מחובר לספק.
+      monobank_account_already_linked: החשבון הזה ב-Monobank כבר מחובר.
+      no_account_selected: יש לבחור חשבון Monobank לחיבור.
+    setup_accounts:
+      title: חיבור חשבונות Monobank
+      subtitle: בחירת אופן ההצגה ב-Sure של כל כרטיס או קופה מ-Monobank.
+      no_credentials: קודם יש להגדיר את פרטי הגישה ל-Monobank.
+      api_error: לא ניתן היה לרענן את החשבונות מ-Monobank, ולכן מוצגים החשבונות שנשמרו בסנכרון האחרון.
+      no_accounts_to_setup: אין חשבונות להגדרה
+      all_accounts_linked: כל חשבונות Monobank כבר מחוברים.
+      choose_account_type: בחירת סוג חשבון
+      choose_account_type_description: אפשר לדלג על חשבונות שאין צורך לעקוב אחריהם.
+      account_type_label: סוג חשבון
+      account_types:
+        skip: דילוג
+        depository: מזומן
+      create_accounts: יצירת חשבונות
+      cancel: ביטול
+    complete_account_setup:
+      success:
+        one: חשבון Monobank אחד נוצר.
+        other: "%{count} חשבונות Monobank נוצרו."
+      all_skipped: לא נוצרו חשבונות Monobank.
+      no_accounts: לא נבחרו חשבונות Monobank.
+      creation_failed: לא ניתן היה ליצור את חשבונות Monobank.
+    monobank_item:
+      deletion_in_progress: מתבצעת מחיקה
+      syncing: מתבצע סנכרון
+      error: שגיאה
+      status: "סנכרון אחרון לפני %{timestamp}"
+      status_with_summary: "סנכרון אחרון לפני %{timestamp} · %{summary}"
+      status_never: טרם בוצע סנכרון
+      delete: מחיקה
+      setup_needed: נדרשת הגדרת חשבונות
+      setup_description: "%{linked} מתוך %{total} חשבונות מחוברים."
+      setup_action: הגדרת חשבונות
+      no_accounts_title: עדיין לא יובאו חשבונות
+      no_accounts_description: יש לטעון את החשבונות מ-Monobank ולבחור אילו מהם לחבר.

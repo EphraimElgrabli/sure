@@ -1,0 +1,206 @@
+---
+he:
+  redbark_items:
+    default_name: "חיבור Redbark"
+    # Model method strings (i18n for item_model.rb)
+    sync_status:
+      no_accounts: "לא נמצאו חשבונות"
+      synced:
+        one: "חשבון אחד סונכרן"
+        other: "%{count} חשבונות סונכרנו"
+      synced_with_setup: "סונכרנו: %{linked}, דורשים הגדרה: %{unlinked}"
+    institution_summary:
+      none: "אין מוסדות פיננסיים מחוברים"
+      count:
+        one: "מוסד פיננסי אחד"
+        other: "%{count} מוסדות פיננסיים"
+    errors:
+      provider_not_configured: "הספק Redbark לא הוגדר"
+
+    # Syncer status messages
+    sync:
+      status:
+        importing: "ייבוא חשבונות מ-Redbark..."
+        processing: "עיבוד תנועות..."
+        calculating: "חישוב יתרות..."
+        importing_data: "ייבוא נתוני החשבונות..."
+        checking_setup: "בדיקת הגדרות החשבונות..."
+        needs_setup: "חשבונות שדורשים הגדרה: %{count}..."
+      success: "הסנכרון התחיל"
+
+    # Panel (settings view)
+    panel:
+      step_1: "יש ליצור מפתח API בכתובת app.redbark.com, תחת Settings"
+      step_2: "יש להזין למטה את מפתח ה-API וללחוץ על כפתור השמירה"
+      step_3: "לאחר חיבור מוצלח, יש לעבור ללשונית ״חשבונות״ כדי להגדיר חשבונות חדשים"
+      optional: "(לא חובה)"
+      optional_with_default: "(לא חובה, ברירת המחדל: %{default_value})"
+      save_button: "שמירת ההגדרות"
+      update_button: "עדכון ההגדרות"
+      fields:
+        api_key:
+          label: "מפתח API"
+          placeholder_new: "rbk_live_..."
+          placeholder_update: "כדי לעדכן, יש להזין מפתח API חדש"
+
+    # CRUD success messages
+    create:
+      success: "החיבור ל-Redbark נוצר בהצלחה"
+    update:
+      success: "החיבור ל-Redbark עודכן"
+    destroy:
+      success: "החיבור ל-Redbark הוסר"
+      unlink_failed:
+        one: "לא ניתן היה לנתק חשבון אחד. נא לנסות שוב."
+        other: "לא ניתן היה לנתק %{count} חשבונות. נא לנסות שוב."
+    index:
+      title: "חיבורי Redbark"
+
+    # Loading states
+    loading:
+      loading_message: "טעינת חשבונות Redbark..."
+      loading_title: "טעינה"
+
+    # Provider item display (used in _item partial)
+    redbark_item:
+      accounts_need_setup: "יש חשבונות שדורשים הגדרה"
+      delete: "מחיקת החיבור"
+      deletion_in_progress: "מתבצעת מחיקה..."
+      error: "שגיאה"
+      more_accounts_available:
+        one: "חשבון נוסף אחד זמין"
+        other: "%{count} חשבונות נוספים זמינים"
+      no_accounts_description: "בחיבור הזה עדיין אין חשבונות מחוברים."
+      no_accounts_title: "אין חשבונות"
+      provider_name: "Redbark"
+      requires_update: "החיבור דורש עדכון"
+      setup_action: "הגדרת חשבונות חדשים"
+      setup_description: "%{linked} מתוך %{total} חשבונות מחוברים. יש לבחור סוג חשבון לכל אחד מחשבונות Redbark החדשים שיובאו."
+      setup_needed: "חשבונות חדשים מוכנים להגדרה"
+      status: "סנכרון אחרון לפני %{timestamp}"
+      status_never: "טרם בוצע סנכרון"
+      status_with_summary: "סנכרון אחרון לפני %{timestamp} - %{summary}"
+      syncing: "מתבצע סנכרון..."
+      total: "סה״כ"
+      unlinked: "לא מחוברים"
+      update_credentials: "עדכון פרטי הגישה"
+
+    # Select accounts view
+    select_accounts:
+      accounts_selected: "חשבונות נבחרו"
+      api_error: "שגיאת API: %{message}"
+      cancel: "ביטול"
+      configure_name_in_provider: "לא ניתן לייבא - יש להגדיר שם לחשבון ב-Redbark"
+      description: "יש לבחור את החשבונות שרוצים לחבר לחשבון שלך ב-%{product_name}."
+      link_accounts: "חיבור החשבונות שנבחרו"
+      no_accounts_found: "לא נמצאו חשבונות. יש לבדוק את הגדרת מפתח ה-API."
+      no_api_key: "מפתח ה-API של Redbark לא הוגדר. יש להגדיר אותו בהגדרות."
+      no_credentials_configured: "יש להגדיר קודם את פרטי הגישה ל-Redbark בהגדרות הספקים."
+      no_name_placeholder: "(ללא שם)"
+      title: "בחירת חשבונות Redbark"
+
+    # Select existing account view
+    select_existing_account:
+      account_already_linked: "החשבון הזה כבר מחובר לספק"
+      all_accounts_already_linked: "כל חשבונות Redbark כבר מחוברים"
+      api_error: "שגיאת API: %{message}"
+      balance_label: "יתרה:"
+      cancel: "ביטול"
+      cancel_button: "ביטול"
+      configure_name_in_provider: "לא ניתן לייבא - יש להגדיר שם לחשבון ב-Redbark"
+      connect_hint: "יש לחבר חשבון Redbark כדי להפעיל סנכרון אוטומטי."
+      description: "יש לבחור חשבון Redbark לחיבור לחשבון הזה. התנועות יסונכרנו וכפילויות יוסרו אוטומטית."
+      header: "חיבור ל-Redbark"
+      link_account: "חיבור חשבון"
+      link_button: "חיבור החשבון הזה"
+      linking_to: "חיבור אל:"
+      no_account_specified: "לא צוין חשבון"
+      no_accounts: "לא נמצאו חשבונות Redbark פנויים לחיבור."
+      no_accounts_found: "לא נמצאו חשבונות Redbark. יש לבדוק את הגדרת מפתח ה-API."
+      no_api_key: "מפתח ה-API של Redbark לא הוגדר. יש להגדיר אותו בהגדרות."
+      no_credentials_configured: "יש להגדיר קודם את פרטי הגישה ל-Redbark בהגדרות הספקים."
+      no_name_placeholder: "(ללא שם)"
+      settings_link: "מעבר להגדרות הספקים"
+      subtitle: "בחירת חשבון Redbark"
+      title: "חיבור החשבון %{account_name} ל-Redbark"
+
+    # Link existing account
+    link_existing_account:
+      account_already_linked: "החשבון הזה כבר מחובר לספק"
+      api_error: "שגיאת API: %{message}"
+      invalid_account_name: "לא ניתן לחבר חשבון ללא שם"
+      provider_account_already_linked: "חשבון ה-Redbark הזה כבר מחובר לחשבון אחר"
+      provider_account_not_found: "חשבון Redbark לא נמצא"
+      missing_parameters: "חסרים פרמטרים נדרשים"
+      no_api_key: "לא נמצא מפתח API של Redbark. יש להגדיר אותו בהגדרות הספקים."
+      success: "החשבון %{account_name} חובר בהצלחה ל-Redbark"
+
+    # Setup accounts wizard
+    setup_accounts:
+      account_type_label: "סוג חשבון:"
+      accounts_count:
+        one: "חשבון אחד זמין"
+        other: "%{count} חשבונות זמינים"
+      all_accounts_linked: "כל החשבונות שלך ב-Redbark כבר הוגדרו."
+      api_error: "שגיאת API: %{message}"
+      creating: "מתבצעת יצירת חשבונות..."
+      fetch_failed: "אחזור החשבונות נכשל"
+      import_selected: "ייבוא החשבונות שנבחרו"
+      instructions: "יש לבחור את החשבונות לייבוא מ-Redbark. אפשר לבחור כמה חשבונות."
+      no_accounts: "לא נמצאו בחיבור Redbark הזה חשבונות פנויים לחיבור."
+      no_accounts_to_setup: "אין חשבונות להגדרה"
+      no_api_key: "מפתח ה-API של Redbark לא הוגדר. יש לבדוק את הגדרות החיבור."
+      select_all: "בחירת הכול"
+      account_types:
+        skip: "דילוג על החשבון הזה"
+        depository: "חשבון עו״ש או חיסכון"
+        credit_card: "כרטיס אשראי"
+        loan: "הלוואה או משכנתא"
+        other_asset: "נכס אחר"
+      subtype_labels:
+        depository: "תת-סוג חשבון:"
+        credit_card: ""
+        loan: "סוג הלוואה:"
+        other_asset: ""
+      subtype_messages:
+        credit_card: "כרטיסי אשראי יוגדרו אוטומטית כחשבונות כרטיס אשראי."
+        other_asset: "לנכסים אחרים אין צורך באפשרויות נוספות."
+      subtypes:
+        depository:
+          checking: "עו״ש"
+          savings: "חיסכון"
+          hsa: "חשבון חיסכון רפואי (HSA)"
+          cd: "תעודת פיקדון (CD)"
+          money_market: "חשבון שוק הכסף"
+        loan:
+          mortgage: "משכנתא"
+          student: "הלוואת סטודנטים"
+          auto: "הלוואת רכב"
+          other: "הלוואה אחרת"
+      balance: "יתרה"
+      cancel: "ביטול"
+      done: "סיום"
+      choose_account_type: "יש לבחור את סוג החשבון המתאים לכל חשבון Redbark:"
+      create_accounts: "יצירת חשבונות"
+      creating_accounts: "מתבצעת יצירת חשבונות..."
+      historical_data_range: "טווח הנתונים ההיסטוריים:"
+      subtitle: "יש לבחור את סוג החשבון המתאים לכל אחד מהחשבונות שיובאו"
+      sync_start_date_help: "יש לבחור כמה זמן אחורה לסנכרן את היסטוריית התנועות."
+      sync_start_date_label: "סנכרון תנועות החל מתאריך:"
+      title: "הגדרת החשבונות שלך ב-Redbark"
+
+    setup_required:
+      title: קודם יש לחבר את Redbark
+      not_configured_title: Redbark עדיין לא מחוברת
+      not_configured_description: יש להוסיף את מפתח ה-API של Redbark בהגדרות הספקים, ואז לחזור לכאן כדי לחבר חשבונות.
+      go_to_provider_settings: מעבר להגדרות הספקים
+
+    # Complete account setup
+    complete_account_setup:
+      all_skipped: "בוצע דילוג על כל החשבונות. לא נוצרו חשבונות."
+      creation_failed: "יצירת החשבונות נכשלה: %{error}"
+      creation_failed_generic: "יצירת החשבונות נכשלה."
+      setup_failed: "חשבונות שלא ניתן היה ליצור: %{count}. לא בוצעו שינויים אחרים - יש לתקן את הבעיה ולנסות שוב."
+      no_accounts: "אין חשבונות להגדרה."
+      success: "חשבונות שנוצרו בהצלחה: %{count}."
+
