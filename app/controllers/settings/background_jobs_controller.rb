@@ -36,7 +36,7 @@ class Settings::BackgroundJobsController < Admin::BaseController
     end
 
     if cancelled
-      redirect_to settings_background_jobs_path, notice: t(".cancelled", type: record.class.name)
+      redirect_to settings_background_jobs_path, notice: t(".cancelled", type: helpers.background_job_type_label(record.class.name))
     else
       redirect_to settings_background_jobs_path, alert: t(".not_cancellable")
     end

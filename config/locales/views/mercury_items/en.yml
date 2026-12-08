@@ -153,7 +153,15 @@ en:
       provider_account_not_found: Mercury account not found
       select_connection: Choose a Mercury connection before linking accounts.
       success: "Successfully linked %{account_name} with Mercury"
+    account_metadata:
+      summary: "Mercury • USD • %{status}"
+      statuses:
+        active: active
+        archived: archived
+        deleted: deleted
+        pending: pending
     setup_accounts:
+      page_title: Set Up Mercury Accounts
       account_type_label: "Account Type:"
       all_accounts_linked: "All your Mercury accounts have already been set up."
       api_error: "API error: %{message}"

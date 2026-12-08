@@ -36,6 +36,14 @@ class EnableBankingItem < ApplicationRecord
   ].freeze
   COUNTRY_CODES = COUNTRIES.map(&:last).freeze
 
+  # COUNTRIES with each name in the viewer's language where one is available
+  def self.country_options
+    COUNTRIES.map do |label, code|
+      name = I18n.t("countries.#{code}", default: label.delete_suffix(" (#{code})"))
+      [ "#{name} (#{code})", code ]
+    end
+  end
+
   enum :status, { good: "good", requires_update: "requires_update" }, default: :good
 
   # Encrypt sensitive credentials and raw payloads if ActiveRecord encryption is configured
@@ -108,7 +116,7 @@ class EnableBankingItem < ApplicationRecord
   def psu_type_in_aspsp_types
     return if psu_type.blank? || aspsp_psu_types.blank?
     unless aspsp_psu_types.include?(psu_type)
-      errors.add(:psu_type, "must be one of the ASPSP supported types")
+      errors.add(:psu_type, :unsupported_by_aspsp)
     end
   end
 

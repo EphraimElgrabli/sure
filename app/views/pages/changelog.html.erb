@@ -15,7 +15,8 @@
         <% end %>
         <div>
           <a class="text-primary font-medium text-sm" href="https://github.com/<%= @release_notes[:username] %>"><%= "@#{@release_notes[:username]}" %></a>
-          <div class="text-secondary text-sm"><%= @release_notes[:published_at]&.strftime("%B %d, %Y") || "Date unavailable" %></div>
+          <% published_at = @release_notes[:published_at] %>
+          <div class="text-secondary text-sm"><%= published_at ? l(published_at.to_date, format: :long) : t(".date_unavailable") %></div>
         </div>
       </div>
     </div>

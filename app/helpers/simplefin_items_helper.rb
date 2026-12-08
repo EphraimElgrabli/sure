@@ -30,10 +30,10 @@ module SimplefinItemsHelper
 
     buckets = stats["error_buckets"] || {}
     bucket_text = if buckets.present?
-      buckets.map { |k, v| "#{k}: #{v}" }.join(", ")
+      buckets.map { |k, v| "#{t("simplefin_items.error_tooltip.buckets.#{k}", default: k.to_s)}: #{v}" }.join(", ")
     end
 
-    parts = [ "Errors: ", total_errors.to_s ]
+    parts = [ t("simplefin_items.error_tooltip.total", total: total_errors) ]
     parts << " (#{bucket_text})" if bucket_text.present?
     parts << " — #{sample}" if sample.present?
     parts.join

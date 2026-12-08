@@ -2,6 +2,11 @@
 en:
   models:
     coinstats_item:
+      exchange_linker:
+        exchange_required: Exchange is required
+        credentials_required: Exchange credentials are required
+        unsupported_connection: "Unsupported exchange connection: %{connection_id}"
+        missing_fields: "Missing required exchange fields: %{fields}"
       wallet_linker:
         no_tokens_found: No tokens found for wallet
       syncer:

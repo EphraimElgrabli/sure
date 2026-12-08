@@ -2,6 +2,23 @@
 en:
   settings:
     llm_usages:
+      cost_unavailable: "N/A"
+      operations:
+        chat: "Chat"
+        bill_setup: "Bill setup"
+        extract_pdf: "Extract pdf"
+        embed: "Embed"
+        search_documents: "Search documents"
+        categorize: "Categorize"
+        shadow_categorize: "Shadow categorize"
+        detect_merchants: "Detect merchants"
+        enhance_merchants: "Enhance merchants"
+        auto_categorize: "Auto categorize"
+        auto_detect_merchants: "Auto detect merchants"
+        enhance_provider_merchants: "Enhance provider merchants"
+        extract_bank_statement: "Extract bank statement"
+        process_pdf: "Process pdf"
+        suggest_bill_setup: "Suggest bill setup"
       show:
         page_title: "LLM Usage & Costs"
         subtitle: "Track your AI usage and estimated costs"
@@ -29,6 +46,7 @@ en:
         col_cost: "Cost"
         failed: "Failed"
         cancelled: "Cancelled"
+        http_status: "HTTP Status: %{status}"
         no_usage_data: "No usage data found for the selected period"
         cost_estimates_title: "About Cost Estimates"
         cost_estimates_description: "Costs are estimated from published provider pricing last verified on %{date}. Actual costs may vary. Pricing is per 1 million tokens and varies by model. Custom or self-hosted models will show \"N/A\" and are not included in cost totals."

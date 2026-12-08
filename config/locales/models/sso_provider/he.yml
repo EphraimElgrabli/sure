@@ -5,8 +5,47 @@ he:
       models:
         sso_provider:
           attributes:
+            strategy:
+              unsupported_strategy: "האסטרטגיה %{value} לא נתמכת"
+            name:
+              invalid_name_format: "אפשר להשתמש רק באותיות קטנות באנגלית, בספרות ובקווים תחתונים"
+            icon:
+              blank_or_whitespace: "אי אפשר להשאיר ריק או להזין רק רווחים"
+            issuer:
+              required_for_oidc: "שדה חובה בספקי OpenID Connect"
+              invalid_url: "יש להזין URL תקין"
+            client_id:
+              required_for_oidc: "שדה חובה בספקי OpenID Connect"
+              required_for_oauth: "שדה חובה בספקי OAuth"
+            client_secret:
+              required_for_oidc: "שדה חובה בספקי OpenID Connect"
+              required_for_oauth: "שדה חובה בספקי OAuth"
+            redirect_uri:
+              invalid_url: "יש להזין URL תקין"
             settings:
               saml_url_required: "בספקי SAML חובה להזין את כתובת המטא-נתונים של ה-IdP או את כתובת ה-SSO של ה-IdP"
               saml_cert_required: "כשלא משתמשים בכתובת מטא-נתונים, חובה להזין את תעודת ה-IdP או את טביעת האצבע של התעודה"
               metadata_url_invalid: "כתובת המטא-נתונים של ה-IdP חייבת להיות URL תקין"
               sso_url_invalid: "כתובת ה-SSO של ה-IdP חייבת להיות URL תקין"
+              invalid_default_role: "הערך של default_role חייב להיות guest, member, admin או super_admin"
+  sso_provider_tester:
+    unknown_strategy: "אסטרטגיה לא מוכרת: %{strategy}"
+    issuer_required: "חובה להזין את כתובת ה-URL של המנפיק"
+    discovery_http_error: "נקודת הקצה של ה-discovery החזירה HTTP %{status}"
+    missing_fields: "במסמך ה-discovery חסרים שדות חובה: %{fields}"
+    issuer_mismatch: "המנפיק לא תואם. הערך הצפוי: %{expected}\u200E, הערך שהתקבל: %{actual}\u200E"
+    trailing_slash_hint: "אי-התאמה בלוכסן שבסוף הכתובת. בדרך כלל פירוש הדבר שכתובת המנפיק שונה רק בלוכסן המסיים. יש לעדכן את המנפיק שהוגדר כך שיתאים בדיוק למסמך ה-discovery"
+    oidc_success: "אימות ה-OIDC discovery עבר בהצלחה"
+    timeout: "פג הזמן להתחברות"
+    connection_failed: "ההתחברות נכשלה: %{error}"
+    invalid_json: "התקבלה תשובת JSON לא תקינה מנקודת הקצה של ה-discovery"
+    error: "שגיאה: %{error}"
+    client_id_required: "חובה להזין Client ID"
+    client_secret_required: "חובה להזין Client Secret"
+    google_success: "נראה שתצורת Google OAuth2 תקינה"
+    github_success: "נראה שתצורת GitHub OAuth תקינה"
+    saml_url_required: "חובה להזין את כתובת המטא-נתונים של ה-IdP או את כתובת ה-SSO של ה-IdP"
+    metadata_http_error: "נקודת הקצה של המטא-נתונים החזירה HTTP %{status}"
+    invalid_metadata: "התשובה לא נראית כמו מטא-נתוני SAML תקינים"
+    metadata_success: "מטא-נתוני ה-SAML התקבלו בהצלחה"
+    saml_success: "נראה שתצורת SAML תקינה"

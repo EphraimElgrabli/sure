@@ -129,7 +129,7 @@
                           <%= snaptrade_account.brokerage_name %> •
                         <% end %>
                         <% if snaptrade_account.account_type.present? %>
-                          <%= snaptrade_account.account_type.titleize %> •
+                          <%= provider_account_type_label(snaptrade_account.account_type) %> •
                         <% end %>
                         <%= t("snaptrade_items.setup_accounts.balance_label", default: "Balance:") %>
                         <%= number_to_currency(snaptrade_account.current_balance || 0, unit: Money::Currency.new(snaptrade_account.currency || "USD").symbol) %>

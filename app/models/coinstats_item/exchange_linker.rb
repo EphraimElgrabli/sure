@@ -13,8 +13,8 @@ class CoinstatsItem::ExchangeLinker
   end
 
   def link
-    return Result.new(success?: false, created_count: 0, errors: [ "Exchange is required" ]) if connection_id.blank?
-    return Result.new(success?: false, created_count: 0, errors: [ "Exchange credentials are required" ]) if connection_fields.blank?
+    return Result.new(success?: false, created_count: 0, errors: [ I18n.t("models.coinstats_item.exchange_linker.exchange_required") ]) if connection_id.blank?
+    return Result.new(success?: false, created_count: 0, errors: [ I18n.t("models.coinstats_item.exchange_linker.credentials_required") ]) if connection_fields.blank?
 
     created_count = 0
     exchange = fetch_exchange_definition
@@ -76,7 +76,7 @@ class CoinstatsItem::ExchangeLinker
 
     def fetch_exchange_definition
       exchange = provider.exchange_options.find { |option| option[:connection_id] == connection_id }
-      raise ArgumentError, "Unsupported exchange connection: #{connection_id}" unless exchange
+      raise ArgumentError, I18n.t("models.coinstats_item.exchange_linker.unsupported_connection", connection_id: connection_id) unless exchange
 
       exchange
     end
@@ -89,7 +89,7 @@ class CoinstatsItem::ExchangeLinker
 
       return if missing_fields.empty?
 
-      raise ArgumentError, "Missing required exchange fields: #{missing_fields.join(', ')}"
+      raise ArgumentError, I18n.t("models.coinstats_item.exchange_linker.missing_fields", fields: missing_fields.join(", "))
     end
 
     def default_portfolio_name(exchange)

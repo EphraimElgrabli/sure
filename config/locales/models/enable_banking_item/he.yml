@@ -4,3 +4,9 @@ he:
     attributes:
       enable_banking_item:
         client_certificate: מפתח פרטי
+    errors:
+      models:
+        enable_banking_item:
+          attributes:
+            psu_type:
+              unsupported_by_aspsp: חייב להיות אחד מהסוגים שה-ASPSP תומך בהם

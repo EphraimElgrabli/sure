@@ -186,7 +186,7 @@ module Provider::Configurable
 
   # Represents a single configuration field
   class ConfigField
-    attr_reader :name, :label, :required, :secret, :env_key, :default, :description, :provider_key
+    attr_reader :name, :required, :secret, :env_key, :default, :provider_key
 
     def initialize(name:, label:, required:, secret:, env_key:, default:, description:, provider_key:)
       @name = name
@@ -197,6 +197,16 @@ module Provider::Configurable
       @default = default
       @description = description
       @provider_key = provider_key
+    end
+
+    # Adapters declare fields once, at class load, so the label and description
+    # are translated when read. The declared text covers untranslated fields.
+    def label
+      I18n.t("providers.config_fields.#{setting_key}.label", default: @label)
+    end
+
+    def description
+      I18n.t("providers.config_fields.#{setting_key}.description", default: @description)
     end
 
     # Get the setting key for this field

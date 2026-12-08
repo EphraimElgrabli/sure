@@ -1,0 +1,10 @@
+---
+he:
+  activerecord:
+    errors:
+      models:
+        account_provider:
+          attributes:
+            account:
+              financekit_publisher_exists: "כבר יש לו מקור FinanceKit בלעדי"
+              outside_financekit_family: "צריך להשתייך למשק הבית שנרשם ל-FinanceKit"

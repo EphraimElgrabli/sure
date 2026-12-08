@@ -31,7 +31,7 @@ class LlmUsage::Call
     costs.sum if costs.any?
   end
 
-  def formatted_cost = estimated_cost.nil? ? "N/A" : "$#{estimated_cost.round(4)}"
+  def formatted_cost = estimated_cost.nil? ? I18n.t("settings.llm_usages.cost_unavailable") : "$#{estimated_cost.round(4)}"
 
   def error_message = failed_request&.error_message
   def http_status_code = failed_request&.http_status_code

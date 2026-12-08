@@ -1,6 +1,52 @@
 ---
 en:
   providers:
+    config_fields:
+      plaid_client_id:
+        label: Client ID
+        description: Your Plaid Client ID from the Plaid Dashboard
+      plaid_secret:
+        label: Secret Key
+        description: Your Plaid Secret from the Plaid Dashboard
+      plaid_environment:
+        label: Environment
+        description: "Plaid environment: sandbox, development, or production"
+      plaid_eu_client_id:
+        label: Client ID
+        description: Your Plaid Client ID from the Plaid Dashboard for EU region
+      plaid_eu_secret:
+        label: Secret Key
+        description: Your Plaid Secret from the Plaid Dashboard for EU region
+      plaid_eu_environment:
+        label: Environment
+        description: "Plaid environment: sandbox, development, or production"
+    account_types:
+      brokerage: Brokerage
+      cash: Cash
+      checking: Checking
+      credit_card: Credit Card
+      crypto: Crypto
+      cryptocurrency: Cryptocurrency
+      depository: Depository
+      epsv: Epsv
+      individual: Individual
+      investment: Investment
+      ira: Ira
+      joint: Joint
+      line_of_credit: Line Of Credit
+      loan: Loan
+      margin: Margin
+      mortgage: Mortgage
+      mutual: Mutual
+      other: Other
+      pension: Pension
+      retirement: Retirement
+      roth_ira: Roth Ira
+      rrsp: Rrsp
+      savings: Savings
+      term_deposit: Term Deposit
+      tfsa: Tfsa
+      transaction: Transaction
     truelayer:
       description: Connect to your UK bank via TrueLayer
     binance:

@@ -47,7 +47,7 @@
               <div class="border border-primary rounded-lg p-4">
                 <h4 class="font-medium text-primary"><%= redbark_account.name %></h4>
                 <p class="text-xs text-secondary mb-3">
-                  <%= [ redbark_account.account_type&.titleize, redbark_account.currency ].compact.join(" · ") %>
+                  <%= [ provider_account_type_label(redbark_account.account_type), redbark_account.currency ].compact.join(" · ") %>
                 </p>
 
                 <label class="block text-sm text-secondary mb-1" for="account_type_<%= redbark_account.id %>">

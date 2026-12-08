@@ -63,6 +63,15 @@ he:
           member: "חבר"
           admin: "מנהל"
           super_admin: "מנהל-על"
+        subscription_statuses:
+          incomplete: "לא הושלם"
+          incomplete_expired: "לא הושלם, פג תוקף"
+          trialing: "בתקופת ניסיון"
+          active: "פעיל"
+          past_due: "באיחור"
+          canceled: "בוטל"
+          unpaid: "לא שולם"
+          paused: "מושהה"
         auth_types:
           sso: "SSO"
           local: "מקומי"

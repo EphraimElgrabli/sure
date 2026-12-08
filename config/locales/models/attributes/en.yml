@@ -13,6 +13,8 @@ en:
         insurance_rate_type: Accountable insurance rate type
         start_date: Accountable start date
         statement_close_day: Accountable statement close day
+      account_provider:
+        account: Account
       akahu_item:
         app_token: App token
         name: Name
@@ -72,6 +74,9 @@ en:
         name: Name
         query_id: Query
         token: Token
+      impersonation_session:
+        impersonated: Impersonated
+        impersonator: Impersonator
       import/row:
         account: Account
         amount: Amount
@@ -165,6 +170,17 @@ en:
         base_url: Base url
         name: Name
         user_id: User
+      sso_provider:
+        client_id: Client
+        client_secret: Client secret
+        enabled: Enabled
+        icon: Icon
+        issuer: Issuer
+        label: Label
+        name: Name
+        redirect_uri: Redirect uri
+        settings: Settings
+        strategy: Strategy
       sync_schedule:
         interval_minutes: Interval minutes
       tag:
