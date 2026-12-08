@@ -21,7 +21,7 @@
 
         <div class="rounded-lg border border-primary bg-container-inset p-3 text-sm">
           <p class="font-medium text-primary"><%= t("sophtron_items.api_error.common_issues_title") %></p>
-          <ul class="mt-2 list-disc space-y-1 pl-5 text-secondary">
+          <ul class="mt-2 list-disc space-y-1 ps-5 text-secondary">
             <% issue_keys.each do |issue_key| %>
               <li><%= t("sophtron_items.api_error.#{issue_key}") %></li>
             <% end %>

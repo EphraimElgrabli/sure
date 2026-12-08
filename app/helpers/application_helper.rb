@@ -35,6 +35,12 @@ module ApplicationHelper
     t("shared.ai_suggestion_failure.generation_failed")
   end
 
+  # hotwire_combobox pins its chevron with a physical `right`; this moves it to
+  # the left in right-to-left text.
+  def combobox_handle_style
+    "--hw-handle-offset-right: calc(100% - var(--hw-handle-width))" if TextDirection.rtl?
+  end
+
   def product_name
     Rails.configuration.x.product_name
   end

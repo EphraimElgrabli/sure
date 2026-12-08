@@ -27,7 +27,7 @@
             <% else %>
               <%= render DS::FilledIcon.new(variant: :text, text: selected_merchant.name, size: "sm", rounded: true) %>
             <% end %>
-            <span class="truncate"><%= selected_merchant.name %></span>
+            <span class="truncate rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= selected_merchant.name %></span>
           <% else %>
             <span class="text-secondary"><%= include_blank %></span>
           <% end %>

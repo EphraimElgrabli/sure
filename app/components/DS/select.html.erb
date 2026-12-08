@@ -34,7 +34,7 @@
           <% if trigger_logo? %>
             <span class="flex items-center gap-2 min-w-0">
               <%= logo_markup(selected_item) %>
-              <span class="truncate"><%= selected_item[:label] %></span>
+              <span class="truncate rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= selected_item[:label] %></span>
             </span>
           <% else %>
             <%= selected_item&.dig(:label) || @placeholder %>

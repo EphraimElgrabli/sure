@@ -26,7 +26,7 @@
 
           <%= render ProviderLogo.new(provider_key: :coinbase) %>
 
-          <div class="pl-1 text-sm">
+          <div class="ps-1 text-sm">
             <div class="flex items-center gap-2">
               <%= tag.p coinbase_item.institution_display_name, class: "font-medium text-primary" %>
               <% if coinbase_item.scheduled_for_deletion? %>
@@ -61,7 +61,7 @@
         </div>
 
         <% if Current.user&.admin? %>
-          <div class="ml-auto flex items-center gap-2">
+          <div class="ms-auto flex items-center gap-2">
             <% if coinbase_item.requires_update? %>
               <%= render DS::Link.new(
                 text: t(".update_credentials"),

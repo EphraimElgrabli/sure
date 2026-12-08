@@ -94,14 +94,14 @@
               <div class="divide-y divide-subdued pt-1">
                 <div class="grid grid-cols-3 text-xs text-secondary pb-1">
                   <p><%= t("bills.detail.year") %></p>
-                  <p class="text-right"><%= t("bills.detail.spent_per_year") %></p>
-                  <p class="text-right"><%= t("bills.detail.avg_payment") %></p>
+                  <p class="text-end"><%= t("bills.detail.spent_per_year") %></p>
+                  <p class="text-end"><%= t("bills.detail.avg_payment") %></p>
                 </div>
                 <% yearly_metrics.each do |row| %>
                   <div class="grid grid-cols-3 py-1.5 text-sm">
                     <p class="text-secondary"><%= row[:year] %></p>
-                    <p class="text-right text-primary privacy-sensitive"><%= format_money(row[:total]) %></p>
-                    <p class="text-right text-primary privacy-sensitive"><%= format_money(row[:average]) %></p>
+                    <p class="text-end text-primary privacy-sensitive"><%= format_money(row[:total]) %></p>
+                    <p class="text-end text-primary privacy-sensitive"><%= format_money(row[:average]) %></p>
                   </div>
                 <% end %>
               </div>
@@ -111,7 +111,7 @@
           <% if last_account %>
             <div class="flex items-center justify-between gap-3">
               <p class="text-xs text-secondary"><%= t("bills.detail.last_account") %></p>
-              <p class="text-sm text-primary truncate"><%= last_account.name %></p>
+              <p class="text-sm text-primary truncate rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= last_account.name %></p>
             </div>
           <% end %>
         </div>

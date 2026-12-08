@@ -9,7 +9,7 @@
         <%= render DS::Disclosure.new(
               variant: :bare,
               summary_aria_label: t(".trigger_label"),
-              summary_class: "cursor-pointer absolute -bottom-2 -right-2 flex justify-center items-center bg-surface-inset hover:bg-surface-inset-hover border-2 w-7 h-7 border-subdued rounded-full text-secondary",
+              summary_class: "cursor-pointer absolute -bottom-2 -end-2 flex justify-center items-center bg-surface-inset hover:bg-surface-inset-hover border-2 w-7 h-7 border-subdued rounded-full text-secondary",
               data: {
                 color_icon_picker_target: "details",
                 action: "mousedown->color-icon-picker#handleOutsideClick"
@@ -18,7 +18,7 @@
             <%= icon("pen", size: "sm") %>
           <% end %>
 
-          <div class="fixed right-0 sm:right-auto mx-2 sm:ml-8 sm:mr-0 mt-2 z-50 bg-container p-4 border border-alpha-black-25 rounded-2xl shadow-xs h-fit" data-color-icon-picker-target="popup">
+          <div class="fixed end-0 sm:end-auto mx-2 sm:ms-8 sm:me-0 mt-2 z-50 bg-container p-4 border border-alpha-black-25 rounded-2xl shadow-xs h-fit" data-color-icon-picker-target="popup">
             <div class="flex gap-2 flex-col mb-4" data-color-icon-picker-target="selection" style="<%= "display:none;" if @category.subcategory? %>">
               <div data-color-icon-picker-target="pickerSection"></div>
               <h4 class="text-secondary text-sm"><%= t(".color") %></h4>
@@ -37,7 +37,7 @@
               <div class="hidden flex-col gap-2" data-color-icon-picker-target="paletteSection">
                 <div class="flex gap-2 items-center w-full">
                   <div class="w-6 h-6 p-4 rounded-full cursor-pointer" style="background-color: <%= category.color %>" data-color-icon-picker-target="colorPreview"></div>
-                  <%= f.text_field :color, data: { color_icon_picker_target: "colorInput" }, inline: true, pattern: "^#[0-9A-Fa-f]{6}$" %>
+                  <%= f.text_field :color, data: { color_icon_picker_target: "colorInput" }, inline: true, pattern: "^#[0-9A-Fa-f]{6}$", dir: "ltr" %>
                   <%= icon "palette", size: "2xl", data: { action: "click->color-icon-picker#toggleSections" } %>
                 </div>
                 <div data-color-icon-picker-target="validationMessage" class="hidden self-start gap-1 items-center text-xs text-destructive">

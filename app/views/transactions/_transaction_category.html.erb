@@ -8,7 +8,7 @@
     <% set_on_outflow = transaction.category_set_on_transfer_outflow? %>
     <% if variant.to_s == "desktop" %>
       <div class="hidden lg:flex items-center gap-1 min-w-0">
-        <div class="<%= "opacity-60 cursor-not-allowed" if set_on_outflow %>">
+        <div class="<%= class_names("rtl:min-w-0", "opacity-60 cursor-not-allowed": set_on_outflow) %>">
           <%= render "categories/badge", category: category %>
         </div>
         <% if set_on_outflow %>

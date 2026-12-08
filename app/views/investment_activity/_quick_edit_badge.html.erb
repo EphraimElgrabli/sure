@@ -74,12 +74,12 @@
 
   <% unless income_trade %>
     <!-- Dropdown menu -->
-    <div class="hidden absolute right-0 z-50 mt-1 w-44 rounded-lg border border-primary bg-container shadow-lg"
+    <div class="hidden absolute end-0 z-50 mt-1 w-44 rounded-lg border border-primary bg-container shadow-lg"
          data-activity-label-quick-edit-target="dropdown">
       <div class="py-1 max-h-64 overflow-y-auto">
         <% if has_label %>
           <button type="button"
-                  class="w-full text-left px-3 py-1.5 text-sm text-secondary hover:bg-surface-inset transition-colors border-b border-primary"
+                  class="w-full text-start px-3 py-1.5 text-sm text-secondary hover:bg-surface-inset transition-colors border-b border-primary"
                   data-action="click->activity-label-quick-edit#select"
                   data-label="">
             <span class="italic"><%= t("transactions.form.none") %></span>
@@ -87,7 +87,7 @@
         <% end %>
         <% activity_labels.each do |activity_label| %>
           <button type="button"
-                  class="w-full text-left px-3 py-1.5 text-sm text-primary hover:bg-surface-inset transition-colors <%= activity_label == label ? "font-semibold bg-surface-inset" : "" %>"
+                  class="w-full text-start px-3 py-1.5 text-sm text-primary hover:bg-surface-inset transition-colors <%= activity_label == label ? "font-semibold bg-surface-inset" : "" %>"
                   data-action="click->activity-label-quick-edit#select"
                   data-label="<%= activity_label %>">
             <%= t("transactions.activity_labels.#{activity_label.parameterize(separator: "_")}", default: activity_label) %>

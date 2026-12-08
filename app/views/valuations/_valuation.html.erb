@@ -16,7 +16,7 @@
         <div class="flex items-center gap-3">
           <%= render DS::FilledIcon.new(icon: icon, size: "md", hex_color: color, rounded: true) %>
 
-          <div class="truncate text-primary">
+          <div class="truncate text-primary rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>>
             <%= link_to(
                   valuation.display_name(entry),
                   entry_path(entry),

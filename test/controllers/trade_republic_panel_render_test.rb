@@ -13,7 +13,7 @@ class TradeRepublicPanelRenderTest < ActionDispatch::IntegrationTest
     assert_response :success
 
     assert_includes response.body, I18n.t("settings.providers.trade_republic_panel.restart_login")
-    assert_includes response.body, '<form class="ml-auto'
+    assert_includes response.body, '<form class="ms-auto'
     refute_includes response.body, "hover:border-primary"
   end
 

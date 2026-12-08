@@ -21,7 +21,7 @@
               title: "") %>
       <% else %>
         <% shown = tags.size > 3 ? tags.first(2) : tags %>
-        <%= tag.span class: ["inline-flex shrink-0 items-center gap-1 rounded-full border border-secondary bg-container-inset p-0.5 text-sm leading-none", { "pr-2": tags.size > shown.size }] do %>
+        <%= tag.span class: ["inline-flex shrink-0 items-center gap-1 rounded-full border border-secondary bg-container-inset p-0.5 text-sm leading-none", { "pe-2": tags.size > shown.size }] do %>
           <span class="inline-flex items-center -space-x-1">
             <% shown.each do |tag| %>
               <span class="inline-flex rounded-full ring-2 ring-container-inset"><%= render "tags/initial", tag: tag %></span>

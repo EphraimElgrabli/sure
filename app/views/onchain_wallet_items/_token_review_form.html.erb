@@ -39,7 +39,7 @@
                   <span class="text-xs text-secondary"><%= t("onchain_wallet_items.token_review_form.native") %></span>
                 <% end %>
               </p>
-              <p class="text-xs text-secondary truncate"><%= row.asset.name %></p>
+              <p class="text-xs text-secondary truncate rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= row.asset.name %></p>
               <% unless row.priceable %>
                 <p class="text-xs text-warning"><%= t("onchain_wallet_items.token_review_form.no_price") %></p>
               <% end %>

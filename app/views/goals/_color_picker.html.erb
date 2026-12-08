@@ -17,7 +17,7 @@
     <%= render DS::Disclosure.new(
           variant: :bare,
           summary_aria_label: t("goals.color_picker.trigger_label"),
-          summary_class: "list-none cursor-pointer absolute -bottom-1 -right-1 flex justify-center items-center bg-surface-inset hover:bg-surface-inset-hover border-2 w-6 h-6 border-subdued rounded-full text-secondary",
+          summary_class: "list-none cursor-pointer absolute -bottom-1 -end-1 flex justify-center items-center bg-surface-inset hover:bg-surface-inset-hover border-2 w-6 h-6 border-subdued rounded-full text-secondary",
           data: {
             color_icon_picker_target: "details",
             action: "mousedown->color-icon-picker#handleOutsideClick"
@@ -46,7 +46,7 @@
           <div class="hidden flex-col gap-2" data-color-icon-picker-target="paletteSection">
             <div class="flex gap-2 items-center w-full">
               <div class="w-6 h-6 p-4 rounded-full cursor-pointer" style="background-color: <%= form.object.color %>" data-color-icon-picker-target="colorPreview"></div>
-              <%= form.text_field :color, data: { color_icon_picker_target: "colorInput" }, inline: true, pattern: "^#[0-9A-Fa-f]{6}$" %>
+              <%= form.text_field :color, data: { color_icon_picker_target: "colorInput" }, inline: true, pattern: "^#[0-9A-Fa-f]{6}$", dir: "ltr" %>
               <%= icon "palette", size: "2xl", data: { action: "click->color-icon-picker#toggleSections" } %>
             </div>
             <div data-color-icon-picker-target="validationMessage" class="hidden self-start gap-1 items-center text-xs text-destructive">

@@ -55,7 +55,7 @@
             <% if skip_summary.any? %>
               <div class="text-xs text-secondary mt-1">
                 <% skip_summary.each do |reason, count| %>
-                  <span class="mr-2"><%= t("provider_sync_summary.skip_reasons.#{reason}", default: reason.humanize) %>: <%= count %></span>
+                  <span class="me-2"><%= t("provider_sync_summary.skip_reasons.#{reason}", default: reason.humanize) %>: <%= count %></span>
                 <% end %>
               </div>
             <% end %>
@@ -64,7 +64,7 @@
                 <summary class="text-xs cursor-pointer text-secondary hover:text-primary">
                   <%= t("provider_sync_summary.transactions.view_protected") %>
                 </summary>
-                <div class="mt-1 pl-2 border-l-2 border-surface-inset space-y-1">
+                <div class="mt-1 ps-2 border-s-2 border-surface-inset space-y-1">
                   <% skip_details.each do |detail| %>
                     <p class="text-xs text-secondary">
                       <%= detail["name"] %> (<%= t("provider_sync_summary.skip_reasons.#{detail["reason"]}", default: detail["reason"].humanize) %>)
@@ -123,7 +123,7 @@
             <% if error_details.any? %>
               <details class="mt-1">
                 <summary class="text-xs cursor-pointer text-secondary hover:text-primary"><%= t("provider_sync_summary.health.view_error_details") %></summary>
-                <div class="mt-1 pl-2 border-l-2 border-destructive-subtle space-y-1">
+                <div class="mt-1 ps-2 border-s-2 border-destructive-subtle space-y-1">
                   <% error_details.each do |detail| %>
                     <p class="text-xs text-destructive">
                       <% if detail["name"].present? %><strong><%= detail["name"] %>:</strong> <% end %><%= detail["message"] %>
@@ -151,7 +151,7 @@
                 <summary class="text-xs cursor-pointer text-secondary hover:text-primary">
                   <%= t("provider_sync_summary.health.view_reconciled") %>
                 </summary>
-                <div class="mt-1 pl-2 border-l-2 border-surface-inset space-y-1">
+                <div class="mt-1 ps-2 border-s-2 border-surface-inset space-y-1">
                   <% pending_reconciled_details.each do |detail| %>
                     <p class="text-xs text-success">
                       <%= detail["account_name"] %>: <%= detail["pending_name"] %>
@@ -175,7 +175,7 @@
                 <summary class="text-xs cursor-pointer text-secondary hover:text-primary">
                   <%= t("provider_sync_summary.health.view_duplicate_suggestions") %>
                 </summary>
-                <div class="mt-1 pl-2 border-l-2 border-surface-inset space-y-1">
+                <div class="mt-1 ps-2 border-s-2 border-surface-inset space-y-1">
                   <% duplicate_suggestions_details.each do |detail| %>
                     <p class="text-xs text-warning">
                       <%= detail["account_name"] %>: <bdi><%= detail["pending_name"] %></bdi> <%= helpers.flow_arrow %> <bdi><%= detail["posted_name"] %></bdi>
@@ -199,7 +199,7 @@
                 <summary class="text-xs cursor-pointer text-secondary hover:text-primary">
                   <%= t("provider_sync_summary.health.view_stale_pending") %>
                 </summary>
-                <div class="mt-1 pl-2 border-l-2 border-surface-inset space-y-1">
+                <div class="mt-1 ps-2 border-s-2 border-surface-inset space-y-1">
                   <% stale_pending_details.each do |detail| %>
                     <p class="text-xs text-warning">
                       <%= detail["account_name"] %>: <%= t("provider_sync_summary.health.stale_pending_count", count: detail["count"]) %>
@@ -223,7 +223,7 @@
                 <summary class="text-xs cursor-pointer text-secondary hover:text-primary">
                   <%= t("provider_sync_summary.health.view_stale_unmatched") %>
                 </summary>
-                <div class="mt-1 pl-2 border-l-2 border-surface-inset space-y-1">
+                <div class="mt-1 ps-2 border-s-2 border-surface-inset space-y-1">
                   <% stale_unmatched_details.each do |detail| %>
                     <p class="text-xs text-secondary">
                       <%= detail["account_name"] %>: <%= t("provider_sync_summary.health.stale_unmatched_count", count: detail["count"]) %>
@@ -257,7 +257,7 @@
               <summary class="text-xs cursor-pointer text-secondary hover:text-primary">
                 <%= t("provider_sync_summary.health.view_data_quality") %>
               </summary>
-              <div class="mt-1 pl-2 border-l-2 border-surface-inset space-y-1">
+              <div class="mt-1 ps-2 border-s-2 border-surface-inset space-y-1">
                 <% data_quality_details.each do |detail| %>
                   <p class="text-xs <%= severity_color_class(detail["severity"]) %>"><%= detail["message"] %></p>
                 <% end %>

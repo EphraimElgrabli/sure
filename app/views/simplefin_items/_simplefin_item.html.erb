@@ -29,7 +29,7 @@
 
           <%= render ProviderLogo.new(provider_key: :simplefin) %>
 
-          <div class="pl-1 text-sm">
+          <div class="ps-1 text-sm">
             <div class="flex items-center gap-2">
               <%= tag.p simplefin_item.name, class: "font-medium text-primary" %>
               <% if simplefin_item.scheduled_for_deletion? %>
@@ -100,7 +100,7 @@
                   <span class="text-xs text-subdued"><%= t(".stale_pending_note") %></span>
                 </div>
                 <% if all_accounts_visible && pending_status[:accounts]&.any? %>
-                  <div class="text-xs text-subdued ml-5">
+                  <div class="text-xs text-subdued ms-5">
                     <%= t(".stale_pending_accounts", accounts: pending_status[:accounts].join(", ")) %>
                   </div>
                 <% end %>

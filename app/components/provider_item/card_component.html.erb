@@ -7,7 +7,7 @@
 
           <%= render ProviderLogo.new(provider_key: provider_key.to_sym) %>
 
-          <div class="pl-1 text-sm">
+          <div class="ps-1 text-sm">
             <div class="flex items-center gap-2">
               <%= tag.p item.name, class: "font-medium text-primary" %>
               <% if item.scheduled_for_deletion? %>

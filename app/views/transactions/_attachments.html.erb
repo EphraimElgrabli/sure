@@ -25,7 +25,7 @@
 
             <div data-attachment-upload-target="fileName" class="flex flex-col items-center hidden w-full px-2">
               <%= icon "file-text", size: "lg", class: "mb-2 text-secondary" %>
-              <p class="text-sm font-medium text-primary truncate w-full"></p>
+              <p class="text-sm font-medium text-primary truncate w-full" <%= tag.attributes(dir: TextDirection.auto) %>></p>
             </div>
 
             <%= form.file_field :attachments,
@@ -82,7 +82,7 @@
                 <% end %>
               </div>
               <div class="min-w-0 flex-1">
-                <p class="text-sm font-medium text-primary truncate"><%= attachment.filename %></p>
+                <p class="text-sm font-medium text-primary truncate rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= attachment.filename %></p>
                 <p class="text-xs text-secondary"><%= number_to_human_size(attachment.byte_size) %></p>
               </div>
             </div>

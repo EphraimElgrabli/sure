@@ -13,4 +13,12 @@ class TextDirectionTest < ActiveSupport::TestCase
       assert_equal "rtl", TextDirection.of
     end
   end
+
+  test "text sets its own direction only in right-to-left" do
+    assert_nil TextDirection.auto
+
+    I18n.with_locale(:he) do
+      assert_equal "auto", TextDirection.auto
+    end
+  end
 end

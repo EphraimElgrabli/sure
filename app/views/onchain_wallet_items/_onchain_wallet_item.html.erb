@@ -6,7 +6,7 @@
           <%= icon "wallet", size: "sm", class: "text-primary" %>
         </div>
         <div class="min-w-0">
-          <p class="font-medium text-primary truncate">
+          <p class="font-medium text-primary truncate rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>>
             <%= accounts.first.chain_label %> · <%= accounts.first.truncated_address %>
           </p>
           <p class="text-xs text-secondary">

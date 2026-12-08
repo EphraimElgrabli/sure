@@ -235,14 +235,14 @@ class ReportsControllerTest < ActionDispatch::IntegrationTest
     ExchangeRate.where(from_currency: "JPY", to_currency: "USD").delete_all
 
     get reports_path
-    line = css_select("div.pl-2").find { |div| div.text.include?(security.ticker) }
+    line = css_select("div.ps-2").find { |div| div.text.include?(security.ticker) }
     assert line, "the holding is listed"
     assert_match(/#{Regexp.escape(I18n.t("reports.investment_performance.no_data"))}/, line.text)
     assert_no_match(/\$250,000\.00/, line.text, "the yen gain re-labelled as dollars")
 
     ExchangeRate.create!(from_currency: "JPY", to_currency: "USD", date: Date.current, rate: 0.0067)
     get reports_path
-    line = css_select("div.pl-2").find { |div| div.text.include?(security.ticker) }
+    line = css_select("div.ps-2").find { |div| div.text.include?(security.ticker) }
     assert_match(/\$1,675\.00/, line.text, "250,000 JPY at 0.0067")
   end
 

@@ -9,7 +9,7 @@
       <div class="mb-4">
         <%= render DS::Alert.new(title: t(".failed_documents_title"), variant: :warning) do %>
           <p><%= t(".failed_documents_description") %></p>
-          <ul class="list-disc pl-4">
+          <ul class="list-disc ps-4">
             <% @failed_documents.each do |document| %>
               <li><%= document.filename %></li>
             <% end %>
@@ -87,7 +87,7 @@
                           <%= icon("file-braces", color: "current") %>
                         </span>
                       </div>
-                      <div class="text-left">
+                      <div class="text-start">
                         <span class="text-sm text-primary group-hover:text-secondary block">
                           <%= t(".import_sure") %>
                         </span>
@@ -160,7 +160,7 @@
                           <%= icon("file-text", color: "current") %>
                         </span>
                       </div>
-                      <div class="text-left">
+                      <div class="text-start">
                         <span class="text-sm text-primary group-hover:text-secondary block">
                           <%= t(".import_file") %>
                         </span>

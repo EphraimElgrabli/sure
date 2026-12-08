@@ -7,7 +7,7 @@
   <div class="flex items-center gap-3 min-w-0">
     <%= render "accounts/logo", account: account, size: "sm" %>
     <div class="min-w-0">
-      <p class="<%= class_names("font-medium text-primary text-sm", truncate ? "truncate" : "break-words") %>"><%= account.name %></p>
+      <p class="<%= class_names("font-medium text-primary text-sm", truncate ? "truncate rtl:text-right" : "break-words") %>" <%= tag.attributes(dir: (TextDirection.auto if truncate)) %>><%= account.name %></p>
       <p class="<%= class_names("text-xs text-secondary", "truncate" => truncate) %>"><%= account.short_subtype_label %></p>
     </div>
   </div>

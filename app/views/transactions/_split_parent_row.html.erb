@@ -4,7 +4,7 @@
 <div class="group flex lg:grid lg:grid-cols-12 items-center text-sm font-medium p-3 lg:p-4 opacity-50 text-secondary [html[data-layout-animating]_&:not(:has([aria-expanded=true])):not(:has([role=tooltip]:not(.hidden)))]:[content-visibility:auto] [contain-intrinsic-size:auto_--spacing(18)]"
      data-controller="clickable-row"
      data-action="click->clickable-row#open">
-  <div class="pr-4 lg:pr-10 flex items-center gap-3 lg:gap-4 col-span-8 min-w-0">
+  <div class="pe-4 lg:pe-10 flex items-center gap-3 lg:gap-4 col-span-8 min-w-0">
     <%# Empty space where checkbox would be, for alignment %>
     <div class="hidden lg:block w-4 shrink-0"></div>
 
@@ -30,7 +30,7 @@
         <div class="truncate">
           <div class="space-y-0.5">
             <div class="flex items-center gap-1 min-w-0">
-              <div class="truncate flex-shrink">
+              <div class="truncate flex-shrink rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>>
                 <%= link_to entry.name,
                     entry_path(entry),
                     data: { turbo_frame: "drawer", turbo_prefetch: false, clickable_row_target: "link" },
@@ -48,15 +48,17 @@
             </div>
 
             <div class="text-secondary text-xs font-normal">
-              <% if transaction.merchant&.present? %>
-                <span class="hidden lg:inline truncate"><%= transaction.merchant.name %> • </span>
-              <% end %>
-              <span class="text-secondary hidden lg:inline">
-                <%= link_to entry.account.name,
-                    account_path(entry.account, tab: "transactions"),
-                    data: { turbo_frame: "_top" },
-                    class: "hover:underline" %>
-              </span>
+              <div class="hidden lg:block rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>>
+                <% if transaction.merchant&.present? %>
+                  <span class="hidden lg:inline truncate"><%= transaction.merchant.name %> • </span>
+                <% end %>
+                <span class="text-secondary hidden lg:inline">
+                  <%= link_to entry.account.name,
+                      account_path(entry.account, tab: "transactions"),
+                      data: { turbo_frame: "_top" },
+                      class: "hover:underline" %>
+                </span>
+              </div>
             </div>
           </div>
         </div>
@@ -67,7 +69,7 @@
   <div class="hidden md:flex items-center gap-1 col-span-2">
   </div>
 
-  <div class="shrink-0 col-span-4 lg:col-span-2 ml-auto flex items-center justify-end gap-2">
+  <div class="shrink-0 col-span-4 lg:col-span-2 ms-auto flex items-center justify-end gap-2">
     <%= content_tag :p, format_money(-entry.amount_money), class: "privacy-sensitive" %>
   </div>
 </div>

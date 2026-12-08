@@ -4,7 +4,7 @@
     row (its parent option is off) submits nothing, so its value is kept.
     number_key adds the row's own number (e.g. a grace period in days), its
     min and max from Family::BayesSettings::RANGES. %>
-<div class="<%= class_names("flex flex-1 items-center justify-between gap-x-4 min-w-0", "pl-6" => indent) %>">
+<div class="<%= class_names("flex flex-1 items-center justify-between gap-x-4 min-w-0", "ps-6" => indent) %>">
   <label class="flex flex-1 items-start gap-2 cursor-pointer min-w-0">
     <%= hidden_field_tag "bayes_settings[#{key}]", "0", id: nil, disabled: disabled %>
     <%= check_box_tag "bayes_settings[#{key}]", "1", settings.public_send(key),

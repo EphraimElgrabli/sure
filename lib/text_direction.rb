@@ -19,5 +19,13 @@ module TextDirection
     def ltr_mark
       "\u200E" if rtl?
     end
+
+    # The `dir` for an element that truncates text the user or a provider wrote.
+    # In right-to-left the text then sets its own direction, so a Latin name is
+    # cut at its end rather than its start; pair it with `rtl:text-right`.
+    # nil otherwise, which leaves the attribute out.
+    def auto
+      "auto" if rtl?
+    end
   end
 end

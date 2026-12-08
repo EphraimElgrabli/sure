@@ -9,7 +9,7 @@
 
           <%= render ProviderLogo.new(provider_key: :onchain_wallet) %>
 
-          <div class="pl-1 text-sm">
+          <div class="ps-1 text-sm">
             <div class="flex items-center gap-2">
               <%= tag.p onchain_wallet_item.institution_display_name, class: "font-medium text-primary" %>
               <% if onchain_wallet_item.scheduled_for_deletion? %>

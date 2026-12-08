@@ -13,7 +13,7 @@
       the fold per device. Buttons in the summary do not toggle it. %>
   <%= render DS::Disclosure.new(
     open: true,
-    summary_class: "list-none flex items-center gap-2 bg-surface pr-4 cursor-pointer focus-ring",
+    summary_class: "list-none flex items-center gap-2 bg-surface pe-4 cursor-pointer focus-ring",
     body_class: nil,
     data: { rules_filter_target: "disclosure", action: "toggle->rules-filter#groupToggled" }
   ) do |disclosure| %>
@@ -22,7 +22,7 @@
       <div class="flex items-center gap-2 grow min-w-0 py-3" data-rules-group-header>
         <%= icon("chevron-right", size: "sm", class: "shrink-0 [details[open]>summary_&]:rotate-90 motion-safe:transition-transform motion-safe:duration-150") %>
         <%= icon("folder", size: "sm", class: "shrink-0") %>
-        <span class="text-sm font-medium text-primary truncate"><%= group.name %></span>
+        <span class="text-sm font-medium text-primary truncate rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= group.name %></span>
         <span class="text-xs text-secondary whitespace-nowrap">
           <%= t("rules.group.rules_count", count: item.rules.size) %><% if inactive_count.positive? %> &middot; <%= t("rules.group.inactive_count", count: inactive_count) %><% end %>
         </span>
@@ -50,7 +50,7 @@
       <% end %>
     <% end %>
     <div id="<%= dom_id(group, :rules) %>"
-         class="flex flex-col divide-y divide-subdued border-t border-subdued pl-6"
+         class="flex flex-col divide-y divide-subdued border-t border-subdued ps-6"
          data-controller="sortable-sublist"
          data-sortable-sublist-url-value="<%= reorder_rule_group_path(group) %>"
          data-sortable-sublist-param-value="rule_ids"

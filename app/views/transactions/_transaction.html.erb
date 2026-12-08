@@ -15,11 +15,11 @@
    end %>
 <%= turbo_frame_tag dom_id(entry) do %>
   <%= turbo_frame_tag dom_id(transaction) do %>
-    <div class="group group/transaction flex lg:grid lg:grid-cols-12 items-center text-primary text-sm font-medium p-3 lg:p-4 [html[data-layout-animating]_&:not(:has([aria-expanded=true])):not(:has([role=tooltip]:not(.hidden)))]:[content-visibility:auto] [contain-intrinsic-size:auto_--spacing(18)] <%= "pl-8 lg:pl-12" if in_split_group %>"
+    <div class="group group/transaction flex lg:grid lg:grid-cols-12 items-center text-primary text-sm font-medium p-3 lg:p-4 [html[data-layout-animating]_&:not(:has([aria-expanded=true])):not(:has([role=tooltip]:not(.hidden)))]:[content-visibility:auto] [contain-intrinsic-size:auto_--spacing(18)] <%= "ps-8 lg:ps-12" if in_split_group %>"
          data-controller="clickable-row"
          data-action="click->clickable-row#open">
 
-      <div class="pr-4 lg:pr-10 flex items-center gap-3 lg:gap-4 col-span-5 min-w-0 max-md:flex-1">
+      <div class="pe-4 lg:pe-10 flex items-center gap-3 lg:gap-4 col-span-5 min-w-0 max-md:flex-1">
         <%= check_box_tag dom_id(entry, "selection"),
             disabled: transaction.transfer.present? && !bulk_reconcilable_transfer?(entry),
             class: "checkbox checkbox--light hidden lg:block",
@@ -37,11 +37,11 @@
           <%= render "transactions/transaction_category", transaction: transaction, variant: "mobile", in_split_group: in_split_group %>
           <% if transaction_security_logo_url.present? %>
             <%= image_tag Setting.transform_brand_fetch_url(transaction_security_logo_url),
-                class: "w-5 h-5 rounded-full absolute -bottom-1 -right-1 border border-secondary pointer-events-none",
+                class: "w-5 h-5 rounded-full absolute -bottom-1 -end-1 border border-secondary pointer-events-none",
                 loading: "lazy" %>
           <% elsif transaction.merchant&.logo_url.present? %>
             <%= image_tag Setting.transform_brand_fetch_url(transaction.merchant.logo_url),
-                class: "w-5 h-5 rounded-full absolute -bottom-1 -right-1 border border-secondary pointer-events-none",
+                class: "w-5 h-5 rounded-full absolute -bottom-1 -end-1 border border-secondary pointer-events-none",
                 loading: "lazy" %>
           <% end %>
         </div>
@@ -79,7 +79,7 @@
             <div class="truncate flex-1 min-w-0">
               <div class="space-y-0.5">
                 <div class="flex items-center gap-1 min-w-0" data-tag-fit-bounds="0.5">
-                  <div class="truncate flex-shrink">
+                  <div class="truncate flex-shrink rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>>
                     <%= link_to(
                           entry.name,
                           open_path,
@@ -158,40 +158,42 @@
 
                 <div class="text-secondary text-xs font-normal">
                   <% if transaction.transfer? %>
-                    <span class="text-secondary">
+                    <span class="text-secondary rtl:flex rtl:gap-1">
                       <%= transaction.loan_payment? ? t("transactions.show.loan_payment") : t("transactions.show.transfer") %> •
                       <% if transaction.transfer.present? %>
                         <% counterpart = transaction.transfer_as_outflow.present? ? transaction.transfer.to_account : transaction.transfer.from_account %>
                         <% if counterpart.present? && @accessible_account_ids&.include?(counterpart.id) %>
-                          <bdi><%= entry.account.name %></bdi> <%= flow_arrow(reverse: transaction.transfer_as_outflow.blank?) %> <bdi><%= counterpart.name %></bdi>
+                          <bdi class="rtl:truncate"><%= entry.account.name %></bdi> <%= flow_arrow(reverse: transaction.transfer_as_outflow.blank?) %> <bdi class="rtl:truncate"><%= counterpart.name %></bdi>
                         <% else %>
-                          <%= entry.account.name %>
+                          <bdi class="rtl:truncate"><%= entry.account.name %></bdi>
                         <% end %>
                       <% else %>
-                        <%= entry.account.name %>
+                        <bdi class="rtl:truncate"><%= entry.account.name %></bdi>
                       <% end %>
                     </span>
                   <% else %>
-                    <% if transaction.merchant&.present? %>
-                      <span class="hidden lg:inline truncate">
-                        <%= transaction.merchant.name %><%= link_to merchant_path(transaction.merchant),
-                              data: { turbo_frame: "_top" },
-                              class: "opacity-0 group-hover/transaction:opacity-100 focus-visible:opacity-100 transition-opacity inline-flex align-middle hover:text-primary",
-                              title: t("transactions.transaction.view_merchant") do %>
-                          <%= icon "arrow-up-right", size: "xs", color: "current" %>
-                        <% end %> •
+                    <div class="hidden lg:block rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>>
+                      <% if transaction.merchant&.present? %>
+                        <span class="hidden lg:inline truncate">
+                          <%= transaction.merchant.name %><%= link_to merchant_path(transaction.merchant),
+                                data: { turbo_frame: "_top" },
+                                class: "opacity-0 group-hover/transaction:opacity-100 focus-visible:opacity-100 transition-opacity inline-flex align-middle hover:text-primary",
+                                title: t("transactions.transaction.view_merchant") do %>
+                            <%= icon "arrow-up-right", size: "xs", color: "current" %>
+                          <% end %> •
+                        </span>
+                      <% end %>
+                      <span class="text-secondary hidden lg:inline">
+                        <%= link_to entry.account.name,
+                            account_path(entry.account, tab: "transactions"),
+                            data: { turbo_frame: "_top" },
+                            class: "hover:underline" %>
                       </span>
-                    <% end %>
-                    <span class="text-secondary hidden lg:inline">
-                      <%= link_to entry.account.name,
-                          account_path(entry.account, tab: "transactions"),
-                          data: { turbo_frame: "_top" },
-                          class: "hover:underline" %>
-                    </span>
+                    </div>
                     <div class="flex min-w-0 items-center gap-1">
                       <%= render "categories/category_name_mobile", transaction: transaction %>
                         <% if transaction.merchant&.present? %>
-                        <span class="lg:hidden min-w-0 truncate">• <%= transaction.merchant.name %></span>
+                        <span class="lg:hidden min-w-0 truncate max-lg:rtl:flex max-lg:rtl:gap-1">• <bdi class="rtl:truncate"><%= transaction.merchant.name %></bdi></span>
                       <% end %>
                     </div>
                   <% end %>
@@ -202,7 +204,7 @@
         </div>
       </div>
 
-      <div class="hidden md:flex md:shrink-0 min-w-0 items-center gap-1 col-span-3 pr-2">
+      <div class="hidden md:flex md:shrink-0 min-w-0 items-center gap-1 col-span-3 pe-2">
         <% if entry.account.supports_trades? && !transaction.transfer? %>
           <%# For investment/crypto accounts, show activity label instead of category %>
           <%= render "investment_activity/quick_edit_badge", entry: entry, entryable: transaction %>
@@ -211,7 +213,7 @@
         <% end %>
       </div>
 
-      <div class="col-span-4 ml-auto lg:ml-0 md:flex-none flex lg:flex-wrap items-center justify-end gap-2 lg:gap-4 min-w-0">
+      <div class="col-span-4 ms-auto lg:ms-0 md:flex-none flex lg:flex-wrap items-center justify-end gap-2 lg:gap-4 min-w-0">
         <div class="<%= class_names("hidden md:flex md:w-40 lg:w-auto lg:flex-1 min-w-7 items-center", "lg:hidden": transaction.transfer? && transaction.tags.empty?) %>" data-tag-fit-bounds="1">
           <%= render "tags/menu", entry: entry, transaction: transaction, variant: :desktop %>
         </div>
@@ -241,7 +243,7 @@
             </span>
           <% end %>
 
-          <div class="ml-auto flex min-w-0 max-w-full flex-col-reverse items-end justify-end gap-1 lg:flex-row lg:flex-wrap-reverse lg:items-center lg:gap-2 <%= "opacity-50" if entry.excluded %>">
+          <div class="ms-auto flex min-w-0 max-w-full flex-col-reverse items-end justify-end gap-1 lg:flex-row lg:flex-wrap-reverse lg:items-center lg:gap-2 <%= "opacity-50" if entry.excluded %>">
             <%# Pending indicator %>
             <% if transaction.pending? %>
               <%= render DS::Pill.new(

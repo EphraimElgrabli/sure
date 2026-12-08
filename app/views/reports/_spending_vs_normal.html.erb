@@ -57,8 +57,8 @@
               <li class="col-span-3 grid grid-cols-subgrid">
                 <%= link_to change[:href],
                       class: "col-span-3 grid grid-cols-subgrid items-center rounded-md px-1 py-1 hover:bg-container-inset text-sm" do %>
-                  <span class="truncate text-primary"><%= change[:row].category.name %></span>
-                  <span class="grid grid-cols-2 h-3" aria-hidden="true">
+                  <span class="truncate text-primary rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= change[:row].category.name %></span>
+                  <span class="grid grid-cols-2 h-3" dir="ltr" aria-hidden="true">
                     <span class="flex justify-end">
                       <% if change[:row].change.negative? %><span class="h-3 rounded-l bg-success" style="width: <%= change[:width] %>%"></span><% end %>
                     </span>
@@ -66,7 +66,7 @@
                       <% if change[:row].change.positive? %><span class="h-3 rounded-r bg-destructive" style="width: <%= change[:width] %>%"></span><% end %>
                     </span>
                   </span>
-                  <span class="text-right text-secondary whitespace-nowrap privacy-sensitive tabular-nums"><%= change[:amount_label] %></span>
+                  <span class="text-end text-secondary whitespace-nowrap privacy-sensitive tabular-nums"><%= change[:amount_label] %></span>
                 <% end %>
               </li>
             <% end %>

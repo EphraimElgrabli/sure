@@ -112,7 +112,7 @@
           in a disclosure that opens closed, as Additional details does. %>
       <% rate_changes_disabled = !account.loan.variable_rate_type? %>
       <div data-loan-rate-changes-target="section" <%= "hidden" if rate_changes_disabled %>>
-        <%= render DS::Disclosure.new(variant: :inline, body_class: "space-y-2 mt-2 pl-4 border-l border-primary") do |disclosure| %>
+        <%= render DS::Disclosure.new(variant: :inline, body_class: "space-y-2 mt-2 ps-4 border-s border-primary") do |disclosure| %>
           <% disclosure.with_summary_content do %>
             <span class="text-sm text-secondary hover:text-primary flex items-center gap-1 py-2">
               <%= icon "chevron-right", size: "sm", class: "group-open:rotate-90 transition-transform" %>

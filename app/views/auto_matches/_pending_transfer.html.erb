@@ -3,7 +3,7 @@
 <% writable = @writable_account_ids.include?(transfer.from_account&.id) && @writable_account_ids.include?(transfer.to_account&.id) %>
 
 <tr id="<%= dom_id(transfer) %>" class="border-b border-subdued hover:bg-surface-hover">
-  <td class="py-3 pl-4 pr-2">
+  <td class="py-3 ps-4 pe-2">
     <% if writable %>
       <%= check_box_tag "transfer_#{transfer.id}", "1", false,
           class: "checkbox checkbox--light",
@@ -42,7 +42,7 @@
       <div class="text-xs text-secondary whitespace-nowrap"><%= t("auto_matches.table.days_apart", count: days_apart) %></div>
     <% end %>
   </td>
-  <td class="py-3 px-2 text-sm text-right">
+  <td class="py-3 px-2 text-sm text-end">
     <% if writable %>
       <div class="flex items-center justify-end gap-2">
         <%= render DS::Button.new(

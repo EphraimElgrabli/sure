@@ -74,7 +74,7 @@ export default class extends Controller {
             <path d="m12 17 .01 0"/>
           </svg>
         </div>
-        <p class="font-mono text-right text-xs text-warning">Timeout</p>
+        <p class="font-mono text-end text-xs text-warning">Timeout</p>
       </div>
     `
   }

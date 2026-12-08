@@ -201,7 +201,7 @@ export default class extends Controller {
     button.disabled = true
     button.textContent = 'Testing...'
     resultEl.textContent = ''
-    resultEl.className = 'ml-2 text-sm'
+    resultEl.className = 'ms-2 text-sm'
 
     try {
       const response = await fetch(testUrl, {

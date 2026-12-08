@@ -1,5 +1,5 @@
 class DS::DetailRow < DesignSystemComponent
-  # A label and its value on one line, label left and value right, inside a <dl>.
+  # A label and its value on one line, label at the start and value at the end, inside a <dl>.
   # Extracted from the transaction drawer's "Additional details", which had this
   # exact dt/dd row hand-rolled seven times in one file (#3451 review) — the same
   # reason DS::Card and DS::EmptyState exist. The shape recurs across the
@@ -68,7 +68,7 @@ class DS::DetailRow < DesignSystemComponent
   # all. Letting the cell shrink is what lets either behavior happen.
   def value_classes
     class_names(
-      "min-w-0 text-sm text-primary text-right",
+      "min-w-0 text-sm text-primary text-end",
       truncate ? "truncate" : "break-words",
       value_class
     )

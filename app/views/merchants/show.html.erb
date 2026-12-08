@@ -8,7 +8,7 @@
       <% else %>
         <%= render DS::FilledIcon.new(variant: :text, text: @merchant.name, hex_color: @merchant.color, size: "lg", rounded: true) %>
       <% end %>
-      <h1 class="text-xl font-medium truncate"><%= @merchant.name %></h1>
+      <h1 class="text-xl font-medium truncate rtl:text-right" <%= tag.attributes(dir: TextDirection.auto) %>><%= @merchant.name %></h1>
     </div>
 
     <% unless Current.user.guest? %>

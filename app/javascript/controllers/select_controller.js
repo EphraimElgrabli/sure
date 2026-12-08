@@ -141,7 +141,8 @@ export default class extends Controller {
     const wrapper = document.createElement("span")
     wrapper.className = "flex items-center gap-2 min-w-0"
     const text = document.createElement("span")
-    text.className = "truncate"
+    text.className = "truncate rtl:text-right"
+    if (document.documentElement.dir === "rtl") text.dir = "auto"
     text.textContent = label
     wrapper.append(logo.cloneNode(true), text)
     this.buttonTarget.replaceChildren(wrapper)

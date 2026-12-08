@@ -3,7 +3,7 @@
   <% if direction == 'previous' %>
     <%= icon("arrow-left") %>
   <% end %>
-  <div class="<%= "grow" if direction == "next" %> <%= "text-right" if direction == "previous" %>">
+  <div class="<%= "grow" if direction == "next" %> <%= "text-end" if direction == "previous" %>">
     <span class="block text-sm text-secondary"><%= t(".#{direction}") %></span>
     <span class="block text-sm font-medium text-primary"><%= title %></span>
   </div>

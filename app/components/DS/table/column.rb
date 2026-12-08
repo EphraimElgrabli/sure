@@ -16,7 +16,8 @@ class DS::Table::Column < DesignSystemComponent
   # @param cell [Proc] renders the cell for a row, given the row and its index
   # @param sticky [Boolean] set by the table when its header row is sticky
   # @param inset [Boolean] set by the table when it sits in an inset frame
-  # @param align [Symbol] :left (default) or :right, for the header and the cells
+  # @param align [Symbol] :left (default) or :right, for the header and the cells.
+  #   They mean start and end, so both mirror in right-to-left.
   # @param numeric [Boolean] a column of figures: right-aligned, tabular digits,
   #   never wrapped mid-number. Implies align: :right.
   # @param row_header [Boolean] render the cells as <th scope="row">, for the
@@ -80,7 +81,7 @@ class DS::Table::Column < DesignSystemComponent
   private
     def alignment_classes
       class_names(
-        @align == :right ? "text-right" : "text-left",
+        @align == :right ? "text-end" : "text-start",
         ("tabular-nums whitespace-nowrap" if @numeric)
       )
     end

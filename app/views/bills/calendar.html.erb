@@ -19,7 +19,7 @@
             "aria-label": t(".next_month")
           ) %>
     <% end %>
-    <h2 class="text-lg font-medium text-primary ml-2 truncate"><%= l(@month, format: "%B %Y") %></h2>
+    <h2 class="text-lg font-medium text-primary ms-2 truncate"><%= l(@month, format: "%B %Y") %></h2>
     <% unless @month == Date.current.beginning_of_month %>
       <%= render DS::Link.new(text: t(".today"), variant: "ghost", href: bills_path(view: "calendar")) %>
     <% end %>

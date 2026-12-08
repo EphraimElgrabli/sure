@@ -3,7 +3,7 @@
 <nav class="flex w-full items-center justify-between">
   <%# min-w-0 so the series pill can actually shrink below its content width;
       without it the flex item keeps its intrinsic size and overflows the nav. %>
-  <div class="flex min-w-0 items-center gap-1 mr-3">
+  <div class="flex min-w-0 items-center gap-1 me-3">
     <div>
       <% if pagy.prev %>
         <%= link_to pagy_url_for(pagy, pagy.prev),
@@ -67,6 +67,6 @@
     <%= select_tag :per_page,
                    options_for_select(["10", "20", "30", "50", "100"], pagy.limit),
                    data: { controller: "selectable-link" },
-                   class: "py-1.5 pr-8 text-sm text-primary font-medium bg-container-inset border border-secondary rounded-lg focus:border-secondary focus:ring-secondary focus-visible:ring-secondary" %>
+                   class: "py-1.5 pe-8 text-sm text-primary font-medium bg-container-inset border border-secondary rounded-lg focus:border-secondary focus:ring-secondary focus-visible:ring-secondary" %>
   </div>
 </nav>
