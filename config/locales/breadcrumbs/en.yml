@@ -9,7 +9,9 @@ en:
     api_keys: API Keys
     appearance: Appearance
     appearances: Appearance
+    auto_matches: Auto Matches
     bank_sync: Bank Sync
+    bills: Bills
     binance_items: Binance
     brex_items: Brex
     budget_categories: Budget categories
@@ -59,6 +61,7 @@ en:
     onboardings: Onboarding
     other_assets: Other assets
     other_liabilities: Other liabilities
+    passwords: Passwords
     payments: Payments
     pending_duplicate_merges: Duplicate review
     plaid_items: Plaid

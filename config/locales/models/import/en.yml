@@ -9,6 +9,12 @@ en:
           semicolon: Semicolon (;)
         currency: Currency
         number_format: Number Format
+        account: Account
+        amount_type_strategy: Amount type strategy
+        date_format: Date format
+        rows_to_skip: Rows to skip
+        signage_convention: Signage convention
+        type: Type
     errors:
       models:
         import:
@@ -16,7 +22,13 @@ en:
           attributes:
             raw_file_str:
               invalid_csv_format: is not a valid CSV format
+            rows_to_skip:
+              exceeds_line_count: "must be less than the number of lines in the file (%{line_count})"
         import/row:
+          missing_value: is required
+          date_format_mismatch: "must exactly match the format: %{date_format}"
+          date_out_of_range: must be between %{min} and %{max}
+          unknown_currency_code: is not a valid currency code
           attributes:
             entity_type:
               unsupported_trade_activity: must be Buy, Sell, Dividend, Interest or Fee

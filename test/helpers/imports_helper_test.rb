@@ -26,6 +26,19 @@ class ImportsHelperTest < ActionView::TestCase
     end
   end
 
+  test "import type and record labels keep their English wording" do
+    Import::TYPES.each do |type|
+      import = OpenStruct.new(type: type)
+
+      assert_equal type.titleize, import_type_label(import)
+      assert_equal type.titleize.delete_suffix(" Import"), import_type_short_label(import)
+    end
+
+    SureImport::IMPORTABLE_NDJSON_TYPES.each_value do |key|
+      assert_equal key.to_s.humanize, import_record_label(key)
+    end
+  end
+
   test "import verification view handles missing readback payload" do
     import = OpenStruct.new(verification_payload: {})
 

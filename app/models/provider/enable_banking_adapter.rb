@@ -20,7 +20,7 @@ class Provider::EnableBankingAdapter < Provider::Base
     [ {
       key: "enable_banking",
       name: "Enable Banking",
-      description: "Connect to your bank via Enable Banking",
+      description: I18n.t("providers.enable_banking.description"),
       can_connect: true,
       new_account_path: ->(accountable_type, return_to) {
         Rails.application.routes.url_helpers.new_enable_banking_item_path(

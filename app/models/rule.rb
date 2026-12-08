@@ -369,7 +369,17 @@ class Rule < ApplicationRecord
     condition = displayed_condition
     return I18n.t("rules.no_condition") if condition.blank?
 
-    "If #{condition.filter.label.downcase} #{condition.operator} #{condition.value_display}"
+    I18n.t("rules.condition_title",
+      filter: condition.filter.label.downcase,
+      operator: condition.operator_display,
+      value: condition.value_display)
+  end
+
+  # The resource type in the current language; resource_type itself is an
+  # identifier. form is :singular or :plural.
+  def resource_type_name(form = :plural)
+    I18n.t("rules.resource_types.#{resource_type}.#{form}",
+      default: form == :plural ? resource_type.pluralize : resource_type)
   end
 
   def displayed_condition

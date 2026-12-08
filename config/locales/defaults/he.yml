@@ -5,6 +5,7 @@ he:
     product_name: "%{product_name}"
     common:
       close: "סגירה"
+      submitting: "מתבצעת שליחה..."
   global:
     expand: "הרחבה"
   mcp:
@@ -61,6 +62,7 @@ he:
       month_year: "%B %Y"
       short_month_year: "%b %Y"
       short_with_year: "%-d ב%b %Y"
+      short_with_year_unpadded: "%-d ב%b %Y"
     month_names:
     -
     - ינואר
@@ -178,6 +180,11 @@ he:
       submit: שמירת %{model}
       update: עדכון %{model}
   number:
+    # Days of the month are written as plain numbers ("ביום 5"). Without this,
+    # ordinalize falls back to the English suffixes.
+    nth:
+      ordinals: ""
+      ordinalized: "%{number}"
     currency:
       format:
         delimiter: ","
@@ -243,4 +250,5 @@ he:
       default: "%a, %-d ב%b %Y %H:%M:%S %z"
       long: "%-d ב%B %Y, %H:%M"
       short: "%-d ב%b, %H:%M"
+      short_with_year_and_time: "%-d ב%b %Y, %H:%M"
     pm: אחה״צ

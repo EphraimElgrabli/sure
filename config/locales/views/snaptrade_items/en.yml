@@ -175,6 +175,8 @@ en:
       manage_connections: "Manage Connections"
       loading_connections: "Loading connections..."
       connections_error: "Failed to load connections: %{message}"
+      load_failed_status: "Failed to load (%{status})"
+      network_error: "Network error"
       accounts_count:
         one: "%{count} account"
         other: "%{count} accounts"

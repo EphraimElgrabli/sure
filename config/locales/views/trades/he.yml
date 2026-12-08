@@ -10,6 +10,7 @@ he:
       account: חשבון להעברה (לא חובה)
       account_prompt: חיפוש חשבון
       amount: סכום
+      date: תאריך
       fee: עמלת עסקה
       holding: סימול
       holding_optional: סימול (לא חובה)
@@ -76,3 +77,4 @@ he:
       sell: מכירה
       settings: הגדרות
       type_label: סוג
+      unknown_provider: לא ידוע

@@ -57,6 +57,7 @@
                 <%= render DS::Button.new(
                   variant: "icon",
                   icon: "x",
+                  aria_label: t(".remove_member_icon_label"),
                   href: settings_profile_path(user_id: user),
                   method: :delete,
                   confirm: CustomConfirm.for_resource_deletion(user.display_name, high_severity: true)
@@ -102,6 +103,7 @@
                   <%= render DS::Button.new(
                     variant: "icon",
                     icon: "x",
+                    aria_label: t(".remove_invitation_icon_label"),
                     href: invitation_path(invitation),
                     method: :delete,
                     confirm: CustomConfirm.for_resource_deletion(invitation.email, high_severity: true)

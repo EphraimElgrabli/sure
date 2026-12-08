@@ -10,7 +10,7 @@
 
   <% dialog.with_body do %>
     <p class="text-secondary text-sm mb-4">
-      <%= t(".apply_notice_html", count: @rule.affected_resource_count, resource: @rule.resource_type.pluralize) %>
+      <%= t(".apply_notice_html", count: @rule.affected_resource_count, resource: @rule.resource_type_name) %>
     </p>
 
     <% if @active_rules_above_count.positive? %>

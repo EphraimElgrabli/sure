@@ -29,6 +29,9 @@ export default class extends Controller {
     currency: { type: String, default: "USD" },
     suggestedWithDate: { type: String, default: "Save {monthly}/mo across {accounts} to hit it on time." },
     suggestedNoDate: { type: String, default: "Set a target date to project a finish line." },
+    locale: String,
+    // Plural forms of the {accounts} part, keyed by Intl.PluralRules category.
+    accountCount: { type: Object, default: { one: "%{count} account", other: "%{count} accounts" } },
     // Only the create form must pick an account. On edit the checkboxes are
     // populated from visible accounts only, so a goal backed by a now-hidden
     // account renders none — and the controller preserves existing links when
@@ -172,10 +175,9 @@ export default class extends Controller {
         return;
       }
       const perMonth = Math.ceil(amount / months);
-      const accountLabel = `${checkedCount} ${checkedCount === 1 ? "account" : "accounts"}`;
       text = this.suggestedWithDateValue
         .replace("{monthly}", this.#money(perMonth))
-        .replace("{accounts}", accountLabel);
+        .replace("{accounts}", this.#accountLabel(checkedCount));
     } else {
       text = this.suggestedNoDateValue;
     }
@@ -218,6 +220,12 @@ export default class extends Controller {
 
     // Rounded the way the money field submits it (fixedAmountText).
     return precision === null ? result : Number(fixedAmountText(result, precision, raw));
+  }
+
+  #accountLabel(count) {
+    const category = new Intl.PluralRules(this.localeValue || "en").select(count);
+    const template = this.accountCountValue[category] || this.accountCountValue.other;
+    return template.replace("%{count}", count);
   }
 
   #money(value) {

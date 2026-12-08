@@ -39,6 +39,30 @@ class Rule::ConditionFilter
     ]
   }
 
+  # Names for the stored operators under rules.condition_filters.operator_codes,
+  # which the rule list and generated rule titles show between a filter and its
+  # value.
+  OPERATOR_CODE_KEYS = {
+    "like" => :like,
+    "not_like" => :not_like,
+    "starts_with" => :starts_with,
+    "ends_with" => :ends_with,
+    "matches_regex" => :matches_regex,
+    "=" => :equal,
+    "!=" => :not_equal,
+    ">" => :greater,
+    ">=" => :greater_or_equal,
+    "<" => :less,
+    "<=" => :less_or_equal,
+    "is_null" => :is_null,
+    "is_not_null" => :is_not_null
+  }.freeze
+
+  def self.operator_code_label(operator)
+    code_key = OPERATOR_CODE_KEYS[operator]
+    code_key ? I18n.t("rules.condition_filters.operator_codes.#{code_key}") : operator
+  end
+
   def initialize(rule)
     @rule = rule
   end
@@ -61,7 +85,7 @@ class Rule::ConditionFilter
   end
 
   def label
-    key.humanize
+    I18n.t("rules.condition_filters.#{key}.label", default: key.humanize)
   end
 
   def options

@@ -3,6 +3,27 @@ he:
   providers:
     truelayer:
       description: חיבור לבנק הבריטי שלך באמצעות TrueLayer
+    binance:
+      description: חיבור לארנק Binance
+    coinbase:
+      description: חיבור לארנק Coinbase
+    coinstats:
+      description: חיבור לארנק הקריפטו שלך באמצעות CoinStats
+    enable_banking:
+      description: חיבור לבנק שלך באמצעות Enable Banking
+    indexa_capital:
+      description: חיבור לחשבון Indexa Capital שלך
+    plaid:
+      us_description: חיבור לבנק האמריקאי שלך באמצעות Plaid
+      eu_description: חיבור לבנק האירופי שלך באמצעות Plaid
+    questrade:
+      description: חיבור לברוקר שלך באמצעות Questrade
+    redbark:
+      description: חיבור חשבונות הבנק האוסטרליים שלך באמצעות Redbark
+    simplefin:
+      description: חיבור לבנק שלך באמצעות SimpleFIN
+    sophtron:
+      description: "חיבור לבנק שלך דרך שירות איסוף הנתונים המאובטח של Sophtron."
     property_valuation:
       not_configured: ספק נתוני הנדל״ן הזה לא מוגדר.
       missing_fields: נא להזין שם וכתובת מלאה בארצות הברית (רחוב, עיר, מדינה ומיקוד ZIP).

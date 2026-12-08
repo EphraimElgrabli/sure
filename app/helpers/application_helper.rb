@@ -236,7 +236,8 @@ module ApplicationHelper
     format_code = options[:format_code] || Current.family&.date_format
 
     if format_code.present?
-      date.strftime(format_code)
+      # I18n.l rather than strftime, so month names in the format are localized.
+      I18n.l(date, **options.except(:format_code), format: format_code)
     else
       I18n.l(date, format: format, **options)
     end
@@ -281,7 +282,7 @@ module ApplicationHelper
 
   def currency_label(currency_or_code)
     currency = currency_or_code.is_a?(Money::Currency) ? currency_or_code : Money::Currency.new(currency_or_code)
-    "#{currency.name} (#{currency.iso_code})"
+    "#{currency.localized_name} (#{currency.iso_code})"
   end
 
   def show_super_admin_bar?

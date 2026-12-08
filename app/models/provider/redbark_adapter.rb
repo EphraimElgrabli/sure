@@ -20,7 +20,7 @@ class Provider::RedbarkAdapter < Provider::Base
     [ {
       key: "redbark",
       name: "Redbark",
-      description: "Connect your Australian bank accounts via Redbark",
+      description: I18n.t("providers.redbark.description"),
       can_connect: true,
       new_account_path: ->(accountable_type, return_to) {
         Rails.application.routes.url_helpers.select_accounts_redbark_items_path(

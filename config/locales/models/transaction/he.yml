@@ -1,6 +1,15 @@
 ---
 he:
+  errors:
+    attributes:
+      exchange_rate:
+        # Shared by transactions and trades.
+        not_numeric: יש להזין מספר
   activerecord:
+    attributes:
+      transaction:
+        attachments: קבצים מצורפים
+        exchange_rate: שער חליפין
     errors:
       models:
         transaction:

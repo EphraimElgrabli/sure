@@ -32,6 +32,17 @@ class Money::CurrencyTest < ActiveSupport::TestCase
     assert_equal 0.01, @currency.step
   end
 
+  test "localized_name follows the locale and falls back to the English name" do
+    shekel = Money::Currency.new(:ils)
+
+    assert_equal "Israeli New Sheqel", shekel.localized_name
+
+    I18n.with_locale(:he) do
+      assert_equal "שקל חדש", shekel.localized_name
+      assert_equal "Israeli New Sheqel", shekel.name
+    end
+  end
+
   test "ethereum uses wei native scale" do
     eth = Money::Currency.new(:eth)
     assert_equal "Ethereum", eth.name

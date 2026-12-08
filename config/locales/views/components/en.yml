@@ -127,6 +127,27 @@ en:
       default_label: Preview
     dialog:
       close: Close
+    # Accessible names of icon-only buttons and links, keyed by icon.
+    icon_labels:
+      arrow_left: Arrow left
+      arrow_up: Arrow up
+      at_sign: At sign
+      chevron_left: Chevron left
+      chevron_right: Chevron right
+      command: Command
+      menu: Menu
+      message_circle_question: Message circle question
+      more_horizontal: More horizontal
+      more_vertical: More vertical
+      mouse_pointer_click: Mouse pointer click
+      panel_left: Panel left
+      panel_right: Panel right
+      pencil: Pencil
+      plus: Plus
+      refresh_cw: Refresh cw
+      trash_2: Trash 2
+      unlink: Unlink
+      x: X
     popover:
       avatar_default_label: Open menu
     tooltip:

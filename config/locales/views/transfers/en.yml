@@ -1,6 +1,9 @@
 ---
 en:
   transfers:
+    account_links:
+      missing_account: "Data Error: Missing account"
+      transfer_id: "Transfer ID: %{id}"
     create:
       success: Transfer created
       exchange_rate_unavailable: Exchange rate unavailable for selected currencies and date

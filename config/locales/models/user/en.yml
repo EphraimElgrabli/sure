@@ -11,10 +11,39 @@ en:
         password: Password
         password_confirmation: Password Confirmation
         password_challenge: Current Password
+        default_period: Default period
+        default_account_order: Default account order
+        locale: Locale
+        profile_image: Profile image
+      user/family:
+        currency: Family currency
+        date_format: Family date format
+        default_account_sharing: Family default account sharing
+        locale: Family locale
+        moniker: Family moniker
+        month_start_day: Family month start day
+        timezone: Family timezone
+      budget_share:
+        owner: Owner
+        permission: Permission
+        viewer: Viewer
+        viewer_id: Viewer
+    models:
+      user: User
     errors:
       models:
+        budget_share:
+          attributes:
+            viewer:
+              cannot_be_owner: can't be the owner
+              must_be_same_family: must be in the same family
         user:
           attributes:
+            password:
+              password_length: must be at least 8 characters
+              password_case: must include both uppercase and lowercase letters
+              password_number: must include at least one number
+              password_special: must include at least one special character
             base:
               cannot_deactivate_admin_with_other_users: Admin cannot delete account
                 while other users are present. Please delete all members first.
@@ -23,3 +52,4 @@ en:
                 admin. Promote another user to super admin first.
             profile_image:
               invalid_file_size: file size must be less than %{max_megabytes}MB
+              invalid_content_type: must be a JPEG or PNG

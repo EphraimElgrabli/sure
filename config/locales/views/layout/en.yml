@@ -15,6 +15,7 @@ en:
         bills: Bills
         budgets: Budgets
         home: Home
+        intro: Intro
         plan: Plan
         portfolio: Portfolio
         reports: Reports
@@ -27,6 +28,7 @@ en:
       sign_up: Create account
     shared:
       footer:
+        community_fork: (community fork of Maybe Finance)
         privacy_policy: Privacy Policy
         terms_of_service: Terms of Service
       confirm_dialog:

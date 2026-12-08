@@ -55,7 +55,7 @@ class Transactions::BulkUpdatesController < ApplicationController
 
     Rule.apply_immediately_later(Current.family, changed_ids)
 
-    redirect_back_or_to transactions_path, notice: "#{updated} transactions updated"
+    redirect_back_or_to transactions_path, notice: t(".success", count: updated)
   rescue ActiveRecord::RecordInvalid => e
     DebugLogEntry.capture(
       category: "reconciliation",

@@ -39,6 +39,7 @@ he:
       default_label: ברירת מחדל
       delete: מחיקת החשבון
       sharing: שיתוף
+      deletion_in_progress: "(מתבצעת מחיקה...)"
     chart:
       data_not_available: אין נתונים לתקופה שנבחרה
     create:
@@ -79,6 +80,26 @@ he:
       success: "החשבון ממתין למחיקה (%{type})"
       cannot_delete_linked: "אי אפשר למחוק חשבון מקושר. יש לנתק אותו קודם."
       failed: "המחיקה נכשלה. אפשר לנסות שוב מאוחר יותר."
+      type_names:
+        depository: מזומן
+        investment: השקעה
+        crypto: קריפטו
+        property: נדל״ן
+        vehicle: רכב
+        other_asset: נכס אחר
+        credit_card: כרטיס אשראי
+        loan: הלוואה
+        other_liability: התחייבות אחרת
+    flash_type_names:
+      depository: מזומן
+      investment: השקעה
+      crypto: קריפטו
+      property: נדל״ן
+      vehicle: רכב
+      other_asset: נכס אחר
+      credit_card: כרטיס אשראי
+      loan: הלוואה
+      other_liability: התחייבות אחרת
     empty:
       empty_message: אפשר להוסיף חשבון באמצעות חיבור לספק, ייבוא או הזנה ידנית.
       new_account: חשבון חדש
@@ -211,6 +232,7 @@ he:
       missing_data: חסרים נתונים היסטוריים
       missing_data_description: "ב-%{product} נעשה שימוש בספקי צד שלישי כדי לקבל שערי חליפין היסטוריים, מחירי ניירות ערך ועוד. הנתונים האלה נדרשים לחישוב מדויק של יתרות החשבונות בעבר."
       configure_providers: להגדרת הספקים.
+      sparkline_timeout: פג הזמן
       tabs:
         all: הכול
         assets: נכסים

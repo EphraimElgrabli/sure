@@ -4,6 +4,7 @@ en:
     combobox:
       display: "%{symbol} - %{name} (%{exchange})"
       exchange_label: "%{symbol} (%{exchange})"
+      flag_alt: "%{code} flag"
     providers:
       twelve_data: Twelve Data
       yahoo_finance: Yahoo Finance

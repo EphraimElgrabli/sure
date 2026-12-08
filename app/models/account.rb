@@ -1119,7 +1119,7 @@ class Account < ApplicationRecord
       owner_user = User.lock.find_by(id: owner_id)
       return if owner_user&.family_id == family_id
 
-      errors.add(:owner, :invalid, message: "must belong to the same family as the account")
+      errors.add(:owner, :invalid, message: :must_belong_to_account_family)
     end
 
     def cost_tag_in_family

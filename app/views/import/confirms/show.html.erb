@@ -22,7 +22,7 @@
           <% dry_run.each do |key, count| %>
             <% next if count.zero? %>
             <li class="flex items-center justify-between">
-              <span class="text-primary"><%= key.to_s.humanize %></span>
+              <span class="text-primary"><%= import_record_label(key) %></span>
               <span class="text-secondary font-medium"><%= count %></span>
             </li>
           <% end %>

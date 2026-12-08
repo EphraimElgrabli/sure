@@ -64,9 +64,32 @@ class CustomConfirmTest < ActiveSupport::TestCase
     assert_equal "outline-destructive", CustomConfirm.for_noun_deletion("rule").to_data_attribute[:variant]
   end
 
-  # `for_noun_deletion` re-cases its argument, which suits a fixed English noun
-  # but mangles a record's own name ("ANZ" -> "Anz"). Each constructor must
-  # only ever see its own kind of argument.
+  test "takes a noun's forms from the locale" do
+    data = I18n.with_locale(:he) { CustomConfirm.for_noun_deletion("all rules").to_data_attribute }
+
+    assert_equal "למחוק את כל הכללים?", data[:title]
+    assert_equal "מחיקת כל הכללים", data[:confirmText]
+  end
+
+  # A noun added to a view without an entry would show in English in every locale.
+  test "every noun in a view has English forms matching its casing" do
+    nouns = Dir["app/{views,components}/**/*.erb"].flat_map do |path|
+      File.read(path).scan(/CustomConfirm\.for_noun_deletion\(\s*"([^"]+)"/).flatten
+    end.uniq - [ "Questrade" ] # a brand name, shown as written
+
+    assert_not_empty nouns
+
+    nouns.each do |noun|
+      key = "shared.custom_confirm.nouns.#{noun.parameterize(separator: "_")}"
+
+      assert_equal noun.titleize, I18n.t("#{key}.heading", locale: :en, default: nil), "#{key}.heading"
+      assert_equal noun.downcase, I18n.t("#{key}.body", locale: :en, default: nil), "#{key}.body"
+    end
+  end
+
+  # `for_noun_deletion` looks up or re-cases its argument, which suits a fixed
+  # English noun but mangles a record's own name ("ANZ" -> "Anz"). Each
+  # constructor must only ever see its own kind of argument.
   test "noun literals and record names each use their own constructor" do
     sources = Dir["app/{views,components}/**/*.erb", "lib/generators/**/*.tt"]
 

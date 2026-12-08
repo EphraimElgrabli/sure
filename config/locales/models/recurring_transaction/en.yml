@@ -15,6 +15,21 @@ en:
         payment_url: "Payment link"
         bank_reference: "Bank reference"
         frequency_interval: "Repeat interval"
+        account: "Account"
+        amount: "Amount"
+        anchor_date: "Anchor date"
+        bill_type: "Bill type"
+        category_id: "Category"
+        currency: "Currency"
+        destination_account: "Destination account"
+        end_after_count: "End after count"
+        end_on: "End on"
+        expected_amount_min: "Expected amount min"
+        expected_day_of_month: "Expected day of month"
+        merchant: "Merchant"
+        name: "Name"
+        occurrence_count: "Occurrence count"
+        status: "Status"
     errors:
       models:
         recurring_transaction:

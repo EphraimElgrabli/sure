@@ -11,6 +11,14 @@ he:
         notes: הערות
         state: מצב
         linked_accounts: חשבונות מקושרים
+        icon: סמל
+        kind: סוג
+        progress_basis: בסיס חישוב ההתקדמות
+        target_mode: אופן קביעת היעד
+        target_months: מספר חודשי היעד
+      goal/goal_accounts:
+        account_id: חשבון מקושר ליעד
+        allocated_amount: הסכום שהוקצה מהחשבון
     errors:
       models:
         goal:

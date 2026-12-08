@@ -42,7 +42,7 @@
                   <% if import.account.present? %>
                     <%= import.account.name + " " %>
                   <% end %>
-                  <%= import.type.titleize.gsub(/ Import\z/, "") %>
+                  <%= import_type_short_label(import) %>
                 <% end %>
               </td>
               <td class="px-2 py-3">

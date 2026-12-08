@@ -1,6 +1,11 @@
 ---
 en:
   lunchflow_items:
+    institution_summary:
+      none: "No institutions connected"
+      count:
+        one: "%{count} institution"
+        other: "%{count} institutions"
     default_connection_name: Lunch Flow Connection
     errors:
       unexpected_error: An unexpected error occurred. Please try again later.

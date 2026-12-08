@@ -54,13 +54,13 @@ class DS::Button < DS::Buttonish
       end
 
       # Icon-only buttons have no visible text node, so screen readers fall
-      # back to announcing "button" with no name. Derive a humanized fallback
-      # from the icon key so AT users hear *something* meaningful; explicit
-      # `aria: { label: }` on the caller still wins.
+      # back to announcing "button" with no name. Name them after the icon
+      # so AT users hear *something* meaningful; explicit `aria: { label: }`
+      # on the caller still wins.
       if icon_only? && icon.present?
         aria = (merged_opts[:aria] || {}).symbolize_keys
         if aria[:label].blank? && merged_opts[:"aria-label"].blank?
-          aria[:label] = icon.to_s.tr("-_", " ").capitalize
+          aria[:label] = icon_label(icon.to_s.tr("-_", " ").capitalize)
           merged_opts[:aria] = aria
         end
       end

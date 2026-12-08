@@ -1,6 +1,11 @@
 ---
 en:
   coinbase_items:
+    institution_summary:
+      none: "No institutions connected"
+      count:
+        one: "%{count} institution"
+        other: "%{count} institutions"
     create:
       default_name: Coinbase
       success: Successfully connected to Coinbase! Your accounts are being synced.

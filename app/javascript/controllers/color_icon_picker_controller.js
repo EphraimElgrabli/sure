@@ -20,6 +20,10 @@ export default class extends Controller {
 
   static values = {
     presetColors: Array,
+    contrastMessage: {
+      type: String,
+      default: "Poor contrast, choose darker color or auto-adjust.",
+    },
   };
 
   connect() {
@@ -148,9 +152,7 @@ export default class extends Controller {
 
   handleContrastValidation(contrastRatio) {
     if (contrastRatio < 4.5) {
-      this.colorInputTarget.setCustomValidity(
-        "Poor contrast, choose darker color or auto-adjust.",
-      );
+      this.colorInputTarget.setCustomValidity(this.contrastMessageValue);
 
       this.showFlex(this.validationMessageTarget);
     } else {

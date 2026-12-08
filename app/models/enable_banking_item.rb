@@ -347,11 +347,11 @@ class EnableBankingItem < ApplicationRecord
       unlinked = stats["unlinked_accounts"] || 0
 
       if total == 0
-        "No accounts found"
+        I18n.t("enable_banking_items.sync_status.no_accounts")
       elsif unlinked == 0
-        "#{linked} #{'account'.pluralize(linked)} synced"
+        I18n.t("enable_banking_items.sync_status.synced", count: linked)
       else
-        "#{linked} synced, #{unlinked} need setup"
+        I18n.t("enable_banking_items.sync_status.synced_with_setup", linked: linked, unlinked: unlinked)
       end
     else
       total_accounts = enable_banking_accounts.count
@@ -359,11 +359,11 @@ class EnableBankingItem < ApplicationRecord
       unlinked_count = unlinked_accounts_count
 
       if total_accounts == 0
-        "No accounts found"
+        I18n.t("enable_banking_items.sync_status.no_accounts")
       elsif unlinked_count == 0
-        "#{linked_count} #{'account'.pluralize(linked_count)} synced"
+        I18n.t("enable_banking_items.sync_status.synced", count: linked_count)
       else
-        "#{linked_count} synced, #{unlinked_count} need setup"
+        I18n.t("enable_banking_items.sync_status.synced_with_setup", linked: linked_count, unlinked: unlinked_count)
       end
     end
   end
@@ -383,11 +383,11 @@ class EnableBankingItem < ApplicationRecord
     institutions = connected_institutions
     case institutions.count
     when 0
-      aspsp_name.presence || "No institutions connected"
+      aspsp_name.presence || I18n.t("enable_banking_items.institution_summary.none")
     when 1
-      institutions.first["name"] || institutions.first["institution_name"] || "1 institution"
+      institutions.first["name"] || institutions.first["institution_name"] || I18n.t("enable_banking_items.institution_summary.count", count: 1)
     else
-      "#{institutions.count} institutions"
+      I18n.t("enable_banking_items.institution_summary.count", count: institutions.count)
     end
   end
 

@@ -58,6 +58,46 @@ he:
       resource_deletion_title: "למחוק את %{resource}?"
       resource_deletion_body: "למחוק את %{resource}? אי אפשר לבטל את הפעולה."
       resource_deletion_btn_text: "מחיקת %{resource}"
+      nouns:
+        account:
+          heading: החשבון
+          body: החשבון
+        all_categories:
+          heading: כל הקטגוריות
+          body: כל הקטגוריות
+        all_rules:
+          heading: כל הכללים
+          body: כל הכללים
+        all_tags:
+          heading: כל התגיות
+          body: כל התגיות
+        attachment:
+          heading: הקובץ המצורף
+          body: הקובץ המצורף
+        chat:
+          heading: הצ׳אט
+          body: הצ׳אט
+        entry:
+          heading: הרשומה
+          body: הרשומה
+        import:
+          heading: הייבוא
+          body: הייבוא
+        rule:
+          heading: הכלל
+          body: הכלל
+        statement:
+          heading: דף החשבון
+          body: דף החשבון
+        transaction:
+          heading: התנועה
+          body: התנועה
+        value_update:
+          heading: עדכון השווי
+          body: עדכון השווי
+        your_account:
+          heading: החשבון שלך
+          body: החשבון שלך
     family_moniker:
       group_plural: קבוצות
       group_singular: קבוצה
@@ -67,6 +107,7 @@ he:
       no_change: "ללא שינוי"
     cancel: ביטול
     transaction_tabs:
+      aria: סוג התנועה
       expense: הוצאה
       income: הכנסה
       transfer: העברה

@@ -61,6 +61,7 @@ zh-CN:
       short: "%m月%d日"
       short_month_year: "%Y年%m月"
       short_with_year: '%Y年%m月%d日'
+      short_with_year_unpadded: "%Y年%-m月%-d日"
     month_names:
     -
     - 一月
@@ -234,4 +235,5 @@ zh-CN:
       default: "%Y年%m月%d日 %A %H:%M:%S"
       long: "%Y年%m月%d日 %H:%M"
       short: "%m月%d日 %H:%M"
+      short_with_year_and_time: "%Y年%m月%d日 %H:%M"
     pm: 下午

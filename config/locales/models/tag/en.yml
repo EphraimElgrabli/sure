@@ -1,5 +1,8 @@
 ---
 en:
+  activerecord:
+    models:
+      tag: Tag
   models:
     tag:
       untagged: Untagged

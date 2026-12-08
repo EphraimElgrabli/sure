@@ -1,6 +1,11 @@
 ---
 he:
   coinbase_items:
+    institution_summary:
+      none: "אין מוסדות פיננסיים מחוברים"
+      count:
+        one: "מוסד פיננסי אחד"
+        other: "%{count} מוסדות פיננסיים"
     create:
       default_name: Coinbase
       success: החיבור ל-Coinbase בוצע בהצלחה! החשבונות שלך מסתנכרנים כעת.
