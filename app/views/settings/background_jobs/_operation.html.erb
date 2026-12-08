@@ -2,11 +2,11 @@
 <% running = console.running?(operation) %>
 <tr>
   <td class="px-4 py-3 text-sm text-primary whitespace-nowrap">
-    <%= operation.is_a?(Sync) ? t(".sync_label", type: operation.syncable_type) : operation.class.name %>
+    <%= operation.is_a?(Sync) ? t(".sync_label", type: background_job_type_label(operation.syncable_type)) : background_job_type_label(operation.class.name) %>
     <p class="text-xs text-secondary font-mono" title="<%= operation.id %>"><%= operation.id.to_s.split("-").first %></p>
   </td>
   <td class="px-4 py-3 text-sm text-primary whitespace-nowrap"><%= family&.name || t(".missing_value") %></td>
-  <td class="px-4 py-3 text-sm text-primary whitespace-nowrap"><%= operation.status %></td>
+  <td class="px-4 py-3 text-sm text-primary whitespace-nowrap"><%= background_job_status_label(operation.status) %></td>
   <td class="px-4 py-3 text-sm text-secondary whitespace-nowrap">
     <%= t(".ago", time: time_ago_in_words(operation.updated_at)) %>
   </td>

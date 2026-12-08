@@ -1,0 +1,12 @@
+---
+he:
+  activerecord:
+    errors:
+      models:
+        impersonation_session:
+          attributes:
+            impersonator:
+              not_super_admin: "רק מנהל-על יכול להתחזות למשתמש"
+              same_as_impersonated: "אי אפשר להתחזות לעצמך"
+            impersonated:
+              super_admin: "אי אפשר להתחזות למנהל-על"

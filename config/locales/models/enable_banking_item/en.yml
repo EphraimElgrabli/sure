@@ -4,3 +4,9 @@ en:
     attributes:
       enable_banking_item:
         client_certificate: Private key
+    errors:
+      models:
+        enable_banking_item:
+          attributes:
+            psu_type:
+              unsupported_by_aspsp: must be one of the ASPSP supported types

@@ -18,7 +18,19 @@
   </div>
 <% end %>
 
-<%= styled_form_with model: [:admin, sso_provider], class: "space-y-6", data: { controller: "admin-sso-form" } do |form| %>
+<% sso_form_data = {
+  controller: "admin-sso-form",
+  admin_sso_form_copied_label_value: t("admin.sso_providers.form.copied"),
+  admin_sso_form_copy_failed_message_value: t("admin.sso_providers.form.copy_failed"),
+  admin_sso_form_issuer_valid_message_value: t("admin.sso_providers.form.issuer_valid"),
+  admin_sso_form_issuer_slash_mismatch_template_value: t("admin.sso_providers.form.issuer_slash_mismatch", issuer: "{issuer}"),
+  admin_sso_form_issuer_mismatch_template_value: t("admin.sso_providers.form.issuer_mismatch", issuer: "{issuer}"),
+  admin_sso_form_issuer_unverified_message_value: t("admin.sso_providers.form.issuer_unverified"),
+  admin_sso_form_testing_label_value: t("admin.sso_providers.form.testing"),
+  admin_sso_form_request_failed_template_value: t("admin.sso_providers.form.request_failed", error: "{error}")
+} %>
+
+<%= styled_form_with model: [:admin, sso_provider], class: "space-y-6", data: sso_form_data do |form| %>
   <div class="space-y-4">
     <h3 class="font-medium text-primary"><%= t("admin.sso_providers.form.basic_information") %></h3>
 
@@ -139,7 +151,7 @@
           <input type="text" name="sso_provider[settings][idp_slo_url]" dir="ltr"
                  value="<%= sso_provider.settings&.dig("idp_slo_url") %>"
                  class="w-full px-3 py-2 border border-primary rounded-lg text-sm"
-                 placeholder="https://idp.example.com/slo (optional)"
+                 placeholder="<%= t("admin.sso_providers.form.idp_slo_url_placeholder") %>"
                  autocomplete="off">
         </div>
 
@@ -217,7 +229,7 @@
           <input type="text" name="sso_provider[settings][role_mapping][super_admin]"
                  value="<%= Array(sso_provider.settings&.dig("role_mapping", "super_admin")).join(", ") %>"
                  class="w-full px-3 py-2 border border-primary rounded-lg text-sm"
-                 placeholder="Platform-Admins, IdP-Superusers"
+                 placeholder="<%= t("admin.sso_providers.form.super_admin_groups_placeholder") %>"
                  autocomplete="off">
           <p class="text-xs text-secondary mt-1"><%= t("admin.sso_providers.form.groups_help") %></p>
         </div>
@@ -227,7 +239,7 @@
           <input type="text" name="sso_provider[settings][role_mapping][admin]"
                  value="<%= Array(sso_provider.settings&.dig("role_mapping", "admin")).join(", ") %>"
                  class="w-full px-3 py-2 border border-primary rounded-lg text-sm"
-                 placeholder="Team-Leads, Managers"
+                 placeholder="<%= t("admin.sso_providers.form.admin_groups_placeholder") %>"
                  autocomplete="off">
         </div>
 
@@ -236,7 +248,7 @@
           <input type="text" name="sso_provider[settings][role_mapping][member]"
                  value="<%= Array(sso_provider.settings&.dig("role_mapping", "member")).join(", ") %>"
                  class="w-full px-3 py-2 border border-primary rounded-lg text-sm"
-                 placeholder="* (all groups)"
+                 placeholder="<%= t("admin.sso_providers.form.member_groups_placeholder") %>"
                  autocomplete="off">
         </div>
 
@@ -245,7 +257,7 @@
           <input type="text" name="sso_provider[settings][role_mapping][guest]"
                  value="<%= Array(sso_provider.settings&.dig("role_mapping", "guest").presence || sso_provider.settings&.dig("role_mapping", "intro")).join(", ") %>"
                  class="w-full px-3 py-2 border border-primary rounded-lg text-sm"
-                 placeholder="Early-Access-Guests"
+                 placeholder="<%= t("admin.sso_providers.form.guest_groups_placeholder") %>"
                  autocomplete="off">
         </div>
       </div>

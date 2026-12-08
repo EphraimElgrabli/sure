@@ -6,6 +6,23 @@ class SettingsHelperTest < ActionView::TestCase
   # Views get every helper; the Trade Republic summary uses its expiry helper.
   include TradeRepublicHelper
 
+  test "concise_time_ago drops the locale's leading approximation" do
+    assert_equal "6 hours", concise_time_ago(6.hours.ago)
+
+    I18n.with_locale(:he) do
+      assert_equal "6 שעות", concise_time_ago(6.hours.ago)
+    end
+  end
+
+  test "background_job_type_label keeps the class name readable in every locale" do
+    assert_equal "PlaidItem", background_job_type_label("PlaidItem")
+    assert_equal "FamilyExport", background_job_type_label("FamilyExport")
+
+    I18n.with_locale(:he) do
+      assert_equal "חיבור (PlaidItem)", background_job_type_label("PlaidItem")
+    end
+  end
+
   test "provider_summary for snaptrade is off when family has no snaptrade items" do
     @snaptrade_items = []
 

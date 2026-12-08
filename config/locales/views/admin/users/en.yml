@@ -63,6 +63,15 @@ en:
           member: "Member"
           admin: "Admin"
           super_admin: "Super Admin"
+        subscription_statuses:
+          incomplete: "Incomplete"
+          incomplete_expired: "Incomplete expired"
+          trialing: "Trialing"
+          active: "Active"
+          past_due: "Past due"
+          canceled: "Canceled"
+          unpaid: "Unpaid"
+          paused: "Paused"
         auth_types:
           sso: "SSO"
           local: "Local"

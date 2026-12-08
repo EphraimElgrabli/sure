@@ -74,7 +74,7 @@ class Settings::ProvidersController < ApplicationController
     end
   rescue => error
     Rails.logger.error("Failed to update provider settings: #{error.class} - #{error.message}")
-    flash.now[:alert] = "Failed to update provider settings. Please try again."
+    flash.now[:alert] = t(".update_failed")
     prepare_show_context
     render :show, status: :unprocessable_entity
   end
@@ -120,7 +120,7 @@ class Settings::ProvidersController < ApplicationController
     if panel
       @panel_key     = panel[:key]
       @panel_partial = panel[:partial]
-      @panel_title   = panel[:title]
+      @panel_title   = panel_title(panel)
       load_provider_items(provider_key)
       return render :connect_form
     end
@@ -321,7 +321,7 @@ class Settings::ProvidersController < ApplicationController
       family_entries = FAMILY_PANELS.map do |panel|
         {
           provider_key: panel[:key],
-          title: panel[:title],
+          title: panel_title(panel),
           turbo_id: panel[:turbo_id],
           partial: panel[:partial],
           auto_open_param: panel[:auto_open],
@@ -342,5 +342,11 @@ class Settings::ProvidersController < ApplicationController
       }
 
       (configuration_entries + family_entries + [ wallet_entry ]).sort_by { |entry| entry[:title].downcase }
+    end
+
+    # Most panel titles are brand names; one that describes what it connects has
+    # a translation.
+    def panel_title(panel)
+      t("settings.providers.panel_titles.#{panel[:key]}", default: panel[:title])
     end
 end

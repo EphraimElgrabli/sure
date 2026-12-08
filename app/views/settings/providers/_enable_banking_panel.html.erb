@@ -33,7 +33,7 @@
                        class: "space-y-3" do |form| %>
 
     <%= form.select :country_code,
-                  options_for_select(EnableBankingItem::COUNTRIES, enable_banking_item.country_code),
+                  options_for_select(EnableBankingItem.country_options, enable_banking_item.country_code),
                   { label: true, include_blank: t("settings.providers.enable_banking_panel.select_country") },
                   { label: t("settings.providers.enable_banking_panel.country_label"), class: "form-field__input", data: { enable_banking_country_target: "select" } } %>
 
@@ -94,7 +94,7 @@
               <div>
                 <p class="text-sm font-medium text-primary"><%= item.aspsp_name || t("settings.providers.enable_banking_panel.connected_bank") %></p>
                 <p class="text-xs text-secondary">
-                  <%= t("settings.providers.enable_banking_panel.session_expires", date: item.session_expires_at&.strftime("%b %d, %Y") || t("settings.providers.enable_banking_panel.unknown")) %>
+                  <%= t("settings.providers.enable_banking_panel.session_expires", date: item.session_expires_at ? l(item.session_expires_at.to_date, format: :short_with_year) : t("settings.providers.enable_banking_panel.unknown")) %>
                 </p>
               </div>
             <% elsif item.session_expired? %>

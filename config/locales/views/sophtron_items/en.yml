@@ -178,6 +178,7 @@ en:
       no_institution_connected: Please connect a bank institution with Sophtron first.
       success: "Successfully linked %{account_name} with Sophtron"
     setup_accounts:
+      page_title: Set Up Sophtron Accounts
       account_type_label: "Account Type:"
       all_accounts_linked: "All your Sophtron accounts have already been set up."
       api_error: "API connection error"
@@ -202,6 +203,7 @@ en:
         other_asset: ""
       subtype_messages:
         credit_card: "Credit cards will be automatically set up as credit card accounts."
+        crypto: "Crypto accounts track cryptocurrency holdings."
         other_asset: "No additional options needed for Other Assets."
       balance: Balance
       cancel: Cancel

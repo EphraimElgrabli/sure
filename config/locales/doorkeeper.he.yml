@@ -4,6 +4,8 @@ he:
       doorkeeper/application:
         name: 'שם'
         redirect_uri: 'כתובת הפניה (Redirect URI)'
+        confidential: 'חסויה'
+        scopes: 'הרשאות'
     errors:
       models:
         doorkeeper/application:
@@ -71,12 +73,20 @@ he:
         title: 'נדרש אישור'
         prompt: 'לאשר ל-%{client_name} להשתמש בחשבון שלך?'
         able_to: 'האפליקציה תוכל'
+        consent_notice: 'אישור הבקשה מאפשר לאפליקציה הזו לגשת לנתונים שלך ב-%{product_name} בהתאם להרשאות שלמעלה.'
+        authorizing: 'מתבצע אישור...'
+        denying: 'מתבצעת דחייה...'
       show:
         title: 'קוד אישור'
         authorization_code_label: 'קוד אישור:'
         copy_instructions: 'יש להעתיק את הקוד ולהדביק אותו באפליקציה.'
       form_post:
         title: 'שליחת הטופס'
+        redirecting: 'מעבירים אותך בחזרה לאפליקציה...'
+
+    scopes:
+      read: 'קריאה'
+      read_write: 'קריאה וכתיבה'
 
     authorized_applications:
       confirmations:
@@ -156,3 +166,4 @@ he:
           home: 'בית'
       application:
         title: 'נדרשת הרשאת OAuth'
+        heading: 'אישור גישה ל-Sure'

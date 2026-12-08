@@ -4,6 +4,8 @@ en:
       doorkeeper/application:
         name: 'Name'
         redirect_uri: 'Redirect URI'
+        confidential: 'Confidential'
+        scopes: 'Scopes'
     errors:
       models:
         doorkeeper/application:
@@ -71,12 +73,20 @@ en:
         title: 'Authorization required'
         prompt: 'Authorize %{client_name} to use your account?'
         able_to: 'This application will be able to'
+        consent_notice: 'By authorizing, you allow this app to access your %{product_name} data according to the permissions above.'
+        authorizing: 'Authorizing...'
+        denying: 'Denying...'
       show:
         title: 'Authorization code'
         authorization_code_label: 'Authorization Code:'
         copy_instructions: 'Copy this code and paste it into the application.'
       form_post:
         title: 'Submit this form'
+        redirecting: 'Redirecting you back to the application...'
+
+    scopes:
+      read: 'Read'
+      read_write: 'Read Write'
 
     authorized_applications:
       confirmations:
@@ -156,3 +166,4 @@ en:
           home: 'Home'
       application:
         title: 'OAuth authorization required'
+        heading: 'Sure Authorization'

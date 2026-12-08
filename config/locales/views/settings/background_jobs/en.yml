@@ -2,6 +2,32 @@
 en:
   settings:
     background_jobs:
+      types:
+        provider_item: "%{class_name}"
+        sync: "Sync"
+        account: "Account"
+        family: "Family"
+        family_export: "FamilyExport"
+        import_session: "ImportSession"
+        account_import: "AccountImport"
+        actual_import: "ActualImport"
+        category_import: "CategoryImport"
+        merchant_import: "MerchantImport"
+        mint_import: "MintImport"
+        monarch_import: "MonarchImport"
+        pdf_import: "PdfImport"
+        qif_import: "QifImport"
+        rule_import: "RuleImport"
+        sure_import: "SureImport"
+        trade_import: "TradeImport"
+        transaction_import: "TransactionImport"
+        ynab_import: "YnabImport"
+      statuses:
+        pending: "pending"
+        syncing: "syncing"
+        importing: "importing"
+        reverting: "reverting"
+        processing: "processing"
       show:
         page_title: "Background jobs"
         title: "Worker status"

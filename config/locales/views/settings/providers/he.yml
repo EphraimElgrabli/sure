@@ -5,6 +5,7 @@ he:
       update:
         updated_successfully: הגדרות הספק עודכנו בהצלחה
         no_changes: לא בוצעו שינויים
+        update_failed: עדכון הגדרות הספק נכשל. נא לנסות שוב.
       not_authorized: אין הרשאה
       bank_sync:
         page_title: סנכרון בנקים
@@ -17,6 +18,18 @@ he:
       maturity:
         beta: בטא
         alpha: אלפא
+      panel_titles:
+        onchain_wallet: ארנקי בלוקצ׳יין
+      card_meta:
+        regions:
+          global: בינלאומי
+        kinds:
+          bank: בנק
+          investment: השקעות
+          crypto: קריפטו
+          property: נדל״ן
+        tiers:
+          paid: בתשלום
       drawer_trust_statement: "גישה לקריאה בלבד. ל-Sure אין אף פעם אפשרות להעביר כסף, ופרטי הגישה שלך נשמרים מוצפנים."
       drawer_trust_statement_encryption_unconfigured: "גישה לקריאה בלבד. ל-Sure אין אף פעם אפשרות להעביר כסף. לפני שמירת פרטי גישה לספקים בסביבת ייצור, יש להגדיר מפתחות הצפנה מפורשים."
       provider_setup_encryption_warning:
@@ -46,9 +59,15 @@ he:
         available: זמינים
         empty_available: כל הספקים הזמינים כבר מחוברים.
       health_strip:
-        connected: מחוברים
-        needs_attention: דורשים טיפול
-        accounts_syncing: חשבונות בסנכרון
+        connected:
+          one: מחובר
+          other: מחוברים
+        needs_attention:
+          one: דורש טיפול
+          other: דורשים טיפול
+        accounts_syncing:
+          one: חשבון בסנכרון
+          other: חשבונות בסנכרון
         last_synced: סנכרון אחרון לפני %{time}
       meta:
         sync_error: שגיאת סנכרון
@@ -110,6 +129,8 @@ he:
         title: חסרים מפתחות הצפנה
         message: "סנכרון בנקים מחייב להגדיר הצפנה של Active Record. יש להגדיר את primary_key, deterministic_key ו-key_derivation_salt ב-Rails credentials או במשתני סביבה."
       provider_form:
+        env_configuration_note: אפשר להגדיר את התצורה באמצעות משתני סביבה, או לעקוף אותה למטה.
+        optional_placeholder: לא חובה
         save_and_connect: "שמירה וחיבור"
       coinbase_panel:
         setup_instructions: "כדי לחבר את Coinbase:"

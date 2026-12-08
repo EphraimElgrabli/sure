@@ -5,8 +5,11 @@ module MercuryItemsHelper
   # legal business name, then its currency, status and type.
   def mercury_account_options(accounts)
     accounts.map do |account|
-      metadata = "Mercury • USD • #{account[:status]}"
-      metadata = "#{metadata} • #{account[:type].titleize}" if account[:type].present?
+      status = account[:status].presence
+      status = t("mercury_items.account_metadata.statuses.#{status}", default: status) if status
+
+      metadata = t("mercury_items.account_metadata.summary", status: status.to_s)
+      metadata = "#{metadata} • #{provider_account_type_label(account[:type])}" if account[:type].present?
 
       ProviderItem::AccountSelectionComponent::Option.new(
         id: account[:id],

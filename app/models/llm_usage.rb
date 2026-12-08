@@ -181,7 +181,7 @@ class LlmUsage < ApplicationRecord
 
   # Format cost as currency
   def formatted_cost
-    estimated_cost.nil? ? "N/A" : "$#{estimated_cost.round(4)}"
+    estimated_cost.nil? ? I18n.t("settings.llm_usages.cost_unavailable") : "$#{estimated_cost.round(4)}"
   end
 
   # Get the HTTP status code from metadata

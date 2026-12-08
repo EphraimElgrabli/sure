@@ -27,7 +27,11 @@ class Settings::ProviderCard < ApplicationComponent
   end
 
   def meta_line
-    [ @region, @kinds.join(" / "), @tier ].compact_blank.join(" · ")
+    [
+      meta_label(:regions, @region),
+      @kinds.map { |kind| meta_label(:kinds, kind) }.join(" / "),
+      meta_label(:tiers, @tier)
+    ].compact_blank.join(" · ")
   end
 
   def connect_path
@@ -42,4 +46,14 @@ class Settings::ProviderCard < ApplicationComponent
       provider_kind: @kinds.map { |kind| kind.to_s.downcase }.join(" ")
     }
   end
+
+  private
+    # Display only: the filters above match on the raw values. Values without a
+    # translation, such as country codes, show as they are.
+    def meta_label(group, value)
+      key = value.to_s.parameterize(separator: "_")
+      return value if key.blank?
+
+      I18n.t("settings.providers.card_meta.#{group}.#{key}", default: value.to_s)
+    end
 end

@@ -82,7 +82,7 @@ class TradeRepublicItemsController < ApplicationController
     )
 
     respond_to do |format|
-      format.html { redirect_to settings_providers_path(anchor: "trade-republic"), notice: t(".verification_required", method: result["method"]) }
+      format.html { redirect_to settings_providers_path(anchor: "trade-republic"), notice: t(".verification_required", method: verification_method_label(result["method"])) }
       format.json { head :ok }
     end
   rescue Provider::TradeRepublicClient::Error => e
@@ -552,6 +552,14 @@ class TradeRepublicItemsController < ApplicationController
     # Credentials changed → the stored session belongs to the old login.
     def reauthentication_needed?(attrs)
       (attrs["phone_number"].present? && attrs["phone_number"] != @trade_republic_item.phone_number) || attrs["pin"].present?
+    end
+
+    def verification_method_label(method)
+      case method
+      when "push" then t("trade_republic_items.initiate_login.methods.push")
+      when "authenticator" then t("trade_republic_items.initiate_login.methods.authenticator")
+      else method
+      end
     end
 
     def initiate_login_for(item, pin: nil)

@@ -162,10 +162,29 @@ module SettingsHelper
     }
   end
 
-  # Strips the leading "about " from `time_ago_in_words` so copy reads as
-  # "Synced 6 hours ago" instead of "Synced about 6 hours ago".
+  # Names a stored llm_usages.operation. One without a translation is humanized.
+  def llm_operation_label(operation)
+    t("settings.llm_usages.operations.#{operation}", default: operation.humanize)
+  end
+
+  # Names a record class on the background jobs console. English shows the class
+  # name itself, so an operator can match it against logs.
+  def background_job_type_label(class_name)
+    if class_name.end_with?("Item")
+      t("settings.background_jobs.types.provider_item", class_name: class_name)
+    else
+      t("settings.background_jobs.types.#{class_name.underscore}", default: class_name)
+    end
+  end
+
+  def background_job_status_label(status)
+    t("settings.background_jobs.statuses.#{status}", default: status)
+  end
+
+  # Strips the locale's leading "about " from `time_ago_in_words` so copy reads
+  # as "Synced 6 hours ago" instead of "Synced about 6 hours ago".
   def concise_time_ago(time)
-    time_ago_in_words(time).sub(/\Aabout /, "")
+    time_ago_in_words(time).delete_prefix(t("datetime.approximation_prefix"))
   end
 
   private

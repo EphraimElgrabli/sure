@@ -178,6 +178,7 @@ he:
       no_institution_connected: קודם יש לחבר בנק באמצעות Sophtron.
       success: "החשבון %{account_name} חובר בהצלחה ל-Sophtron"
     setup_accounts:
+      page_title: הגדרת חשבונות Sophtron
       account_type_label: "סוג חשבון:"
       all_accounts_linked: "כל חשבונות Sophtron שלך כבר הוגדרו."
       api_error: "שגיאת חיבור ל-API"
@@ -202,6 +203,7 @@ he:
         other_asset: ""
       subtype_messages:
         credit_card: "כרטיסי אשראי יוגדרו אוטומטית כחשבונות כרטיס אשראי."
+        crypto: "בחשבונות קריפטו מתבצע מעקב אחר אחזקות במטבעות קריפטוגרפיים."
         other_asset: "אין צורך באפשרויות נוספות לנכסים אחרים."
       balance: יתרה
       cancel: ביטול

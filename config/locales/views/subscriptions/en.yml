@@ -1,6 +1,18 @@
 en:
   subscriptions:
     self_hosted_alert: "%{product_name} is not available in self-hosted mode."
+    names:
+      month: "Monthly Contribution"
+      year: "Annual Contribution"
+      demo: "Open demo"
+    plan_choice:
+      plans:
+        annual: "Annual"
+        monthly: "Monthly"
+      per_year: "/year"
+      per_month: "/month"
+      charged_annually: "Charged annually"
+      charged_monthly: "Charged monthly"
     upgrade:
       already_contributing: You are already contributing. Thank you!
       page_title: "Upgrade"

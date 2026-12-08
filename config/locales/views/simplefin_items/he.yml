@@ -58,6 +58,22 @@ he:
       create_accounts: יצירת חשבונות
       creating_accounts: מתבצעת יצירת חשבונות...
       cancel: ביטול
+      account_types:
+        skip: דילוג על החשבון הזה
+        depository: חשבון עו״ש או חיסכון
+        credit_card: כרטיס אשראי
+        investment: חשבון השקעות
+        crypto: חשבון קריפטו
+        loan: הלוואה או משכנתא
+        other_asset: נכס אחר
+      subtype_labels:
+        depository: "תת-סוג חשבון:"
+        investment: "סוג השקעה:"
+        loan: "סוג הלוואה:"
+      subtype_messages:
+        credit_card: "כרטיסי אשראי יוגדרו אוטומטית כחשבונות כרטיס אשראי."
+        crypto: "בחשבונות קריפטו מתבצע מעקב אחר אחזקות במטבעות קריפטוגרפיים."
+        other_asset: "אין צורך באפשרויות נוספות לנכסים אחרים."
       account_card:
         balance: "יתרה"
       activity:
@@ -152,7 +168,20 @@ he:
       unlink_to_move: כדי להעביר חיבור, צריך קודם לנתק אותו מתפריט הפעולות של החשבון.
       all_accounts_already_linked: נראה שכל חשבונות SimpleFIN כבר מחוברים.
       currently_linked_to: "מחובר כעת אל: %{account_name}"
+      balance_label: "יתרה:"
 
+    subtype_select:
+      please_select_subtype: יש לבחור תת-סוג
+      please_select_type: יש לבחור סוג
+      select_subtype: בחירת תת-סוג
+      select_type: בחירת סוג
+    error_tooltip:
+      total: "שגיאות: %{total}"
+      buckets:
+        auth: אימות
+        api: API
+        network: רשת
+        other: אחר
     link_existing_account:
       success: החשבון חובר בהצלחה ל-SimpleFIN
       errors:
