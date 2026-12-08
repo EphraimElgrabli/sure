@@ -1,0 +1,82 @@
+---
+he:
+  coinbase_items:
+    create:
+      default_name: Coinbase
+      success: החיבור ל-Coinbase בוצע בהצלחה! החשבונות שלך מסתנכרנים כעת.
+    update:
+      success: ההגדרות של Coinbase עודכנו בהצלחה.
+    destroy:
+      success: החיבור ל-Coinbase תוזמן למחיקה.
+    select_accounts:
+      connection_unavailable: החיבור הזה ל-Coinbase אינו זמין. יש לבחור חיבור בהגדרות הספקים.
+      no_credentials_configured: לפני הוספת הארנקים, יש לחבר את Coinbase בהגדרות הספקים.
+      select_connection: יש לבחור חיבור Coinbase בהגדרות הספקים.
+    setup_accounts:
+      title: ייבוא ארנקים מ-Coinbase
+      subtitle: בחירת הארנקים למעקב
+      instructions: יש לבחור את הארנקים לייבוא. ארנקים שלא ייבחרו יישארו זמינים להוספה בהמשך.
+      no_accounts: כל הארנקים יובאו.
+      accounts_count:
+        one: "ארנק אחד זמין"
+        other: "%{count} ארנקים זמינים"
+      select_all: בחירת הכול
+      import_selected: ייבוא הנבחרים
+      cancel: ביטול
+      creating: מתבצע ייבוא...
+    complete_account_setup:
+      success:
+        one: "ארנק אחד יובא"
+        other: "%{count} ארנקים יובאו"
+      none_selected: לא נבחרו ארנקים
+      no_accounts: אין ארנקים לייבוא
+    coinbase_item:
+      provider_name: Coinbase
+      syncing: מתבצע סנכרון...
+      reconnect: יש לעדכן את פרטי הגישה
+      deletion_in_progress: מתבצעת מחיקה...
+      sync_status:
+        no_accounts: לא נמצאו חשבונות
+        all_synced:
+          one: "חשבון אחד סונכרן"
+          other: "%{count} חשבונות סונכרנו"
+        partial_sync: "סונכרנו: %{linked_count}, דורשים הגדרה: %{unlinked_count}"
+      status: "סנכרון אחרון לפני %{timestamp}"
+      status_with_summary: "סנכרון אחרון לפני %{timestamp} - %{summary}"
+      status_never: טרם בוצע סנכרון
+      update_credentials: עדכון פרטי הגישה
+      delete: מחיקה
+      no_accounts_title: לא נמצאו חשבונות
+      no_accounts_message: הארנקים שלך ב-Coinbase יופיעו כאן לאחר הסנכרון.
+      setup_needed: ארנקים מוכנים לייבוא
+      setup_description: יש לבחור אחרי אילו ארנקים ב-Coinbase לעקוב.
+      setup_action: ייבוא ארנקים
+      import_wallets_menu: ייבוא ארנקים
+      more_wallets_available:
+        one: "ארנק אחד נוסף זמין לייבוא"
+        other: "%{count} ארנקים נוספים זמינים לייבוא"
+    select_existing_account:
+      title: חיבור חשבון Coinbase
+      no_accounts_found: לא נמצאו חשבונות Coinbase.
+      wait_for_sync: יש להמתין לסיום הסנכרון של Coinbase
+      check_provider_health: יש לוודא שפרטי הגישה ל-API של Coinbase תקינים
+      balance: יתרה
+      currently_linked_to: "מחובר כעת אל: %{account_name}"
+      link: חיבור
+      cancel: ביטול
+    link_existing_account:
+      success: החיבור לחשבון Coinbase בוצע בהצלחה
+      errors:
+        only_manual: אפשר לחבר ל-Coinbase רק חשבונות ידניים
+        invalid_coinbase_account: חשבון Coinbase לא תקין
+  coinbase_item:
+    syncer:
+      checking_credentials: בדיקת פרטי הגישה...
+      credentials_invalid: פרטי הגישה ל-API שגויים. נא לבדוק את מפתח ה-API ואת המפתח הסודי.
+      importing_accounts: ייבוא חשבונות מ-Coinbase...
+      checking_configuration: בדיקת הגדרות החשבונות...
+      accounts_need_setup:
+        one: "חשבון אחד דורש הגדרה"
+        other: "%{count} חשבונות דורשים הגדרה"
+      processing_accounts: עיבוד נתוני החשבונות...
+      calculating_balances: חישוב יתרות...

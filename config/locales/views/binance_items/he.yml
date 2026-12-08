@@ -1,0 +1,81 @@
+---
+he:
+  binance_items:
+    create:
+      default_name: Binance
+      success: החיבור ל-Binance בוצע בהצלחה! החשבון שלך מסתנכרן כעת.
+    update:
+      success: ההגדרות של Binance עודכנו בהצלחה.
+    destroy:
+      success: החיבור ל-Binance תוזמן למחיקה.
+    select_accounts:
+      connection_unavailable: החיבור הזה ל-Binance אינו זמין. יש לבחור חיבור בהגדרות הספקים.
+      no_credentials_configured: לפני הוספת החשבונות, יש לחבר את Binance בהגדרות הספקים.
+      select_connection: יש לבחור חיבור Binance בהגדרות הספקים.
+    setup_accounts:
+      title: ייבוא חשבון Binance
+      historical_import: ייבוא היסטורי
+      subtitle: בחירת התיקים למעקב
+      instructions: יש לבחור את תיקי Binance לייבוא. מוצגים רק תיקים שיש בהם יתרה.
+      no_accounts: כל החשבונות יובאו.
+      accounts_count:
+        one: "חשבון אחד זמין"
+        other: "%{count} חשבונות זמינים"
+      select_all: בחירת הכול
+      import_selected: ייבוא הנבחרים
+      cancel: ביטול
+      creating: מתבצע ייבוא...
+    complete_account_setup:
+      invalid_sync_start_date: תאריך תחילת הסנכרון חייב להיות תאריך תקין בעבר.
+      success:
+        one: "חשבון אחד יובא"
+        other: "%{count} חשבונות יובאו"
+      none_selected: לא נבחרו חשבונות
+      no_accounts: אין חשבונות לייבוא
+    binance_item:
+      provider_name: Binance
+      syncing: מתבצע סנכרון...
+      reconnect: יש לעדכן את פרטי הגישה
+      deletion_in_progress: מתבצעת מחיקה...
+      sync_status:
+        no_accounts: לא נמצאו חשבונות
+        all_synced:
+          one: "חשבון אחד סונכרן"
+          other: "%{count} חשבונות סונכרנו"
+        partial_sync: "סונכרנו: %{linked_count}, דורשים הגדרה: %{unlinked_count}"
+      status: "סנכרון אחרון לפני %{timestamp}"
+      status_with_summary: "סנכרון אחרון לפני %{timestamp} - %{summary}"
+      status_never: טרם בוצע סנכרון
+      update_credentials: עדכון פרטי הגישה
+      delete: מחיקה
+      no_accounts_title: לא נמצאו חשבונות
+      no_accounts_message: התיק שלך ב-Binance יופיע כאן לאחר הסנכרון.
+      setup_needed: חשבון מוכן לייבוא
+      setup_description: יש לבחור אחרי אילו תיקים ב-Binance לעקוב.
+      setup_action: ייבוא חשבון
+      import_accounts_menu: ייבוא חשבון
+      stale_rate_warning: "היתרה משוערת — שער החליפין המדויק לתאריך %{date} לא היה זמין. היא תתעדכן בסנכרון הבא."
+    select_existing_account:
+      title: חיבור חשבון Binance
+      no_accounts_found: לא נמצאו חשבונות Binance.
+      wait_for_sync: יש להמתין לסיום הסנכרון של Binance
+      check_provider_health: יש לוודא שפרטי הגישה ל-API של Binance תקינים
+      currently_linked_to: "מחובר כעת אל: %{account_name}"
+      link: חיבור
+      cancel: ביטול
+    link_existing_account:
+      success: החיבור לחשבון Binance בוצע בהצלחה
+      errors:
+        only_manual: אפשר לחבר ל-Binance רק חשבונות ידניים
+        invalid_binance_account: חשבון Binance לא תקין
+  binance_item:
+    syncer:
+      checking_credentials: בדיקת פרטי הגישה...
+      credentials_invalid: פרטי הגישה ל-API שגויים. יש לבדוק את מפתח ה-API ואת המפתח הסודי.
+      importing_accounts: ייבוא חשבונות מ-Binance...
+      checking_configuration: בדיקת הגדרות החשבונות...
+      accounts_need_setup:
+        one: "חשבון אחד דורש הגדרה"
+        other: "%{count} חשבונות דורשים הגדרה"
+      processing_accounts: עיבוד נתוני החשבונות...
+      calculating_balances: חישוב יתרות...

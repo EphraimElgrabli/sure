@@ -1,0 +1,76 @@
+---
+he:
+  coinstats_items:
+    create:
+      success: החיבור לספק CoinStats הוגדר בהצלחה.
+      default_name: חיבור CoinStats
+      errors:
+        validation_failed: "האימות נכשל: %{message}."
+    update:
+      success: החיבור לספק CoinStats עודכן בהצלחה.
+      errors:
+        validation_failed: "האימות נכשל: %{message}."
+    destroy:
+      success: החיבור לספק CoinStats תוזמן למחיקה.
+    link_wallet:
+      success: "ארנקי קריפטו שחוברו בהצלחה: %{count}."
+      missing_params: "חסרים פרמטרים נדרשים: כתובת ובלוקצ׳יין."
+      failed: חיבור ארנק הקריפטו נכשל.
+      error: "חיבור ארנק הקריפטו נכשל: %{message}."
+    link_exchange:
+      success: "זירת המסחר %{name} חוברה."
+      missing_params: יש לבחור זירת מסחר ולהזין פרטי גישה.
+      invalid_exchange: זירת המסחר שנבחרה אינה נתמכת עוד.
+      failed: חיבור זירת המסחר נכשל.
+      error: "חיבור זירת המסחר נכשל: %{message}."
+    new:
+      title: חיבור קריפטו באמצעות CoinStats
+      blockchain_fetch_error: טעינת רשתות הבלוקצ׳יין נכשלה. נא לנסות שוב מאוחר יותר.
+      link_wallet_title: חיבור כתובת ארנק
+      link_wallet_description: מעקב באמצעות CoinStats אחרי ארנק במשמורת עצמית או אחרי כתובת בודדת בבלוקצ׳יין.
+      address_label: כתובת
+      address_placeholder: שדה חובה
+      blockchain_label: בלוקצ׳יין
+      blockchain_placeholder: שדה חובה
+      blockchain_select_blank: בחירת בלוקצ׳יין
+      link_wallet_submit: חיבור ארנק קריפטו
+      link_exchange_title: חיבור API של זירת מסחר
+      link_exchange_description: עם מפתח API לקריאה בלבד מזירת המסחר, אפשר לסנכרן דרך CoinStats יתרות ותנועות מ-Bitvavo, מ-Binance ומזירות מסחר נתמכות נוספות.
+      link_exchange_note: אם זירת המסחר דורשת הפעלה של מפתח ה-API או אישור באימייל, יש להשלים את השלב הזה לפני החיבור כאן.
+      exchange_select_blank: בחירת זירת מסחר
+      exchange_label: זירת מסחר
+      link_exchange_submit: חיבור זירת מסחר
+      not_configured_title: החיבור לספק CoinStats לא הוגדר
+      not_configured_message: כדי לחבר ארנק קריפטו או זירת מסחר, צריך להגדיר קודם את החיבור לספק CoinStats.
+      not_configured_step1_html: יש לעבור אל <strong>הגדרות ← ספקים</strong>
+      not_configured_step2_html: יש לאתר את הספק <strong>CoinStats</strong>
+      not_configured_step3_html: יש לפעול לפי <strong>הוראות ההגדרה</strong> כדי להשלים את הגדרת הספק
+      go_to_settings: מעבר להגדרות הספקים
+      setup_instructions: "הוראות הגדרה:"
+      step1_html: את מפתח ה-API מקבלים באתר <a href="https://openapi.coinstats.app/" class="link" target="_blank" rel="noopener noreferrer">CoinStats Public API Dashboard</a>.
+      step2: יש להזין את מפתח ה-API למטה וללחוץ על ״הגדרה״.
+      step3_html: לאחר חיבור מוצלח, יש לעבור ללשונית <a href="%{accounts_url}" class="link" data-turbo-frame="_top">חשבונות</a> כדי להגדיר את חשבונות הקריפטו.
+      api_key_label: מפתח API
+      api_key_placeholder: שדה חובה
+      api_key_placeholder_update: מפתח API חדש לעדכון
+      configure: הגדרה
+      update_configuration: הגדרה מחדש
+      default_name: חיבור CoinStats
+    coinstats_item:
+      deletion_in_progress: נתוני ארנק הקריפטו נמחקים…
+      provider_name: CoinStats
+      syncing: מתבצע סנכרון…
+      sync_status:
+        no_accounts: לא נמצאו ארנקי קריפטו
+        all_synced:
+          one: "ארנק קריפטו אחד סונכרן"
+          other: "%{count} ארנקי קריפטו סונכרנו"
+        partial_sync: "ארנקי קריפטו שסונכרנו: %{linked_count}, דורשים הגדרה: %{unlinked_count}"
+      reconnect: חיבור מחדש
+      status: סנכרון אחרון לפני %{timestamp}
+      status_never: טרם בוצע סנכרון
+      status_with_summary: "סנכרון אחרון לפני %{timestamp} • %{summary}"
+      update_api_key: עדכון מפתח API
+      delete: מחיקה
+      no_wallets_title: אין ארנקי קריפטו מחוברים
+      no_wallets_message: כרגע אין ארנקי קריפטו שמחוברים ל-CoinStats.

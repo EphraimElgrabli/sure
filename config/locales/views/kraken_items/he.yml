@@ -1,0 +1,85 @@
+---
+he:
+  kraken_items:
+    provider_connection:
+      default_name: Kraken
+      default_description: חיבור לחשבון בזירת המסחר Kraken
+      name: "Kraken - %{name}"
+      description: "חיבור אל %{name}"
+    create:
+      default_name: Kraken
+      success: החיבור ל-Kraken בוצע בהצלחה. חשבון זירת המסחר שלך מסתנכרן כעת.
+    update:
+      success: החיבור ל-Kraken עודכן בהצלחה.
+    destroy:
+      success: החיבור ל-Kraken תוזמן למחיקה.
+    select_accounts:
+      select_connection: יש לבחור חיבור Kraken בהגדרות הספקים.
+      no_credentials_configured: לפני הגדרת חשבונות, יש להוסיף פרטי גישה ל-API של Kraken.
+    link_accounts:
+      select_connection: יש לבחור חיבור Kraken לפני שמחברים חשבונות.
+    select_existing_account:
+      title: חיבור חשבון Kraken
+      no_accounts_found: לא נמצאו חשבונות Kraken.
+      wait_for_sync: יש להמתין לסיום הסנכרון של Kraken.
+      check_provider_health: יש לוודא שפרטי הגישה ל-API של Kraken תקינים.
+      link: חיבור
+      cancel: ביטול
+    link_existing_account:
+      success: החיבור לחשבון Kraken בוצע בהצלחה
+      select_connection: יש לבחור חיבור Kraken לפני שמחברים חשבונות.
+      errors:
+        only_manual: אפשר לחבר ל-Kraken רק חשבונות ידניים של זירת מסחר בקריפטו שעדיין אינם מחוברים לספק
+        invalid_kraken_account: חשבון Kraken לא תקין
+        kraken_account_already_linked: חשבון ה-Kraken הזה כבר מחובר
+    setup_accounts:
+      title: ייבוא חשבון Kraken
+      subtitle: בחירת חשבון זירת המסחר למעקב
+      instructions: בחיבור הזה מיובא מ-Kraken חשבון מאוחד אחד של זירת מסחר בקריפטו, שכולל רק אחזקות ופעולות מסחר ספוט שבוצעו.
+      no_accounts: כל חשבונות Kraken יובאו.
+      accounts_count:
+        one: חשבון אחד זמין
+        other: "%{count} חשבונות זמינים"
+      select_all: בחירת הכול
+      import_selected: ייבוא הנבחרים
+      cancel: ביטול
+      creating: מתבצע ייבוא...
+    complete_account_setup:
+      success:
+        one: חשבון אחד יובא
+        other: "%{count} חשבונות יובאו"
+      none_selected: לא נבחרו חשבונות
+      no_accounts: אין חשבונות לייבוא
+    kraken_item:
+      provider_name: Kraken
+      syncing: מתבצע סנכרון...
+      reconnect: יש לעדכן את פרטי הגישה
+      deletion_in_progress: מתבצעת מחיקה...
+      sync_status:
+        no_accounts: לא נמצאו חשבונות
+        all_synced:
+          one: חשבון אחד סונכרן
+          other: "%{count} חשבונות סונכרנו"
+        partial_sync: "סונכרנו: %{linked_count}, דורשים הגדרה: %{unlinked_count}"
+      status: "סנכרון אחרון לפני %{timestamp}"
+      status_with_summary: "סנכרון אחרון לפני %{timestamp} - %{summary}"
+      status_never: טרם בוצע סנכרון
+      delete: מחיקה
+      no_accounts_title: לא נמצאו חשבונות
+      no_accounts_message: חשבון זירת המסחר שלך ב-Kraken יופיע כאן לאחר הסנכרון.
+      setup_needed: חשבון מוכן לייבוא
+      setup_description: ייבוא החיבור הזה ל-Kraken כחשבון זירת מסחר בקריפטו.
+      setup_action: ייבוא חשבון
+      import_accounts_menu: ייבוא חשבון
+      stale_rate_warning: "היתרה משוערת כי שער החליפין המדויק לתאריך %{date} לא היה זמין. היא תתעדכן בסנכרון הבא."
+  kraken_item:
+    syncer:
+      checking_credentials: בדיקת פרטי הגישה...
+      credentials_invalid: פרטי הגישה ל-API של Kraken שגויים. יש לבדוק את מפתח ה-API ואת המפתח הסודי.
+      importing_accounts: ייבוא חשבונות מ-Kraken...
+      checking_configuration: בדיקת הגדרות החשבונות...
+      accounts_need_setup:
+        one: חשבון אחד דורש הגדרה
+        other: "%{count} חשבונות דורשים הגדרה"
+      processing_accounts: עיבוד נתוני החשבונות...
+      calculating_balances: חישוב יתרות...

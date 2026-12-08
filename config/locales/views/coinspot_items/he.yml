@@ -1,0 +1,92 @@
+---
+he:
+  coinspot_items:
+    provider_connection:
+      default_name: CoinSpot
+      default_description: חיבור לחשבון בזירת המסחר CoinSpot
+      name: "CoinSpot - %{name}"
+      description: "חיבור אל %{name}"
+    create:
+      default_name: CoinSpot
+      success: החיבור ל-CoinSpot בוצע בהצלחה. חשבון זירת המסחר שלך מסתנכרן כעת.
+    update:
+      success: החיבור ל-CoinSpot עודכן בהצלחה.
+    destroy:
+      success: החיבור ל-CoinSpot תוזמן למחיקה.
+      unlink_failed: לא ניתן היה לנתק את החיבור ל-CoinSpot
+    select_accounts:
+      select_connection: יש לבחור חיבור CoinSpot בהגדרות הספקים.
+      no_credentials_configured: לפני הגדרת חשבונות, יש להוסיף פרטי גישה ל-API של CoinSpot.
+    link_accounts:
+      select_connection: יש לבחור חיבור CoinSpot לפני שמחברים חשבונות.
+    select_existing_account:
+      title: חיבור חשבון CoinSpot
+      no_accounts_found: לא נמצאו חשבונות CoinSpot.
+      wait_for_sync: יש להמתין לסיום הסנכרון של CoinSpot.
+      check_provider_health: יש לוודא שפרטי הגישה ל-API של CoinSpot תקינים.
+      link: חיבור
+      cancel: ביטול
+    link_existing_account:
+      success: החיבור לחשבון CoinSpot בוצע בהצלחה
+      select_connection: יש לבחור חיבור CoinSpot לפני שמחברים חשבונות.
+      errors:
+        only_manual: אפשר לחבר ל-CoinSpot רק חשבונות ידניים של זירת מסחר בקריפטו שעדיין אינם מחוברים לספק
+        invalid_coinspot_account: חשבון CoinSpot לא תקין
+        coinspot_account_already_linked: חשבון ה-CoinSpot הזה כבר מחובר
+    setup_accounts:
+      title: ייבוא חשבון CoinSpot
+      subtitle: בחירת חשבון זירת המסחר למעקב
+      instructions: בחיבור הזה CoinSpot מייבאת חשבון מאוחד אחד של זירת מסחר בקריפטו, כולל יתרות, שווי בדולר אוסטרלי (AUD), העברות, הפקדות, משיכות והיסטוריית פקודות.
+      no_accounts: כל חשבונות CoinSpot יובאו.
+      accounts_count:
+        one: "חשבון אחד זמין"
+        other: "%{count} חשבונות זמינים"
+      select_all: בחירת הכול
+      import_selected: ייבוא הנבחרים
+      cancel: ביטול
+      creating: מתבצע ייבוא...
+    complete_account_setup:
+      success:
+        one: "חשבון אחד יובא"
+        other: "%{count} חשבונות יובאו"
+      none_selected: לא נבחרו חשבונות
+      no_accounts: אין חשבונות לייבוא
+      setup_failed:
+        one: "הייבוא של חשבון אחד נכשל"
+        other: "הייבוא של %{count} חשבונות נכשל"
+    coinspot_item:
+      provider_name: CoinSpot
+      syncing: מתבצע סנכרון...
+      reconnect: יש לעדכן את פרטי הגישה
+      deletion_in_progress: מתבצעת מחיקה...
+      sync_status:
+        no_accounts: לא נמצאו חשבונות
+        all_synced:
+          one: "חשבון אחד סונכרן"
+          other: "%{count} חשבונות סונכרנו"
+        partial_sync: "סונכרנו: %{linked_count}, דורשים הגדרה: %{unlinked_count}"
+      status: "סנכרון אחרון לפני %{timestamp}"
+      status_with_summary: "סנכרון אחרון לפני %{timestamp} - %{summary}"
+      status_never: טרם בוצע סנכרון
+      delete: מחיקה
+      no_accounts_title: לא נמצאו חשבונות
+      no_accounts_message: חשבון זירת המסחר שלך ב-CoinSpot יופיע כאן לאחר הסנכרון.
+      setup_needed: חשבון מוכן לייבוא
+      setup_description: ייבוא החיבור הזה ל-CoinSpot כחשבון זירת מסחר בקריפטו.
+      setup_action: ייבוא חשבון
+      import_accounts_menu: ייבוא חשבון
+      stale_rate_warning: "היתרה משוערת כי שער החליפין המדויק לתאריך %{date} לא היה זמין. היא תתעדכן בסנכרון הבא."
+  coinspot_item:
+    syncer:
+      checking_credentials: בדיקת פרטי הגישה...
+      credentials_invalid: פרטי הגישה ל-API של CoinSpot שגויים. יש לבדוק את מפתח ה-API ואת המפתח הסודי.
+      importing_accounts: ייבוא חשבונות מ-CoinSpot...
+      checking_configuration: בדיקת הגדרות החשבונות...
+      accounts_need_setup:
+        one: "חשבון אחד דורש הגדרה"
+        other: "%{count} חשבונות דורשים הגדרה"
+      processing_accounts: עיבוד נתוני החשבונות...
+      processing_failed:
+        one: "העיבוד של חשבון CoinSpot אחד נכשל"
+        other: "העיבוד של %{count} חשבונות CoinSpot נכשל"
+      calculating_balances: חישוב יתרות...

@@ -1,0 +1,142 @@
+---
+he:
+  providers:
+    fio:
+      name: Fio banka
+      description: סנכרון חשבון Fio banka באמצעות טוקן API לקריאה בלבד
+  family:
+    fio:
+      create_fio_item:
+        default_name: חיבור Fio banka
+  fio_item:
+    errors:
+      account_processing_failed: לא ניתן היה לסנכרן את חשבון Fio
+      account_mismatch: הטוקן הזה שייך לחשבון Fio אחר מזה שהחיבור הזה כבר מסנכרן. יש להוסיף אותו כחיבור נפרד.
+      account_sync_schedule_failed: לא ניתן היה לתזמן את הסנכרון של חשבון Fio
+      statement_too_large: בדף החשבון יש יותר תנועות ממה ש-Fio מספקת בבקשה אחת. יש לבחור תאריך תחילת סנכרון מאוחר יותר ולסנכרן שוב.
+      statement_fetch_failed: לא ניתן היה לאחזר את דף החשבון מ-Fio
+      history_locked: Fio דחתה את הבקשה לדף חשבון לתקופה הזו. יש לפתוח את הגישה להיסטוריה המלאה של החשבון בבנקאות האינטרנטית, תחת Settings → API, ולסנכרן שוב בתוך 10 דקות.
+      sync_failed: לא ניתן היה לסנכרן את החיבור ל-Fio
+    sync:
+      status:
+        importing: ייבוא דף החשבון מ-Fio...
+        checking_setup: בדיקת הגדרות החשבונות...
+        needs_setup:
+          one: חשבון אחד דורש הגדרה...
+          other: "%{count} חשבונות דורשים הגדרה..."
+        processing: עיבוד תנועות...
+        calculating: חישוב יתרות...
+    sync_status:
+      no_accounts: עדיין לא נמצא חשבון
+      all_synced:
+        one: חשבון אחד סונכרן
+        other: "%{count} חשבונות סונכרנו"
+      partial: "סונכרנו: %{linked}, דורשים הגדרה: %{unlinked}"
+  fio_items:
+    account_types:
+      depository: חשבון עו״ש או חיסכון
+      loan: הלוואה, משכנתא או משיכת יתר
+    provider_panel:
+      default_connection_name: חיבור Fio banka
+      add_connection: הוספת חיבור Fio banka
+      update_connection: עדכון החיבור
+      connection_name_label: שם החיבור
+      connection_name_placeholder: חשבון ה-Fio שלי
+      token_label: טוקן API (לקריאה בלבד)
+      token_placeholder: יש להדביק את הטוקן בן 64 התווים
+      keep_token_placeholder: יש להשאיר ריק כדי לשמור את הטוקן הקיים
+      sync_start_date_label: ייבוא תנועות מתאריך
+      sync_start_date_hint: Fio מספקת את 90 הימים האחרונים ללא אישור נוסף. לנתונים ישנים יותר, יש לפתוח את הגישה להיסטוריה המלאה של החשבון בבנקאות האינטרנטית, תחת Settings → API (סמל המנעול) — פעולה שפותחת חלון זמן של 10 דקות — ולסנכרן במהלכו.
+      one_account_notice: כל טוקן נותן גישה לחשבון Fio אחד, ולכן יש להוסיף חיבור לכל חשבון שרוצים לעקוב אחריו. אפשר להשתמש בטוקן פעם אחת בכל 30 שניות; סנכרון שמגיע מוקדם מדי יטופל בסנכרון הבא.
+      connected_account: חשבון מחובר
+      no_account_yet: אין עדיין חשבון — הסנכרון הראשון מאתר את החשבון שהטוקן הזה נותן אליו גישה.
+      account_needs_setup: עדיין לא מחובר לחשבון ב-Sure.
+      requires_update: נדרש טוקן חדש
+      requires_update_notice: Fio דחתה את הטוקן הזה. טוקנים תקפים עד 180 יום, אלא אם הם מוארכים אוטומטית בכל כניסה לבנקאות האינטרנטית, ולכן יש ליצור טוקן חדש לקריאה בלבד תחת Settings → API ולהדביק אותו למטה.
+      last_synced: סנכרון אחרון לפני %{timestamp}
+      never_synced: טרם בוצע סנכרון
+      syncing: מתבצע סנכרון...
+      sync: סנכרון
+      setup_accounts: הגדרת החשבון
+      disconnect: ניתוק
+      disconnect_confirm: "לנתק את %{name}?"
+    create:
+      success: החיבור ל-Fio banka נשמר.
+      token_required: יש להדביק את טוקן ה-API מהבנקאות האינטרנטית של Fio.
+    update:
+      success: החיבור ל-Fio banka עודכן.
+    destroy:
+      success: החיבור ל-Fio banka תוזמן למחיקה.
+      unlink_failed: לא ניתן היה לנתק את החיבור ל-Fio banka
+    select_accounts:
+      title: חיבור חשבון ה-Fio שלך
+      description: הטוקן הזה נותן גישה לחשבון אחד. יש לבחור איך לעקוב אחריו ב-Sure.
+      account_type_label: סוג חשבון
+      awaiting_first_sync: Fio עדיין לא דיווחה על החשבון של הטוקן הזה. יש להריץ סנכרון ולחזור לכאן.
+      already_linked: החשבון של החיבור הזה כבר מחובר לחשבון ב-Sure.
+      sync_now: סנכרון עכשיו
+      no_credentials_configured: יש להגדיר קודם את Fio banka בהגדרות הספקים.
+      cancel: ביטול
+      link_account: חיבור חשבון
+    link_accounts:
+      success: "חשבון ה-Fio שלך חובר לחשבון %{account_name}."
+      no_account_found: לא נמצא בחיבור הזה חשבון Fio שאינו מחובר.
+      no_credentials_configured: יש להגדיר קודם את Fio banka בהגדרות הספקים.
+      unsupported_account_type: Fio לא תומכת בסוג החשבון הזה.
+      link_failed: לא ניתן היה לחבר את החשבון.
+    select_existing_account:
+      title: "חיבור חשבון Fio לחשבון %{account_name}"
+      description: החשבון שהטוקן הזה נותן אליו גישה יחובר לחשבון שבחרת.
+      awaiting_first_sync: Fio עדיין לא דיווחה על החשבון של הטוקן הזה. יש להריץ סנכרון ולחזור לכאן.
+      already_linked: החשבון של החיבור הזה כבר מחובר לחשבון ב-Sure.
+      sync_now: סנכרון עכשיו
+      no_credentials_configured: יש להגדיר קודם את Fio banka בהגדרות הספקים.
+      account_already_linked: החשבון הזה כבר מחובר לספק.
+      cancel: ביטול
+      link_account: חיבור חשבון
+    link_existing_account:
+      success: "חשבון ה-Fio שלך חובר לחשבון %{account_name}."
+      account_already_linked: החשבון הזה כבר מחובר לספק.
+      fio_account_already_linked: חשבון ה-Fio הזה כבר מחובר.
+      no_account_selected: לא היה חשבון Fio זמין לחיבור.
+      unsupported_account_type: Fio יכולה לסנכרן רק חשבונות מזומן והלוואה.
+    setup_accounts:
+      title: חיבור חשבון ה-Fio שלך
+      subtitle: יש לבחור איך החשבון שהטוקן הזה נותן אליו גישה יופיע ב-Sure.
+      choose_account_type: בחירת סוג חשבון
+      choose_account_type_description: אפשר לדלג אם לא רוצים לעקוב אחר החשבון הזה.
+      account_type_label: סוג חשבון
+      account_types:
+        skip: דילוג
+      create_account: יצירת חשבון
+      awaiting_first_sync: עדיין לא נמצא חשבון
+      awaiting_first_sync_description: Fio מדווחת על החשבון רק בדף חשבון, ולכן הוא יופיע אחרי הסנכרון המוצלח הראשון.
+      sync_now: סנכרון עכשיו
+      nothing_to_setup: אין מה להגדיר
+      account_already_handled: החשבון של החיבור הזה כבר מחובר, או שבוצע עליו דילוג.
+      close: סגירה
+      cancel: ביטול
+    complete_account_setup:
+      success: "החשבון %{account_name} נוצר."
+      skipped: בוצע דילוג על חשבון ה-Fio.
+      no_account: לא היה חשבון Fio שדרש הגדרה.
+      unsupported_account_type: Fio לא תומכת בסוג החשבון הזה.
+      creation_failed: לא ניתן היה ליצור את החשבון ב-Sure.
+    fio_item:
+      deletion_in_progress: מתבצעת מחיקה
+      syncing: מתבצע סנכרון
+      requires_update: נדרש טוקן חדש
+      error: שגיאה
+      status: "סנכרון אחרון לפני %{timestamp}"
+      status_with_summary: "סנכרון אחרון לפני %{timestamp} · %{summary}"
+      status_never: טרם בוצע סנכרון
+      delete: מחיקה
+      requires_update_title: נדרש טוקן חדש
+      requires_update_description: Fio דחתה את הטוקן של החיבור הזה. יש ליצור טוקן חדש לקריאה בלבד תחת Settings → API בבנקאות האינטרנטית.
+      update_token: עדכון הטוקן
+      setup_needed: נדרשת הגדרת חשבון
+      setup_description: החשבון שהטוקן הזה נותן אליו גישה עדיין לא מחובר לחשבון ב-Sure.
+      setup_action: הגדרת החשבון
+      no_accounts_title: עדיין לא יובא חשבון
+      no_accounts_description: Fio מדווחת על החשבון רק בדף חשבון, ולכן הוא יופיע אחרי הסנכרון המוצלח הראשון.
+      sync_now: סנכרון עכשיו
