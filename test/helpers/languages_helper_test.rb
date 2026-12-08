@@ -8,6 +8,10 @@ class LanguagesHelperTest < ActionView::TestCase
     LanguagesHelper.instance_variable_set(:@timezone_option_rows, nil)
   end
 
+  test "language options offer Hebrew" do
+    assert_includes language_options.map(&:last), :he
+  end
+
   test "timezone options have unique values so the saved zone stays selected" do
     values = timezone_options.map(&:last)
 
