@@ -3,6 +3,11 @@ he:
   rules:
     no_action: ללא פעולה
     no_condition: ללא תנאי
+    condition_title: "אם %{filter} %{operator} %{value}"
+    resource_types:
+      transaction:
+        singular: תנועה
+        plural: תנועות
     notification_baseline_timed_out: הכלל הזה עדיין כבוי. הבדיקה אילו תנועות כבר מתאימות לו נמשכה יותר מדי זמן, ובלעדיה היה נשלח אימייל על כולן. כדאי לפשט את התנאים ולהפעיל אותו שוב.
     category_rule_cta:
       close: סגירה
@@ -58,7 +63,9 @@ he:
       edit: עריכה
       re_apply_rule: החלה מחדש של הכלל
       delete: מחיקה
+      if: אם
       then: אז
+      for: עבור
       and_more_conditions:
         one: ועוד תנאי אחד
         other: ועוד %{count} תנאים
@@ -66,8 +73,8 @@ he:
         one: ועוד פעולה אחת
         other: ועוד %{count} פעולות
       action_label_to: "%{label}: %{value}"
-      all_past_and_future: כל התנועות (%{resource}) מהעבר ומהעתיד
-      on_or_after: "תנועות (%{resource}) מהתאריך %{date} ואילך"
+      all_past_and_future: "%{resource} מהעבר ומהעתיד"
+      on_or_after: "%{resource} מהתאריך %{date} ואילך"
       stop_processing: עצירה
       stop_processing_hint: כללים שבהמשך הרשימה לא משנים תנועות שמתאימות לכלל הזה.
       apply_immediately: מיידי
@@ -78,9 +85,11 @@ he:
       add_condition: הוספת תנאי
       add_condition_group: הוספת קבוצת תנאים
       add_action: הוספת פעולה
-      all_past_and_future: כל התנועות (%{resource}) מהעבר ומהעתיד
+      all_past_and_future: "%{resource} מהעבר ומהעתיד"
       starting_from: החל מתאריך
+      if: אם
       then: אז
+      for: עבור
       stop_processing_label: עצירת העיבוד של כללים נוספים
       stop_processing_description: כללים שבהמשך הרשימה לא משנים תנועות שמתאימות לכלל הזה.
       apply_immediately_label: החלה מיידית על תנועות חדשות ותנועות ששונו
@@ -127,9 +136,29 @@ he:
     action_executors:
       append_transaction_notes: הוספת שורה להערות התנועה
       set_transaction_notes: הגדרת הערות לתנועה
+      set_as_transfer_or_payment: סימון כהעברה או כתשלום
+      set_transaction_category: הגדרת קטגוריה לתנועה
+      set_transaction_merchant: הגדרת בית עסק לתנועה
+      set_transaction_name: הגדרת שם לתנועה
+      set_transaction_tags: הגדרת תגיות לתנועה
+      split_transaction: פיצול תנועה
+      set_investment_activity_label: הגדרת סוג פעילות ההשקעה
+      exclude_transaction: החרגה מהתקציב ומהדוחות
+      send_email_notification: שליחת התראה באימייל
+      fill_similar_merchants: השלמת בתי עסק חסרים מתנועות דומות (בלי AI)
+      bayes_categorize: שיוך לקטגוריות בעזרת המסווג (בלי AI)
+      auto_detect_merchants:
+        label: זיהוי אוטומטי של בתי עסק
+        label_with_cost: זיהוי אוטומטי של בתי עסק בעזרת AI ($$)
+      auto_categorize:
+        label: שיוך אוטומטי של תנועות לקטגוריות בעזרת AI
+        cost_unavailable: "%{label} (עלות לא ידועה)"
+        estimated_cost: "%{label} (\u2066~$%{cost}\u2069 לכל 20 תנועות)"
+        no_provider: "%{label} (לא מוגדר ספק לשיוך לקטגוריות)"
     actions:
       to_label: ל-
       value_placeholder: יש להזין ערך
+      none_option: (ללא)
       split:
         type_fixed: סכום קבוע
         type_percentage: אחוז
@@ -146,6 +175,15 @@ he:
         summary:
           one: "פיצול אחד"
           other: "%{count} פיצולים"
+    new:
+      back: חזרה לכללים
+      title: כלל %{resource} חדש
+    edit:
+      back: חזרה לכללים
+      title: עריכת כלל %{resource}
+      title_with_name: "עריכת כלל %{resource} ״%{name}״"
+    apply:
+      success: "כלל %{resource} הופעל"
     update:
       success: הכלל עודכן
     destroy:
@@ -194,9 +232,26 @@ he:
       confirm_button: איפוס המטמון
       success: מטמון ה-AI מתאפס. זה עשוי לקחת כמה רגעים.
     condition_filters:
+      transaction_name:
+        label: שם התנועה
+      transaction_amount:
+        label: סכום התנועה
+      transaction_merchant:
+        label: בית העסק בתנועה
+      transaction_category:
+        label: קטגוריית התנועה
+      transaction_tag:
+        label: תגית בתנועה
+      transaction_details:
+        label: מידע על התנועה
+      transaction_notes:
+        label: תוכן ההערות
+      transaction_account:
+        label: חשבון התנועה
       transaction_additional_detail:
-        label: פרטים נוספים (key=value)
+        label: פרט נוסף (key=value)
       transaction_type:
+        label: סוג התנועה
         income: הכנסה
         expense: הוצאה
         transfer: העברה
@@ -216,6 +271,20 @@ he:
         greater_or_equal_to: גדול או שווה ל-
         less_than: קטן מ-
         less_than_or_equal_to: קטן או שווה ל-
+      operator_codes:
+        like: מכיל
+        not_like: לא מכיל
+        starts_with: מתחיל בטקסט
+        ends_with: מסתיים בטקסט
+        matches_regex: תואם לביטוי
+        equal: "="
+        not_equal: "≠"
+        greater: מעל
+        greater_or_equal: לפחות
+        less: נמוך מהערך
+        less_or_equal: לכל היותר
+        is_null: ללא ערך
+        is_not_null: עם ערך
   rule:
     conditions:
       condition_group:
@@ -226,4 +295,5 @@ he:
         of_the_following_conditions: מהתנאים הבאים
         add_condition: הוספת תנאי
       condition:
+        and_prefix: וגם
         value_placeholder: יש להזין ערך

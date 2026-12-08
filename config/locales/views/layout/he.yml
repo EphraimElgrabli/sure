@@ -15,6 +15,7 @@ he:
         bills: חיובים
         budgets: תקציבים
         home: בית
+        intro: מבוא
         plan: תכנון
         portfolio: תיק
         reports: דוחות
@@ -27,6 +28,7 @@ he:
       sign_up: יצירת חשבון
     shared:
       footer:
+        community_fork: (גרסה קהילתית שמבוססת על Maybe Finance)
         privacy_policy: מדיניות פרטיות
         terms_of_service: תנאי שימוש
       confirm_dialog:

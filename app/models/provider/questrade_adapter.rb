@@ -26,7 +26,7 @@ class Provider::QuestradeAdapter < Provider::Base
     [ {
       key: "questrade",
       name: "Questrade",
-      description: "Connect to your brokerage via Questrade",
+      description: I18n.t("providers.questrade.description"),
       can_connect: true,
       new_account_path: ->(accountable_type, return_to) {
         Rails.application.routes.url_helpers.select_accounts_questrade_items_path(

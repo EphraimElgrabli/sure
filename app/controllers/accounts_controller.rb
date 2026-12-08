@@ -320,7 +320,7 @@ class AccountsController < ApplicationController
         if @account.destroy_later == false
           redirect_to accounts_path, alert: t("accounts.destroy.failed")
         else
-          redirect_to accounts_path, notice: t("accounts.destroy.success", type: @account.accountable_type)
+          redirect_to accounts_path, notice: t("accounts.destroy.success", type: t("accounts.destroy.type_names.#{@account.accountable_type.underscore}"))
         end
       rescue => e
         Rails.logger.error "Failed to schedule account #{@account.id} for deletion: #{e.message}"

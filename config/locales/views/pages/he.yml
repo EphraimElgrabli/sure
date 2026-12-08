@@ -42,6 +42,7 @@ he:
       subtitle: "זו תמונת המצב של הכספים שלך"
       new: "חדש"
       sections_aria_label: "אזורי לוח הבקרה"
+      section_aria_label: "אזור %{title}. כדי לשנות את הסדר, יש להקיש Enter או רווח לתפיסת האזור, ואז להזיז אותו עם מקשי החצים."
       toggle_section: "הצגה או הסתרה של האזור"
       customize:
         start: "התאמה אישית"

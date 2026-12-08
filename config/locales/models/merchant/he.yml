@@ -4,6 +4,8 @@ he:
     merchant:
       no_merchant: ללא בית עסק
   activerecord:
+    models:
+      family_merchant: בית עסק
     errors:
       models:
         family_merchant:

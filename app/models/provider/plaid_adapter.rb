@@ -38,7 +38,7 @@ class Provider::PlaidAdapter < Provider::Base
       configs << {
         key: "plaid_us",
         name: "Plaid",
-        description: "Connect to your US bank via Plaid",
+        description: I18n.t("providers.plaid.us_description"),
         can_connect: true,
         member_connectable: member_connectable?,
         new_account_path: ->(accountable_type, return_to) {
@@ -61,7 +61,7 @@ class Provider::PlaidAdapter < Provider::Base
       configs << {
         key: "plaid_eu",
         name: "Plaid (EU)",
-        description: "Connect to your EU bank via Plaid",
+        description: I18n.t("providers.plaid.eu_description"),
         can_connect: true,
         member_connectable: member_connectable?,
         new_account_path: ->(accountable_type, return_to) {

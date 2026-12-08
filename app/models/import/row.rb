@@ -146,7 +146,7 @@ class Import::Row < ApplicationRecord
       import.required_column_keys.each do |required_key|
         next if required_key.in?(%i[qty price]) && income_trade_row?
 
-        errors.add(required_key, "is required") if self[required_key].blank?
+        errors.add(required_key, :missing_value) if self[required_key].blank?
       end
     end
 
@@ -161,7 +161,7 @@ class Import::Row < ApplicationRecord
       parsed_date = Date.strptime(date, import.date_format) rescue nil
 
       if parsed_date.nil?
-        errors.add(:date, "must exactly match the format: #{import.date_format}")
+        errors.add(:date, :date_format_mismatch, date_format: import.date_format)
         return
       end
 
@@ -169,7 +169,7 @@ class Import::Row < ApplicationRecord
       max_date = Date.current
 
       if parsed_date < min_date || parsed_date > max_date
-        errors.add(:date, "must be between #{min_date} and #{max_date}")
+        errors.add(:date, :date_out_of_range, min: min_date.to_s, max: max_date.to_s)
       end
     end
 
@@ -179,7 +179,7 @@ class Import::Row < ApplicationRecord
       begin
         Money::Currency.new(currency)
       rescue Money::Currency::UnknownCurrencyError
-        errors.add(:currency, "is not a valid currency code")
+        errors.add(:currency, :unknown_currency_code)
       end
     end
 end

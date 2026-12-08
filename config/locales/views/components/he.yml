@@ -127,6 +127,27 @@ he:
       default_label: תצוגה מוקדמת
     dialog:
       close: סגירה
+    # Accessible names of icon-only buttons and links, keyed by icon.
+    icon_labels:
+      arrow_left: חזרה
+      arrow_up: שליחה
+      at_sign: אזכור
+      chevron_left: הקודם
+      chevron_right: הבא
+      command: פקודות
+      menu: תפריט
+      message_circle_question: עזרה
+      more_horizontal: אפשרויות נוספות
+      more_vertical: אפשרויות נוספות
+      mouse_pointer_click: בחירה בעכבר
+      panel_left: סרגל החשבונות
+      panel_right: סרגל העוזר
+      pencil: עריכה
+      plus: הוספה
+      refresh_cw: סנכרון
+      trash_2: מחיקה
+      unlink: ניתוק
+      x: סגירה
     popover:
       avatar_default_label: פתיחת התפריט
     tooltip:

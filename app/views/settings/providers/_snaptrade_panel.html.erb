@@ -112,7 +112,9 @@
           data: {
             controller: "lazy-load",
             action: "toggle->lazy-load#toggled",
-            lazy_load_url_value: connections_snaptrade_item_path(snaptrade_item)
+            lazy_load_url_value: connections_snaptrade_item_path(snaptrade_item),
+            lazy_load_failed_template_value: t("providers.snaptrade.load_failed_status", status: "{status}"),
+            lazy_load_network_error_message_value: t("providers.snaptrade.network_error")
           }
         ) do |disclosure| %>
           <% disclosure.with_summary_content do %>

@@ -9,6 +9,12 @@ he:
           semicolon: נקודה-פסיק (;)
         currency: מטבע
         number_format: פורמט מספרים
+        account: חשבון
+        amount_type_strategy: שיטה לקביעת סוג הסכום
+        date_format: פורמט תאריך
+        rows_to_skip: מספר השורות לדילוג
+        signage_convention: מוסכמת סימנים
+        type: סוג
     errors:
       models:
         import:
@@ -16,7 +22,13 @@ he:
           attributes:
             raw_file_str:
               invalid_csv_format: הפורמט אינו CSV תקין
+            rows_to_skip:
+              exceeds_line_count: "הערך חייב להיות קטן ממספר השורות בקובץ (%{line_count})"
         import/row:
+          missing_value: שדה חובה
+          date_format_mismatch: "הערך חייב להתאים בדיוק לפורמט: %{date_format}"
+          date_out_of_range: הערך חייב להיות בין %{min} לבין %{max}
+          unknown_currency_code: קוד מטבע לא תקין
           attributes:
             entity_type:
               unsupported_trade_activity: הערך חייב להיות Buy, Sell, Dividend, Interest או Fee

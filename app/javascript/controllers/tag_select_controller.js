@@ -22,6 +22,7 @@ export default class extends Controller {
     updateUrl: String,
     menuPlacement: { type: String, default: "auto" },
     offset: { type: Number, default: 6 },
+    createErrorMessage: { type: String, default: "Could not create tag" },
   };
 
   connect() {
@@ -495,7 +496,7 @@ export default class extends Controller {
   showCreateError(message) {
     if (!this.hasCreateErrorTarget) return;
 
-    this.createErrorTarget.textContent = message || "Could not create tag";
+    this.createErrorTarget.textContent = message || this.createErrorMessageValue;
     this.createErrorTarget.classList.remove("hidden");
     this.searchTarget.setAttribute("aria-invalid", "true");
     this.searchTarget.focus({ preventScroll: true });

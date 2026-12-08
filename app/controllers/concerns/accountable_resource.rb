@@ -57,7 +57,7 @@ module AccountableResource
     # consumed with delete so a stale value can't leak into a later flow.
     return_path = safe_return_to(account_params[:return_to]) || session.delete(:return_to).presence || @account
     redirect_to return_path,
-                notice: t("accounts.create.success", type: accountable_type.name.underscore.humanize)
+                notice: t("accounts.create.success", type: accountable_type_flash_name)
   rescue ActiveRecord::RecordInvalid => e
     # `create_and_sync` saves with `save!`. A validation the user can trip from
     # the form (a half-filled loan rate change, say) must come back as the form
@@ -156,7 +156,7 @@ module AccountableResource
     @account.sync_later if @account.cost_basis_method != previous_cost_basis_method
     @account_updated = true
 
-    notice = t("accounts.update.success", type: accountable_type.name.underscore.humanize)
+    notice = t("accounts.update.success", type: accountable_type_flash_name)
     respond_to do |format|
       format.html { redirect_back_or_to account_path(@account), notice: notice }
       # The form submitted through Turbo from the modal: return to the page it
@@ -230,6 +230,10 @@ module AccountableResource
 
     def accountable_type
       controller_name.classify.constantize
+    end
+
+    def accountable_type_flash_name
+      t("accounts.flash_type_names.#{accountable_type.name.underscore}")
     end
 
     def set_account

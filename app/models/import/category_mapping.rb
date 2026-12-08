@@ -32,7 +32,7 @@ class Import::CategoryMapping < Import::Mapping
     family_categories = Category::Group.select_options(import.family.categories)
 
     unless key.blank?
-      family_categories.unshift [ "Add as new category", CREATE_NEW_KEY ]
+      family_categories.unshift [ I18n.t("imports.mapping_options.new_category"), CREATE_NEW_KEY ]
     end
 
     family_categories

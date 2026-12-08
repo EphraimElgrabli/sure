@@ -79,7 +79,7 @@ class OidcAccountsController < ApplicationController
       @email = params[:email]
       @legacy_oidc_relink = session[:pending_oidc_legacy_relink].present?
       @user_exists = @legacy_oidc_relink || (@email.present? && User.find_by_email_with_legacy_fallback(@email).present?)
-      flash.now[:alert] = "Invalid email or password"
+      flash.now[:alert] = t(".invalid_credentials")
       render :link, status: :unprocessable_entity
     end
   end

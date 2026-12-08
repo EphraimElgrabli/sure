@@ -5,6 +5,28 @@ he:
       rule:
         new_rule_group_name: "קבוצה חדשה"
         rule_group: "קבוצה"
+        name: "שם"
+        resource_type: "סוג המשאב"
+      rule/actions:
+        action_type: "סוג הפעולה"
+        value: "ערך הפעולה"
+      rule/conditions:
+        condition_type: "סוג התנאי"
+        operator: "אופרטור התנאי"
+        value: "ערך התנאי"
+      rule/conditions/sub_conditions:
+        condition_type: "סוג תנאי המשנה"
+        operator: "אופרטור תנאי המשנה"
+        value: "ערך תנאי המשנה"
+      rule/action:
+        action_type: "סוג הפעולה"
+        value: "ערך"
+      rule/condition:
+        condition_type: "סוג התנאי"
+        operator: "אופרטור"
+        value: "ערך"
+    models:
+      rule: כלל
     errors:
       models:
         rule:

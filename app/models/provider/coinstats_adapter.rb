@@ -27,7 +27,7 @@ class Provider::CoinstatsAdapter < Provider::Base
     [ {
       key: "coinstats",
       name: "CoinStats",
-      description: "Connect to your crypto wallet via CoinStats",
+      description: I18n.t("providers.coinstats.description"),
       can_connect: true,
       new_account_path: ->(accountable_type, return_to) {
         Rails.application.routes.url_helpers.new_coinstats_item_path(

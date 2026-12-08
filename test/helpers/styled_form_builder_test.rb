@@ -23,6 +23,16 @@ class StyledFormBuilderTest < ActionView::TestCase
     assert_includes marker["class"].split, "text-destructive"
   end
 
+  test "a required field without label text takes the translated attribute name" do
+    builder = StyledFormBuilder.new(:user, User.new, self, {})
+
+    I18n.with_locale(:de) do
+      field = Nokogiri::HTML.fragment(builder.email_field(:email, label: true, required: true))
+
+      assert_equal "E-Mail*", field.at("label.form-field__label").text
+    end
+  end
+
   # The dropzones pass `hidden` and draw their own target: no wrapper, and
   # their classes merged in rather than replaced.
   test "an unlabelled file field comes back bare and keeps the caller's classes" do

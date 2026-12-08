@@ -15,6 +15,12 @@ en:
         original_file: Statement file
         period_end_on: Period end
         period_start_on: Period start
+        byte_size: Byte size
+        checksum: Checksum
+        content_type: Content type
+        match_confidence: Match confidence
+        parser_confidence: Parser confidence
+        suggested_account: Suggested account
     errors:
       models:
         account_statement:

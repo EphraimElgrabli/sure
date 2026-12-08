@@ -9,11 +9,16 @@ class CustomConfirm
       deletion(resource_name, resource_name, high_severity:)
     end
 
-    # For a fixed English noun such as "rule": title case in the heading and
-    # button, lower case in the body. `titleize` / `downcase` are English-shaped;
-    # a locale that needs different casing can absorb it in its own string.
+    # For a fixed noun such as "rule", written in English at the call site.
+    # `shared.custom_confirm.nouns` holds each locale's form for the heading and
+    # button, and for the body. A noun without an entry (a brand name) is title
+    # case in the heading and button, lower case in the body.
     def for_noun_deletion(noun, high_severity: false)
-      deletion(noun.titleize, noun.downcase, high_severity:)
+      key = "shared.custom_confirm.nouns.#{noun.parameterize(separator: "_")}"
+      heading_name = I18n.t("#{key}.heading", default: noun.titleize)
+      body_name = I18n.t("#{key}.body", default: noun.downcase)
+
+      deletion(heading_name, body_name, high_severity:)
     end
 
     private

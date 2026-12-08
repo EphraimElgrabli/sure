@@ -1,12 +1,16 @@
 import { Controller } from "@hotwired/stimulus"
 import parseLocaleFloat from "utils/parse_locale_float"
-import { ltrIsolate } from "utils/text_direction"
+import { isRtl, ltrIsolate } from "utils/text_direction"
 
 export default class extends Controller {
   static targets = ["customWrapper", "customField", "tickerSelect", "qtyField", "priceField", "priceWarning", "priceWarningMessage"]
   static values = {
     amountCents: Number,
-    currency: String
+    currency: String,
+    priceWarningTemplate: {
+      type: String,
+      default: "Your price ({entered_price}/share) differs significantly from {ticker}'s current market price ({market_price}). If this seems wrong, you may have selected the wrong security — try using \"Enter custom ticker\" to specify the correct one."
+    }
   }
 
   toggleCustomTicker(event) {
@@ -78,7 +82,10 @@ export default class extends Controller {
     const marketPrice = this.formatMoney(marketPriceCents)
 
     // Build warning message
-    const message = `Your price (${enteredPrice}/share) differs significantly from ${ticker}'s current market price (${marketPrice}). If this seems wrong, you may have selected the wrong security — try using "Enter custom ticker" to specify the correct one.`
+    const message = this.priceWarningTemplateValue
+      .replace("{entered_price}", () => enteredPrice)
+      .replace("{ticker}", () => ticker)
+      .replace("{market_price}", () => marketPrice)
 
     this.priceWarningMessageTarget.textContent = message
     this.priceWarningTarget.classList.remove("hidden")
@@ -91,7 +98,9 @@ export default class extends Controller {
 
   formatMoney(cents) {
     const dollars = cents / 100
-    return ltrIsolate(new Intl.NumberFormat('en-US', {
+    // Right-to-left locales keep the left-to-right layout the server uses for money.
+    const locale = isRtl() ? "en-US" : document.documentElement.lang || "en-US"
+    return ltrIsolate(new Intl.NumberFormat(locale, {
       style: 'currency',
       currency: this.currencyValue || 'USD'
     }).format(dollars))

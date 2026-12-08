@@ -16,7 +16,7 @@ class Transactions::BulkDeletionsController < ApplicationController
     destroyed.map(&:account).uniq.each(&:sync_later)
 
     flash[:alert] = t(".part_transferred", count: kept.size) if kept.any?
-    redirect_back_or_to transactions_url, notice: "#{destroyed.count} transaction#{destroyed.count == 1 ? "" : "s"} deleted"
+    redirect_back_or_to transactions_url, notice: t(".success", count: destroyed.count)
   end
 
   private

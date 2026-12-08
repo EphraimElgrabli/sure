@@ -1,5 +1,21 @@
 ---
 en:
+  activerecord:
+    attributes:
+      category:
+        color: Color
+        family: Family
+        lucide_icon: Lucide icon
+        name: Name
+        parent: Parent
+    errors:
+      models:
+        category:
+          attributes:
+            parent:
+              too_many_levels: can't have more than 2 levels of subcategories
+    models:
+      category: Category
   models:
     category:
       uncategorized: Uncategorized

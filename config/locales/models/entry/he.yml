@@ -1,10 +1,34 @@
 ---
 he:
   activerecord:
+    attributes:
+      entry:
+        amount: סכום
+        category_id: קטגוריה
+        currency: מטבע
+        date: תאריך
+        excluded: החרגה
+        external_id: מזהה חיצוני
+        investment_activity_label: סוג פעילות ההשקעה
+        kind: סוג
+        merchant_id: בית עסק
+        name: שם
+        notes: הערות
+        price: מחיר
+        qty: כמות
+        reconciled_at: מועד ההתאמה
+        tag_ids: תגיות
+      entry/entryable:
+        exchange_rate: שער חליפין
     errors:
       models:
         entry:
+          split_amounts_mismatch: סכומי הפיצול חייבים להסתכם בסכום התנועה המקורית (נדרש %{expected}, התקבל %{got})
           attributes:
             base:
               invalid_sell_quantity: אי אפשר למכור %{sell_qty} מניות של %{ticker},
                 כי בבעלותך רק %{current_qty} מניות
+            date:
+              must_match_split_parent_date: בחלקי פיצול, התאריך חייב להיות זהה לתאריך התנועה המקורית
+            excluded:
+              cannot_unexclude_split_parent: אי אפשר לבטל את ההחרגה של תנועה מפוצלת

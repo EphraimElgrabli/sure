@@ -23,7 +23,7 @@ class Provider::CoinbaseAdapter < Provider::Base
     [ {
       key: "coinbase",
       name: "Coinbase",
-      description: "Link to a Coinbase wallet",
+      description: I18n.t("providers.coinbase.description"),
       can_connect: true,
       new_account_path: ->(accountable_type, return_to) {
         Rails.application.routes.url_helpers.select_accounts_coinbase_items_path(

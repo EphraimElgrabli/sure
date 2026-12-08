@@ -154,11 +154,11 @@ class LunchflowItem < ProviderItem
     institutions = connected_institutions
     case institutions.count
     when 0
-      "No institutions connected"
+      I18n.t("lunchflow_items.institution_summary.none")
     when 1
-      institutions.first["name"] || institutions.first["institution_name"] || "1 institution"
+      institutions.first["name"] || institutions.first["institution_name"] || I18n.t("lunchflow_items.institution_summary.count", count: 1)
     else
-      "#{institutions.count} institutions"
+      I18n.t("lunchflow_items.institution_summary.count", count: institutions.count)
     end
   end
 

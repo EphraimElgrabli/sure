@@ -1,0 +1,200 @@
+---
+he:
+  activerecord:
+    attributes:
+      account/accountable:
+        day_count_convention: בסיס חישוב הריבית
+        down_payment: הון עצמי
+        due_day: יום התשלום בחודש
+        insurance_rate: תעריף ביטוח
+        insurance_rate_type: סוג ביטוח
+        start_date: תאריך העמדת ההלוואה
+        statement_close_day: יום סגירת הפירוט
+      akahu_item:
+        app_token: טוקן אפליקציה
+        name: שם
+        user_token: טוקן משתמש
+      api_key:
+        name: שם
+        scopes: הרשאות
+        source: מקור
+      binance_item:
+        api_key: מפתח API
+        api_secret: מפתח סודי (API Secret)
+        name: שם
+      budget:
+        end_date: תאריך סיום
+        start_date: תאריך התחלה
+      budget_category:
+        budget_id: תקציב
+      chat:
+        title: כותרת
+      coinbase_item:
+        api_key: מפתח API
+        api_secret: מפתח סודי (API Secret)
+        name: שם
+      coinspot_item:
+        api_key: מפתח API
+        api_secret: מפתח סודי (API Secret)
+        name: שם
+      coinstats_item:
+        api_key: מפתח API
+        exchange_portfolio_id: תיק בזירת המסחר
+        name: שם
+      credit_card:
+        due_day: יום התשלום בחודש
+        statement_close_day: יום סגירת הפירוט
+      enable_banking_item:
+        application_id: Application ID
+        country_code: קוד מדינה
+        name: שם
+        psu_type: סוג הלקוח (PSU)
+      family_document:
+        filename: שם הקובץ
+      fio_item:
+        name: שם
+        token: טוקן
+      goal_account:
+        account_id: חשבון
+        allocated_amount: הסכום שהוקצה
+      holding:
+        amount: סכום
+        currency: מטבע
+        date: תאריך
+        price: מחיר
+        qty: כמות
+      holding_lot:
+        manual_total_cost: העלות הכוללת שהוזנה ידנית
+      ibkr_item:
+        name: שם
+        query_id: Query ID
+        token: טוקן
+      import/row:
+        account: חשבון
+        amount: סכום
+        category: קטגוריה
+        currency: מטבע
+        date: תאריך
+        entity_type: סוג הישות
+        name: שם
+        price: מחיר
+        qty: כמות
+        ticker: סימול
+      indexa_capital_item:
+        name: שם
+      invitation:
+        email: אימייל
+        role: תפקיד
+      kraken_item:
+        api_key: מפתח API
+        api_secret: מפתח פרטי
+        name: שם
+      loan:
+        day_count_convention: בסיס חישוב הריבית
+        down_payment: הון עצמי
+        insurance_rate: תעריף ביטוח
+        insurance_rate_type: סוג ביטוח
+        start_date: תאריך העמדת ההלוואה
+      loan/extra_repayment:
+        amount: סכום
+        frequency: תדירות
+      lunchflow_item:
+        api_key: מפתח API
+        name: שם
+        sync_start_date: תאריך תחילת הסנכרון
+      merchant:
+        color: צבע
+        logo: לוגו
+        name: שם
+        type: סוג
+      mercury_item:
+        base_url: כתובת הבסיס
+        name: שם
+        token: טוקן
+      message:
+        content: תוכן
+      monobank_item:
+        access_token: טוקן API אישי
+        name: שם
+      onchain_wallet_item:
+        name: שם
+      plaid_item:
+        access_token: טוקן גישה
+        name: שם
+      questrade_item:
+        name: שם
+        refresh_token: טוקן רענון
+      recurring_allocation:
+        allocated_amount: הסכום שהוקצה
+        currency: מטבע
+      recurring_occurrence:
+        currency: מטבע
+        due_on: מועד התשלום
+        expected_amount: הסכום הצפוי
+        original_due_on: מועד התשלום המקורי
+      redbark_item:
+        api_key: מפתח API
+        name: שם
+      security:
+        ticker: סימול
+      security/price:
+        currency: מטבע
+        date: תאריך
+        price: מחיר
+      security/split:
+        denominator: מכנה
+        ex_date: תאריך האקס
+        numerator: מונה
+      sharesight_account:
+        cash_mode: מזומן
+        dividend_mode: דיבידנדים וחלוקות
+        settlement_window_days: מספר ימי הסליקה
+      sharesight_item:
+        client_id: Client ID
+        client_secret: Client secret
+      simplefin_item:
+        access_url: כתובת הגישה
+        name: שם
+      snaptrade_item:
+        name: שם
+      sophtron_item:
+        access_key: Access Key
+        base_url: כתובת הבסיס
+        name: שם
+        user_id: מזהה משתמש
+      sync_schedule:
+        interval_minutes: מרווח בדקות
+      tag:
+        color: צבע
+        name: שם
+      trade:
+        currency: מטבע
+        exchange_rate: שער חליפין
+        investment_activity_label: סוג פעילות ההשקעה
+        lot_source_entry: מנת הרכישה
+        price: מחיר
+        qty: כמות
+        security: נייר ערך
+      trade_republic_item:
+        phone_number: מספר טלפון
+      trading212_item:
+        api_key: API ID
+        api_secret: Secret Key
+      transfer:
+        date: תאריך
+        inflow_transaction_id: התנועה הנכנסת
+        outflow_transaction_id: התנועה היוצאת
+      truelayer_item:
+        client_id: Client ID
+        client_secret: Client secret
+        name: שם
+      up_item:
+        access_token: טוקן גישה
+        name: שם
+      webauthn_credential:
+        nickname: כינוי
+      wise_item:
+        name: שם
+        profile_id: מזהה הפרופיל
+        profile_type: סוג הפרופיל
+        token: טוקן

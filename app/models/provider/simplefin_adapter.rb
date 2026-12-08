@@ -23,7 +23,7 @@ class Provider::SimplefinAdapter < Provider::Base
     [ {
       key: "simplefin",
       name: "SimpleFIN",
-      description: "Connect to your bank via SimpleFIN",
+      description: I18n.t("providers.simplefin.description"),
       can_connect: true,
       new_account_path: ->(accountable_type, return_to) {
         Rails.application.routes.url_helpers.new_simplefin_item_path(

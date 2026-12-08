@@ -1,6 +1,6 @@
 class Rule::ActionExecutor::AutoCategorize < Rule::ActionExecutor
   def label
-    base_label = "Auto-categorize transactions with AI"
+    base_label = I18n.t("rules.action_executors.auto_categorize.label")
 
     if rule.family.self_hoster?
       selected_model = Ai.plan(:categorize, family: rule.family)&.model&.name
@@ -12,15 +12,14 @@ class Rule::ActionExecutor::AutoCategorize < Rule::ActionExecutor
           category_count: rule.family.categories.count,
           model: selected_model
         )
-        suffix =
-          if estimated_cost.nil?
-            " (cost: N/A)"
-          else
-            " (~$#{sprintf('%.4f', estimated_cost)} per 20 transactions)"
-          end
-        "#{base_label}#{suffix}"
+        if estimated_cost.nil?
+          I18n.t("rules.action_executors.auto_categorize.cost_unavailable", label: base_label)
+        else
+          I18n.t("rules.action_executors.auto_categorize.estimated_cost",
+            label: base_label, cost: sprintf("%.4f", estimated_cost))
+        end
       else
-        "#{base_label} (no categorization provider configured)"
+        I18n.t("rules.action_executors.auto_categorize.no_provider", label: base_label)
       end
     else
       base_label

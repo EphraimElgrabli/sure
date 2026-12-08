@@ -1,6 +1,15 @@
 ---
 en:
+  errors:
+    attributes:
+      exchange_rate:
+        # Shared by transactions and trades.
+        not_numeric: must be a number
   activerecord:
+    attributes:
+      transaction:
+        attachments: Attachments
+        exchange_rate: Exchange rate
     errors:
       models:
         transaction:

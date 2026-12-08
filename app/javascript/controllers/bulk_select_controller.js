@@ -18,6 +18,9 @@ export default class extends Controller {
     pluralLabel: String,
     selectedLabel: { type: String, default: "selected" },
     editLabel: { type: String, default: "Edit" },
+    // Word order differs by language, so the server supplies the sentences.
+    selectedTemplate: { type: String, default: "{count} {resource} {selected}" },
+    editTemplate: { type: String, default: "{edit} {count} {resource}" },
     selectedIds: { type: Array, default: [] },
   };
 
@@ -33,9 +36,9 @@ export default class extends Controller {
 
   bulkEditDrawerHeaderTargetConnected(element) {
     const headingTextEl = element.querySelector("h2");
-    headingTextEl.innerText = `${this.editLabelValue} ${
-      this.selectedIdsValue.length
-    } ${this._pluralizedResourceName()}`;
+    headingTextEl.innerText = this._fillTemplate(this.editTemplateValue, {
+      edit: this.editLabelValue,
+    });
   }
 
   submitBulkRequest(e) {
@@ -147,7 +150,10 @@ export default class extends Controller {
 
   _updateSelectionBar() {
     const count = this.selectedIdsValue.length;
-    this.selectionBarTextTarget.innerText = `${count} ${this._pluralizedResourceName()} ${this.selectedLabelValue}`;
+    this.selectionBarTextTarget.innerText = this._fillTemplate(
+      this.selectedTemplateValue,
+      { selected: this.selectedLabelValue },
+    );
     this.selectionBarTarget.classList.toggle("hidden", count === 0);
     this.selectionBarTarget.querySelector("input[type='checkbox']").checked =
       count > 0;
@@ -216,6 +222,16 @@ export default class extends Controller {
         this.duplicateLinkTarget.href = url.toString();
       }
     }
+  }
+
+  _fillTemplate(template, words) {
+    const parts = {
+      ...words,
+      count: this.selectedIdsValue.length,
+      resource: this._pluralizedResourceName(),
+    };
+
+    return template.replace(/\{(\w+)\}/g, (match, key) => parts[key] ?? match);
   }
 
   _pluralizedResourceName() {

@@ -61,6 +61,7 @@ es:
       month_year: '%B de %Y'
       short_month_year: '%b %Y'
       short_with_year: '%-d de %b de %Y'
+      short_with_year_unpadded: "%-d de %b de %Y"
     month_names:
     -
     - enero
@@ -242,4 +243,5 @@ es:
       default: '%A, %-d de %B de %Y %H:%M:%S %z'
       long: '%-d de %B de %Y %H:%M'
       short: '%-d de %b %H:%M'
+      short_with_year_and_time: "%-d de %b de %Y %H:%M"
     pm: pm

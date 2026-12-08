@@ -9,6 +9,7 @@ he:
         kind: סוג
         status: סטטוס
         expires_at: מועד פקיעה
+        goal: יעד
     errors:
       models:
         goal_pledge:

@@ -3,6 +3,8 @@ he:
   properties:
     edit:
       edit: עריכת %{account}
+      next: הבא
+      save: שמירה
       title: הזנת נכס ידנית
     form:
       address_line1: רחוב ומספר
@@ -128,6 +130,7 @@ he:
         link_valuation: "עדכון אוטומטי של השווי באמצעות %{provider}"
         link_valuation_description: "שווי הנכס הזה מתעדכן רק ידנית."
     update_balances:
+      success: "היתרה עודכנה בהצלחה."
       invalid_currency: "יש לבחור מטבע מהרשימה."
       invalid_purchase_date: "יש להזין תאריך רכישה שאינו בעתיד ואינו לפני יותר מ-30 שנה."
     refresh_valuation:
@@ -154,6 +157,30 @@ he:
       agri_land:
         short: קרקע חקלאית
         long: קרקע חקלאית
+      single_family_home:
+        short: בית פרטי
+        long: בית פרטי
+      multi_family_home:
+        short: בית רב-משפחתי
+        long: בית רב-משפחתי
+      condominium:
+        short: דירה בבית משותף
+        long: דירה בבית משותף
+      townhouse:
+        short: בית טורי
+        long: בית טורי
+      investment_property:
+        short: נכס להשקעה
+        long: נכס להשקעה
+      second_home:
+        short: דירה שנייה
+        long: דירה שנייה
+    update:
+      success: פרטי הנכס עודכנו בהצלחה.
+      failure: לא ניתן לעדכן את פרטי הנכס.
+    update_address:
+      success: הכתובת עודכנה בהצלחה.
+      failure: לא ניתן לעדכן את הכתובת. יש לבדוק את שדות החובה.
     form_tabs:
       address: כתובת
       aria_label: פרטי הנכס

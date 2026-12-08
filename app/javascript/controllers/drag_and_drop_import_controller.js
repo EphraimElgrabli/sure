@@ -2,6 +2,9 @@ import { Controller } from "@hotwired/stimulus"
 
 export default class extends Controller {
   static targets = ["input", "form", "overlay"]
+  static values = {
+    invalidFileMessage: { type: String, default: "Please upload a valid CSV file." }
+  }
 
   dragDepth = 0
 
@@ -58,7 +61,7 @@ export default class extends Controller {
         this.inputTarget.files = event.dataTransfer.files
         this.formTarget.requestSubmit()
       } else {
-        alert("Please upload a valid CSV file.")
+        alert(this.invalidFileMessageValue)
       }
     }
   }

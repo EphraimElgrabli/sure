@@ -11,10 +11,39 @@ he:
         password: סיסמה
         password_confirmation: אימות סיסמה
         password_challenge: סיסמה נוכחית
+        default_period: תקופת ברירת המחדל
+        default_account_order: סדר ברירת המחדל של החשבונות
+        locale: שפה
+        profile_image: תמונת פרופיל
+      user/family:
+        currency: מטבע משק הבית
+        date_format: פורמט התאריך של משק הבית
+        default_account_sharing: ברירת המחדל לשיתוף חשבונות
+        locale: שפת משק הבית
+        moniker: סוג (משק בית או קבוצה)
+        month_start_day: יום תחילת החודש
+        timezone: אזור הזמן של משק הבית
+      budget_share:
+        owner: בעלים
+        permission: הרשאה
+        viewer: צופה
+        viewer_id: צופה
+    models:
+      user: משתמש
     errors:
       models:
+        budget_share:
+          attributes:
+            viewer:
+              cannot_be_owner: אי אפשר לשתף את התקציב עם הבעלים שלו
+              must_be_same_family: יש לבחור מישהו מאותו משק בית
         user:
           attributes:
+            password:
+              password_length: נדרשים לפחות 8 תווים
+              password_case: נדרשות גם אותיות גדולות וגם אותיות קטנות באנגלית
+              password_number: נדרשת לפחות ספרה אחת
+              password_special: נדרש לפחות תו מיוחד אחד
             base:
               cannot_deactivate_admin_with_other_users: מנהל לא יכול למחוק את החשבון
                 כל עוד יש משתמשים אחרים. יש למחוק קודם את כל החברים.
@@ -23,3 +52,4 @@ he:
                 האחרון. יש להפוך קודם משתמש אחר למנהל-על.
             profile_image:
               invalid_file_size: הקובץ חייב להיות קטן מ-%{max_megabytes}MB
+              invalid_content_type: יש להעלות קובץ JPEG או PNG

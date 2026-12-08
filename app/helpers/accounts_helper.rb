@@ -26,7 +26,8 @@ module AccountsHelper
       action: "turbo:before-fetch-request->turbo-frame-timeout#startTimeout " \
               "turbo:before-frame-render->turbo-frame-timeout#clearTimeout " \
               "turbo:fetch-request-error->turbo-frame-timeout#handleError",
-      turbo_frame_timeout_timeout_value: SPARKLINE_FRAME_TIMEOUT_MS
+      turbo_frame_timeout_timeout_value: SPARKLINE_FRAME_TIMEOUT_MS,
+      turbo_frame_timeout_label_value: t("accounts.sidebar.sparkline_timeout")
     }
   end
 
@@ -95,7 +96,7 @@ module AccountsHelper
       .pick(Arel.sql("count(*)"), Arel.sql("max(account_providers.updated_at)"))
 
     [
-      family.build_cache_key("account_sidebar_tabs_v13", invalidate_on_data_updates: true),
+      family.build_cache_key("account_sidebar_tabs_v14", invalidate_on_data_updates: true),
       Current.user&.id,
       Current.account_share_version,
       providers_version,

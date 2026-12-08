@@ -40,6 +40,7 @@ hu:
       long: "%Y. %B %e."
       short: "%b %e."
       short_with_year: '%Y. %b %d.'
+      short_with_year_unpadded: "%Y. %b %-d."
     month_names:
     -
     - január
@@ -191,4 +192,5 @@ hu:
       default: "%Y. %b %e., %H:%M"
       long: "%Y. %B %e., %A, %H:%M"
       short: "%b %e., %H:%M"
+      short_with_year_and_time: "%Y. %b %d. %H:%M"
     pm: du.

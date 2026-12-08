@@ -8,7 +8,9 @@ class Import::AccountTypeMapping < Import::Mapping
   end
 
   def selectable_values
-    Accountable::TYPES.map { |type| [ type.titleize, type ] }
+    Accountable::TYPES.map do |type|
+      [ I18n.t("imports.mapping_options.account_types.#{type.underscore}", default: type.titleize), type ]
+    end
   end
 
   def requires_selection?

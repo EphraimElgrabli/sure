@@ -149,6 +149,13 @@ class DS::Buttonish < DesignSystemComponent
   end
 
   private
+    # Accessible name for a control that shows only its icon. `ds.icon_labels`
+    # holds each locale's wording; an icon without an entry keeps the fallback
+    # made from its name.
+    def icon_label(fallback)
+      I18n.t("ds.icon_labels.#{icon.to_s.tr("-", "_")}", default: fallback)
+    end
+
     def variant_data
       self.class::VARIANTS.dig(variant)
     end
