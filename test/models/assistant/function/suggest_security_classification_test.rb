@@ -32,6 +32,20 @@ class Assistant::Function::SuggestSecurityClassificationTest < ActiveSupport::Te
     assert_empty result[:skipped]
   end
 
+  test "a security merged after the holdings lookup is skipped" do
+    removed = Security.create!(ticker: "OLD", offline: true)
+    removed.destroy!
+    @function.stubs(:held_securities).returns([ removed, @security ])
+
+    result = @function.call("proposals" => [
+      { "ticker" => "OLD", "region" => "europe" },
+      { "ticker" => "AAPL", "region" => "north_america" }
+    ])
+
+    assert_equal 1, result[:recorded]
+    assert_equal [ { ticker: "OLD", reason: "security no longer available" } ], result[:skipped]
+  end
+
   test "the ticker is matched without regard to case" do
     result = @function.call("proposals" => [ { "ticker" => "aapl", "region" => "north_america" } ])
 
@@ -381,6 +395,20 @@ class Assistant::Function::SuggestSecurityClassificationTest < ActiveSupport::Te
     assert_equal 1, result[:recorded]
     assert_equal 1, result[:skipped].size
     assert_match(/object/i, result[:skipped].first[:reason])
+  end
+
+  # A second entry for the same security would replace the first pending
+  # proposal and be counted again, so the batch would report two proposals
+  # where the review queue holds one.
+  test "a security named twice in one batch is recorded once, from the first entry" do
+    result = @function.call("proposals" => [
+      { "ticker" => "AAPL", "sector" => "Technology" },
+      { "ticker" => "aapl", "sector" => "Energy" }
+    ])
+
+    assert_equal 1, result[:recorded]
+    assert_equal [ { ticker: "aapl", reason: "already proposed in this request" } ], result[:skipped]
+    assert_equal "Technology", Security::ClassificationProposal.sole.sector
   end
 
   test "the tool is offered to preview users only" do
