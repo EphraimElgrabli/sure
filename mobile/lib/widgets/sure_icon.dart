@@ -59,6 +59,8 @@ class SureIcon extends StatelessWidget {
           width: resolvedSize,
           height: resolvedSize,
           colorFilter: ColorFilter.mode(resolvedColor, BlendMode.srcIn),
+          // Disclosure chevrons point the way the text reads.
+          matchTextDirection: name == SureIcons.chevronRight,
           semanticsLabel: semanticLabel,
           excludeFromSemantics: semanticLabel == null,
         ),

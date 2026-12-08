@@ -25,8 +25,10 @@ class BudgetCategoryRow extends StatelessWidget {
   final VoidCallback? onTap;
   final bool indented;
 
-  String _money(String? formatted) =>
-      MoneyMasker.mask(formatted ?? '--', hidden: hideAmounts);
+  String _money(BuildContext context, String? formatted) => SureMoney.isolate(
+        context,
+        MoneyMasker.mask(formatted ?? '--', hidden: hideAmounts),
+      );
 
   /// The API formats an overspend as a negative amount; show its magnitude.
   static String _abs(String formatted) =>
@@ -53,18 +55,19 @@ class BudgetCategoryRow extends StatelessWidget {
       trailing = l.budgetsNoLimit;
       if (over) trailingColor = palette.destructive;
     } else if (over) {
-      trailing = l.budgetsOverBy(_money(_abs(bc.availableToSpend ?? '')));
+      trailing = l.budgetsOverBy(
+          _money(context, _abs(bc.availableToSpend ?? '')));
       trailingColor = palette.destructive;
     } else {
-      trailing = l.budgetsAmountLeft(_money(bc.availableToSpend));
+      trailing = l.budgetsAmountLeft(_money(context, bc.availableToSpend));
     }
 
     final spentLine = bc.hasDerivedAmounts
         ? (bc.isBudgeted && !bc.inheritsParentBudget
-            ? '${_money(bc.actualSpending)} '
-                '${l.budgetsOfAmount(_money(bc.displayBudgetedSpending))}'
-            : _money(bc.actualSpending))
-        : l.budgetsOfAmount(_money(bc.displayBudgetedSpending));
+            ? '${_money(context, bc.actualSpending)} '
+                '${l.budgetsOfAmount(_money(context, bc.displayBudgetedSpending))}'
+            : _money(context, bc.actualSpending))
+        : l.budgetsOfAmount(_money(context, bc.displayBudgetedSpending));
 
     return InkWell(
       onTap: onTap,
@@ -161,7 +164,7 @@ class BudgetCategoryRow extends StatelessWidget {
                       (bc.rolledOverAmountCents ?? 0) > 0) ...[
                     const SizedBox(height: SureSpacing.xs),
                     Text(
-                      l.budgetsRolledOver(_money(bc.rolledOverAmount)),
+                      l.budgetsRolledOver(_money(context, bc.rolledOverAmount)),
                       style: SureMoney.tabular(
                         textTheme.bodySmall?.copyWith(
                           color: palette.textSubdued,

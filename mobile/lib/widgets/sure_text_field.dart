@@ -50,6 +50,7 @@ class SureTextField extends StatelessWidget {
     this.onTap,
     this.focusNode,
     this.autovalidateMode,
+    this.textDirection,
   });
 
   final TextEditingController? controller;
@@ -87,6 +88,11 @@ class SureTextField extends StatelessWidget {
   final VoidCallback? onTap;
   final FocusNode? focusNode;
   final AutovalidateMode? autovalidateMode;
+
+  /// Direction of the value and its [hint]; defaults to the app's. Pass
+  /// [TextDirection.ltr] for content that reads left to right in every
+  /// language, such as signed numbers.
+  final TextDirection? textDirection;
 
   @override
   Widget build(BuildContext context) {
@@ -127,10 +133,12 @@ class SureTextField extends StatelessWidget {
       onFieldSubmitted: onFieldSubmitted,
       onTap: onTap,
       autovalidateMode: autovalidateMode,
+      textDirection: textDirection,
       style: theme.textTheme.bodyLarge?.copyWith(color: palette.textPrimary),
       cursorColor: palette.textPrimary,
       decoration: InputDecoration(
         hintText: hint,
+        hintTextDirection: textDirection,
         helperText: helperText,
         prefixIcon: prefixIcon,
         suffixIcon: suffixIcon,
@@ -174,7 +182,10 @@ class SureTextField extends StatelessWidget {
         // detached label node.
         ExcludeSemantics(
           child: Padding(
-            padding: const EdgeInsets.only(left: 2, bottom: SureSpacing.sm),
+            padding: const EdgeInsetsDirectional.only(
+              start: 2,
+              bottom: SureSpacing.sm,
+            ),
             child: Text(
               label!,
               style: theme.textTheme.labelMedium?.copyWith(

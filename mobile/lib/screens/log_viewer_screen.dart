@@ -206,6 +206,8 @@ class _LogViewerScreenState extends State<LogViewerScreen> {
                   ),
                   title: Text(
                     '[${log.tag}] ${log.message}',
+                    // Log lines are English whatever the app language.
+                    textDirection: TextDirection.ltr,
                     style: TextStyle(
                       fontFamily: 'monospace',
                       fontSize: 12,
@@ -214,6 +216,7 @@ class _LogViewerScreenState extends State<LogViewerScreen> {
                   ),
                   subtitle: Text(
                     log.formattedTime,
+                    textDirection: TextDirection.ltr,
                     style: const TextStyle(
                       fontFamily: 'monospace',
                       fontSize: 10,

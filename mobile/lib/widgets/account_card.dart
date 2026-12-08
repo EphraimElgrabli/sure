@@ -113,7 +113,10 @@ class AccountCard extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.end,
             children: [
               Text(
-                MoneyMasker.mask(account.balance, hidden: hideAmounts),
+                SureMoney.isolate(
+                  context,
+                  MoneyMasker.mask(account.balance, hidden: hideAmounts),
+                ),
                 style: SureMoney.tabular(
                   Theme.of(context).textTheme.titleMedium?.copyWith(
                     fontWeight: SureTokens.weightMedium,
@@ -148,8 +151,8 @@ class AccountCard extends StatelessWidget {
         },
         background: Container(
           margin: const EdgeInsets.only(bottom: 12),
-          alignment: Alignment.centerRight,
-          padding: const EdgeInsets.only(right: 20),
+          alignment: AlignmentDirectional.centerEnd,
+          padding: const EdgeInsetsDirectional.only(end: 20),
           decoration: BoxDecoration(
             color: Colors.blue,
             borderRadius: BorderRadius.circular(SureTokens.radiusLg),

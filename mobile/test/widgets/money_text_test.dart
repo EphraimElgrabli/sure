@@ -70,5 +70,22 @@ void main() {
       expect(text.style?.fontFeatures,
           contains(const FontFeature.tabularFigures()));
     });
+
+    testWidgets('isolates the amount in right-to-left layouts',
+        (tester) async {
+      await tester.pumpWidget(
+        MaterialApp(
+          theme: SureTheme.light,
+          home: const Directionality(
+            textDirection: TextDirection.rtl,
+            child: Scaffold(
+              body: MoneyText('-\$10.00', trend: MoneyTrend.outflow),
+            ),
+          ),
+        ),
+      );
+
+      expect(find.text('\u2068-\$10.00\u2069'), findsOneWidget);
+    });
   });
 }

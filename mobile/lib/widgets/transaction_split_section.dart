@@ -355,7 +355,7 @@ class _TransactionSplitSectionState extends State<TransactionSplitSection> {
             SplitNoticeBanner(text: l.splitLoadFailed),
             const SizedBox(height: SureSpacing.md),
             Align(
-              alignment: Alignment.centerLeft,
+              alignment: AlignmentDirectional.centerStart,
               child: SureButton(
                 key: const Key('split-retry'),
                 label: l.commonTryAgain,

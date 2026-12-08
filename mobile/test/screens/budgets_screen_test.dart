@@ -137,6 +137,21 @@ void main() {
     expect(find.textContaining('oktober 2026'), findsWidgets);
   });
 
+  testWidgets('shows Hebrew right to left', (tester) async {
+    await pumpScreen(
+      tester,
+      buildProvider(budgets: []),
+      locale: const Locale('he'),
+    );
+
+    expect(tester.takeException(), isNull);
+    expect(find.textContaining('אוקטובר 2026'), findsWidgets);
+    expect(
+      Directionality.of(tester.element(find.byType(BudgetsScreen))),
+      TextDirection.rtl,
+    );
+  });
+
   testWidgets('month without a budget shows the empty state', (tester) async {
     await pumpScreen(tester, buildProvider(budgets: []));
 

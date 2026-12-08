@@ -129,15 +129,15 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
       title: Container(
         width: 60,
         height: 60,
-        alignment: Alignment.topLeft,
+        alignment: AlignmentDirectional.topStart,
         child: const Padding(
-          padding: EdgeInsets.only(top: 12, left: 12),
+          padding: EdgeInsetsDirectional.only(top: 12, start: 12),
           child: SureLogo(),
         ),
       ),
       actions: [
         Padding(
-          padding: const EdgeInsets.only(right: 12),
+          padding: const EdgeInsetsDirectional.only(end: 12),
           child: Center(
             child: Tooltip(
               message: 'Toggle privacy',
@@ -158,7 +158,7 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
           ),
         ),
         Padding(
-          padding: const EdgeInsets.only(right: 12),
+          padding: const EdgeInsetsDirectional.only(end: 12),
           child: Center(
             child: InkWell(
               onTap: () {

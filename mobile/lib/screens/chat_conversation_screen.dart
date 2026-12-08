@@ -626,9 +626,9 @@ class _EmptyState extends StatelessWidget {
             child: OutlinedButton.icon(
               onPressed: isSending ? null : () => onQuestionTap(q.text),
               icon: Icon(q.icon, size: 20),
-              label: Text(q.text, textAlign: TextAlign.left),
+              label: Text(q.text, textAlign: TextAlign.start),
               style: OutlinedButton.styleFrom(
-                alignment: Alignment.centerLeft,
+                alignment: AlignmentDirectional.centerStart,
                 padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
                 shape: RoundedRectangleBorder(
                   borderRadius: BorderRadius.circular(12),

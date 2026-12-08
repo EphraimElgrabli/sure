@@ -248,6 +248,7 @@ class _LoginScreenState extends State<LoginScreen> {
                       controller: _emailController,
                       focusNode: _emailFocus,
                       keyboardType: TextInputType.emailAddress,
+                      textDirection: TextDirection.ltr,
                       autocorrect: false,
                       textInputAction: TextInputAction.next,
                       decoration: InputDecoration(
@@ -475,8 +476,8 @@ class _LoginScreenState extends State<LoginScreen> {
                 ),
               ),
             ),
-            Positioned(
-              right: 8,
+            PositionedDirectional(
+              end: 8,
               top: 8,
               child: IconButton(
                 icon: const Icon(Icons.settings_outlined),

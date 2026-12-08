@@ -36,7 +36,10 @@ class NetWorthCard extends StatelessWidget {
     final hideAmounts = context.watch<PrivacyProvider>().hidden;
     final maskedNetWorth = netWorthFormatted == null
         ? '--'
-        : MoneyMasker.mask(netWorthFormatted!, hidden: hideAmounts);
+        : SureMoney.isolate(
+            context,
+            MoneyMasker.mask(netWorthFormatted!, hidden: hideAmounts),
+          );
     String maskedFormat(String currency, double amount) =>
         MoneyMasker.mask(formatAmount(currency, amount), hidden: hideAmounts);
 
@@ -258,7 +261,10 @@ class NetWorthCard extends StatelessWidget {
                               ),
                         ),
                         Text(
-                          formatAmount(entry.key, entry.value),
+                          SureMoney.isolate(
+                            context,
+                            formatAmount(entry.key, entry.value),
+                          ),
                           style: Theme.of(context).textTheme.titleMedium?.copyWith(
                                 fontWeight: SureTokens.weightMedium,
                                 color: palette.textPrimary,
@@ -331,7 +337,10 @@ class _FilterButton extends StatelessWidget {
                 : sortedEntries.length == 1
                     ? Center(
                         child: Text(
-                          formatAmount(sortedEntries.first.key, sortedEntries.first.value),
+                          SureMoney.isolate(
+                            context,
+                            formatAmount(sortedEntries.first.key, sortedEntries.first.value),
+                          ),
                           style: SureMoney.tabular(
                             Theme.of(context).textTheme.titleMedium?.copyWith(
                                   fontWeight: SureTokens.weightMedium,
@@ -353,7 +362,10 @@ class _FilterButton extends StatelessWidget {
                               final entry = sortedEntries[index];
                               return Center(
                                 child: Text(
-                                  formatAmount(entry.key, entry.value),
+                                  SureMoney.isolate(
+                                    context,
+                                    formatAmount(entry.key, entry.value),
+                                  ),
                                   style: SureMoney.tabular(
                                     Theme.of(context).textTheme.titleMedium?.copyWith(
                                           fontWeight: SureTokens.weightMedium,

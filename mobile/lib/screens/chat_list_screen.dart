@@ -190,7 +190,7 @@ class _ChatListScreenState extends State<ChatListScreen> {
             ),
           ] else ...[
             Padding(
-              padding: const EdgeInsets.only(top: 12, right: 12),
+              padding: const EdgeInsetsDirectional.only(top: 12, end: 12),
               child: InkWell(
                 onTap: _handleRefresh,
                 child: const SizedBox(
@@ -290,8 +290,8 @@ class _ChatListScreenState extends State<ChatListScreen> {
                       : DismissDirection.endToStart,
                   background: Container(
                     color: Colors.red,
-                    alignment: Alignment.centerRight,
-                    padding: const EdgeInsets.only(right: 16),
+                    alignment: AlignmentDirectional.centerEnd,
+                    padding: const EdgeInsetsDirectional.only(end: 16),
                     child: const Icon(
                       Icons.delete,
                       color: Colors.white,

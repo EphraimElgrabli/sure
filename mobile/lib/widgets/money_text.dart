@@ -68,6 +68,16 @@ class SureMoney {
     );
   }
 
+  /// Keeps a pre-formatted [amount] in one piece inside right-to-left text, so
+  /// its sign and currency don't move to the other side of the digits. The
+  /// Unicode isolate takes its direction from the amount itself: left to right,
+  /// unless `intl` already marked it as right-to-left. Left-to-right layouts
+  /// get [amount] back unchanged.
+  static String isolate(BuildContext context, String amount) {
+    if (Directionality.of(context) == TextDirection.ltr) return amount;
+    return '\u2068$amount\u2069';
+  }
+
   /// Apply only money typography (tabular figures) to [base], leaving the color
   /// untouched. For neutral balances/totals (e.g. net worth) that are not
   /// directionally colored but should still keep digits column-aligned.
@@ -101,7 +111,7 @@ class MoneyText extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Text(
-      text,
+      SureMoney.isolate(context, text),
       textAlign: textAlign,
       overflow: overflow,
       style: SureMoney.style(context, trend: trend, base: style),

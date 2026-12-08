@@ -12,6 +12,7 @@ import '../services/log_service.dart';
 import '../utils/amount_parser.dart';
 import '../l10n/app_localizations.dart';
 import '../utils/money_masker.dart';
+import '../widgets/money_text.dart';
 
 class CalendarScreen extends StatefulWidget {
   const CalendarScreen({super.key});
@@ -300,9 +301,12 @@ class _CalendarScreenState extends State<CalendarScreen> {
             )
           : null,
       trailing: Text(
-        MoneyMasker.mask(
-          transaction.amount,
-          hidden: hideAmounts,
+        SureMoney.isolate(
+          context,
+          MoneyMasker.mask(
+            transaction.amount,
+            hidden: hideAmounts,
+          ),
         ),
         style: TextStyle(
           color: amountColor,
@@ -493,9 +497,12 @@ class _CalendarScreenState extends State<CalendarScreen> {
                   style: Theme.of(context).textTheme.titleMedium,
                 ),
                 Text(
-                  MoneyMasker.mask(
-                    _formatCurrency(_getTotalForMonth()),
-                    hidden: hideAmounts,
+                  SureMoney.isolate(
+                    context,
+                    MoneyMasker.mask(
+                      _formatCurrency(_getTotalForMonth()),
+                      hidden: hideAmounts,
+                    ),
                   ),
                   style: Theme.of(context).textTheme.titleLarge?.copyWith(
                         color: _getTotalForMonth() >= 0
@@ -527,16 +534,9 @@ class _CalendarScreenState extends State<CalendarScreen> {
     final daysInMonth = lastDayOfMonth.day;
     final startWeekday = firstDayOfMonth.weekday % 7; // 0 = Sunday
 
-    // Localized narrow weekday labels, Sunday→Saturday to match the
-    // Sunday-anchored grid math above. 2024-01-07 is a Sunday, so indices
-    // 0..6 map Sunday..Saturday.
-    final localeName = Localizations.localeOf(context).toString();
-    final weekdayLabels = List.generate(
-      7,
-      (i) => DateFormat.E(localeName)
-          .format(DateTime(2024, 1, 7 + i))
-          .substring(0, 1),
-    );
+    // Localized narrow weekday labels, listed Sunday→Saturday to match the
+    // Sunday-anchored grid math above.
+    final weekdayLabels = MaterialLocalizations.of(context).narrowWeekdays;
 
     return SingleChildScrollView(
       child: Padding(
@@ -657,9 +657,12 @@ class _CalendarScreenState extends State<CalendarScreen> {
                   child: FittedBox(
                     fit: BoxFit.scaleDown,
                     child: Text(
-                      MoneyMasker.mask(
-                        _formatAmount(change),
-                        hidden: hideAmounts,
+                      SureMoney.isolate(
+                        context,
+                        MoneyMasker.mask(
+                          _formatAmount(change),
+                          hidden: hideAmounts,
+                        ),
                       ),
                       style: TextStyle(
                         fontSize: 10,

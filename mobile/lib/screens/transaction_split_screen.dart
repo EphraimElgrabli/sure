@@ -525,6 +525,8 @@ class _TransactionSplitScreenState extends State<TransactionSplitScreen> {
               decimal: true,
               signed: true,
             ),
+            // Keeps a typed minus sign on the left of the digits.
+            textDirection: TextDirection.ltr,
             validator: _validateAmount,
             autovalidateMode: AutovalidateMode.onUserInteraction,
             onChanged: (_) => setState(() {}),

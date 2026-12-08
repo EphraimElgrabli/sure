@@ -22,8 +22,10 @@ class BudgetSummaryCard extends StatelessWidget {
   final Budget budget;
   final bool hideAmounts;
 
-  String _money(String? formatted) =>
-      MoneyMasker.mask(formatted ?? '--', hidden: hideAmounts);
+  String _money(BuildContext context, String? formatted) => SureMoney.isolate(
+        context,
+        MoneyMasker.mask(formatted ?? '--', hidden: hideAmounts),
+      );
 
   @override
   Widget build(BuildContext context) {
@@ -42,19 +44,19 @@ class BudgetSummaryCard extends StatelessWidget {
               Expanded(
                 child: _Stat(
                   label: l.budgetsBudgeted,
-                  value: _money(budget.budgetedSpending),
+                  value: _money(context, budget.budgetedSpending),
                 ),
               ),
               Expanded(
                 child: _Stat(
                   label: l.budgetsActual,
-                  value: _money(budget.actualSpending),
+                  value: _money(context, budget.actualSpending),
                 ),
               ),
               Expanded(
                 child: _Stat(
                   label: l.budgetsRemaining,
-                  value: _money(budget.availableToSpend),
+                  value: _money(context, budget.availableToSpend),
                   valueColor: over ? palette.destructive : null,
                   alignEnd: true,
                 ),
@@ -89,7 +91,7 @@ class BudgetSummaryCard extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.end,
                   children: [
                     MoneyText(
-                      _money(budget.actualIncome),
+                      _money(context, budget.actualIncome),
                       trend: MoneyTrend.inflow,
                       textAlign: TextAlign.end,
                       overflow: TextOverflow.ellipsis,
@@ -99,7 +101,8 @@ class BudgetSummaryCard extends StatelessWidget {
                     ),
                     if (budget.expectedIncome != null)
                       Text(
-                        l.budgetsExpectedIncome(_money(budget.expectedIncome)),
+                        l.budgetsExpectedIncome(
+                            _money(context, budget.expectedIncome)),
                         textAlign: TextAlign.end,
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,

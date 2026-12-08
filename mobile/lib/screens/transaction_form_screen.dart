@@ -11,6 +11,7 @@ import '../services/log_service.dart';
 import '../services/connectivity_service.dart';
 import '../utils/amount_parser.dart';
 import '../utils/money_masker.dart';
+import '../widgets/money_text.dart';
 import '../widgets/sure_segmented_control.dart';
 import '../l10n/app_localizations.dart';
 
@@ -325,7 +326,10 @@ class _TransactionFormScreenState extends State<TransactionFormScreen> {
                                       ),
                                       const SizedBox(height: 4),
                                       Text(
-                                        '${MoneyMasker.mask(widget.account.balance, hidden: hideAmounts)} ${widget.account.currency}',
+                                        SureMoney.isolate(
+                                          context,
+                                          '${MoneyMasker.mask(widget.account.balance, hidden: hideAmounts)} ${widget.account.currency}',
+                                        ),
                                         style: Theme.of(context)
                                             .textTheme
                                             .bodyMedium

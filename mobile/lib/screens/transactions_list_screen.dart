@@ -680,8 +680,8 @@ class _TransactionsListScreenState extends State<TransactionsListScreen> {
                       ? DismissDirection.none
                       : DismissDirection.endToStart,
                   background: Container(
-                    alignment: Alignment.centerRight,
-                    padding: const EdgeInsets.only(right: 20),
+                    alignment: AlignmentDirectional.centerEnd,
+                    padding: const EdgeInsetsDirectional.only(end: 20),
                     decoration: BoxDecoration(
                       color: Colors.red,
                       borderRadius: BorderRadius.circular(12),
@@ -693,9 +693,9 @@ class _TransactionsListScreenState extends State<TransactionsListScreen> {
                     // Split parents are dimmed: their children carry the amounts.
                     opacity: hasPendingStatus || isSplitParent ? 0.5 : 1.0,
                     child: Card(
-                      margin: EdgeInsets.only(
+                      margin: EdgeInsetsDirectional.only(
                         bottom: 12,
-                        left: entry.grouped ? 24 : 0,
+                        start: entry.grouped ? 24 : 0,
                       ),
                       child: InkWell(
                         onTap: _isSelectionMode && transaction.id != null
@@ -708,7 +708,7 @@ class _TransactionsListScreenState extends State<TransactionsListScreen> {
                             children: [
                             if (_isSelectionMode)
                               Padding(
-                                padding: const EdgeInsets.only(right: 12),
+                                padding: const EdgeInsetsDirectional.only(end: 12),
                                 child: Checkbox(
                                   value: isSelected,
                                   onChanged: transaction.id != null
@@ -823,7 +823,7 @@ class _TransactionsListScreenState extends State<TransactionsListScreen> {
                                   children: [
                                     if (hasPendingStatus || isFailed)
                                       Padding(
-                                        padding: const EdgeInsets.only(right: 8),
+                                        padding: const EdgeInsetsDirectional.only(end: 8),
                                         child: SyncStatusBadge(
                                           syncStatus: transaction.syncStatus,
                                           compact: true,

@@ -10,6 +10,7 @@ import '../providers/privacy_provider.dart';
 import '../services/account_detail_service.dart';
 import '../l10n/app_localizations.dart';
 import '../utils/money_masker.dart';
+import 'money_text.dart';
 
 class AccountDetailHeader extends StatefulWidget {
   final Account account;
@@ -183,7 +184,11 @@ class _AccountDetailHeaderState extends State<AccountDetailHeader> {
                       ),
                       const SizedBox(height: 4),
                       Text(
-                        MoneyMasker.mask(_account.balance, hidden: hideAmounts),
+                        SureMoney.isolate(
+                          context,
+                          MoneyMasker.mask(_account.balance,
+                              hidden: hideAmounts),
+                        ),
                         style: Theme.of(context)
                             .textTheme
                             .headlineSmall
@@ -231,8 +236,11 @@ class _AccountDetailHeaderState extends State<AccountDetailHeader> {
                   if (_account.cashBalance != null)
                     _DetailChip(
                       label: l.accountDetailCashChip(
-                        MoneyMasker.mask(_account.cashBalance!,
-                            hidden: hideAmounts),
+                        SureMoney.isolate(
+                          context,
+                          MoneyMasker.mask(_account.cashBalance!,
+                              hidden: hideAmounts),
+                        ),
                       ),
                       icon: Icons.payments_outlined,
                     ),
@@ -295,8 +303,11 @@ class _AccountDetailHeaderState extends State<AccountDetailHeader> {
                             ),
                           ),
                           Text(
-                            MoneyMasker.mask(holding.amount,
-                                hidden: hideAmounts),
+                            SureMoney.isolate(
+                              context,
+                              MoneyMasker.mask(holding.amount,
+                                  hidden: hideAmounts),
+                            ),
                             style: Theme.of(context)
                                 .textTheme
                                 .bodyMedium

@@ -210,6 +210,7 @@ class _SsoOnboardingScreenState extends State<SsoOnboardingScreen> {
           TextFormField(
             controller: _emailController,
             keyboardType: TextInputType.emailAddress,
+            textDirection: TextDirection.ltr,
             autocorrect: false,
             textInputAction: TextInputAction.next,
             decoration: InputDecoration(
