@@ -71,6 +71,8 @@ en:
       description: This investment has missing values and we could not calculate
         its returns or value.
       missing_data: Missing data
+    new:
+      coming_soon: Coming soon...
     show:
       avg_cost_label: Average Cost
       current_market_price_label: Current Market Price

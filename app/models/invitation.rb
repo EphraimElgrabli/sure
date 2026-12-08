@@ -80,7 +80,7 @@ class Invitation < ApplicationRecord
       end
 
       if existing
-        errors.add(:email, "already has a pending invitation from another family")
+        errors.add(:email, :pending_in_other_family)
       end
     end
 
@@ -96,7 +96,7 @@ class Invitation < ApplicationRecord
         scope.where("LOWER(email) = ?", email.to_s.strip.downcase).exists?
       end
 
-      errors.add(:email, "has already been invited to this family") if exists
+      errors.add(:email, :already_invited) if exists
     end
 
     # The inviter already has an account, and an invitation never moves one.

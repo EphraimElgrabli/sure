@@ -2,6 +2,32 @@
 he:
   settings:
     background_jobs:
+      types:
+        provider_item: "חיבור (%{class_name})"
+        sync: "סנכרון"
+        account: "חשבון"
+        family: "משק בית"
+        family_export: "ייצוא נתונים"
+        import_session: "סשן ייבוא"
+        account_import: "ייבוא חשבונות"
+        actual_import: "ייבוא Actual"
+        category_import: "ייבוא קטגוריות"
+        merchant_import: "ייבוא בתי עסק"
+        mint_import: "ייבוא Mint"
+        monarch_import: "ייבוא Monarch"
+        pdf_import: "ייבוא PDF"
+        qif_import: "ייבוא QIF"
+        rule_import: "ייבוא כללים"
+        sure_import: "ייבוא Sure"
+        trade_import: "ייבוא פעולות מסחר"
+        transaction_import: "ייבוא תנועות"
+        ynab_import: "ייבוא YNAB"
+      statuses:
+        pending: "ממתינה"
+        syncing: "בסנכרון"
+        importing: "בייבוא"
+        reverting: "בביטול"
+        processing: "בעיבוד"
       show:
         page_title: "משימות רקע"
         title: "מצב תהליכי הworker"

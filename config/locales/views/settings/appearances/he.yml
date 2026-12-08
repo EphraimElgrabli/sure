@@ -9,6 +9,10 @@ he:
         theme_dark: כהה
         theme_light: בהיר
         theme_system: לפי המערכת
+        theme_preview_alt:
+          light: תצוגה מקדימה של ערכת הנושא הבהירה
+          dark: תצוגה מקדימה של ערכת הנושא הכהה
+          system: תצוגה מקדימה של ערכת הנושא לפי המערכת
         modals_title: חלונות קופצים
         modals_subtitle: התאמה אישית של התנהגות החלונות הקופצים
         disable_modal_click_outside_title: השארת חלונות פתוחים בלחיצה מחוץ להם

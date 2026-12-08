@@ -82,6 +82,8 @@ en:
     - :month
     - :day
   datetime:
+    # The leading hedge that compact "time ago" copy drops from distance_in_words.
+    approximation_prefix: "about "
     distance_in_words:
       about_x_hours:
         one: about %{count} hour

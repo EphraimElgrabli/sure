@@ -15,3 +15,9 @@ he:
         moniker: "סוג (משק בית או קבוצה)"
         month_start_day: "יום תחילת החודש"
         timezone: "אזור זמן"
+    errors:
+      models:
+        family:
+          attributes:
+            base:
+              cannot_delete_with_active_subscription: "ביטול המנוי הפעיל ב-Stripe נכשל. יש לבטל אותו ידנית לפני מחיקת משק הבית."

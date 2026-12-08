@@ -39,30 +39,17 @@ class EnableBankingAccount < ApplicationRecord
     end
   end
 
-  # Map PSD2 cash_account_type codes to user-friendly names
-  # Based on ISO 20022 External Cash Account Type codes
+  # PSD2 cash_account_type codes (ISO 20022 External Cash Account Type codes)
+  # that have a user-friendly name under enable_banking_items.cash_account_types
+  NAMED_CASH_ACCOUNT_TYPES = %w[CACC SVGS CARD CRCD LOAN MORT ODFT CASH TRAN SALA MOMA NREX TAXE TRAS ONDP].freeze
+
   def account_type_display
     return nil unless account_type.present?
 
-    type_mappings = {
-      "CACC" => "Current/Checking Account",
-      "SVGS" => "Savings Account",
-      "CARD" => "Card Account",
-      "CRCD" => "Credit Card",
-      "LOAN" => "Loan Account",
-      "MORT" => "Mortgage Account",
-      "ODFT" => "Overdraft Account",
-      "CASH" => "Cash Account",
-      "TRAN" => "Transacting Account",
-      "SALA" => "Salary Account",
-      "MOMA" => "Money Market Account",
-      "NREX" => "Non-Resident External Account",
-      "TAXE" => "Tax Account",
-      "TRAS" => "Cash Trading Account",
-      "ONDP" => "Overnight Deposit"
-    }
+    code = account_type.upcase
+    return account_type.titleize unless NAMED_CASH_ACCOUNT_TYPES.include?(code)
 
-    type_mappings[account_type.upcase] || account_type.titleize
+    I18n.t("enable_banking_items.cash_account_types.#{code.downcase}")
   end
 
   CASH_ACCOUNT_TYPE_MAP = {

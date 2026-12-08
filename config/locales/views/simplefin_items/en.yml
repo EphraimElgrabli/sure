@@ -58,6 +58,22 @@ en:
       create_accounts: Create Accounts
       creating_accounts: Creating Accounts...
       cancel: Cancel
+      account_types:
+        skip: Skip this account
+        depository: Checking or Savings Account
+        credit_card: Credit Card
+        investment: Investment Account
+        crypto: Crypto Account
+        loan: Loan or Mortgage
+        other_asset: Other Asset
+      subtype_labels:
+        depository: "Account Subtype:"
+        investment: "Investment Type:"
+        loan: "Loan Type:"
+      subtype_messages:
+        credit_card: Credit cards will be automatically set up as credit card accounts.
+        crypto: Crypto accounts track cryptocurrency holdings.
+        other_asset: No additional options needed for Other Assets.
       account_card:
         balance: "Balance"
       activity:
@@ -152,7 +168,20 @@ en:
       unlink_to_move: To move a link, first unlink it from the account’s actions menu.
       all_accounts_already_linked: All SimpleFIN accounts appear to be linked already.
       currently_linked_to: "Currently linked to: %{account_name}"
+      balance_label: "Balance:"
 
+    subtype_select:
+      please_select_subtype: Please select a subtype
+      please_select_type: Please select a type
+      select_subtype: Select subtype
+      select_type: Select type
+    error_tooltip:
+      total: "Errors: %{total}"
+      buckets:
+        auth: auth
+        api: api
+        network: network
+        other: other
     link_existing_account:
       success: Account successfully linked to SimpleFIN
       errors:

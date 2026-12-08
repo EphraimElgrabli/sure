@@ -7,3 +7,5 @@ he:
           attributes:
             email:
               own_email: "אי אפשר להזמין את כתובת האימייל שלך"
+              pending_in_other_family: "כבר יש לכתובת הזו הזמנה ממתינה ממשק בית אחר"
+              already_invited: "כבר נשלחה לכתובת הזו הזמנה למשק הבית הזה"

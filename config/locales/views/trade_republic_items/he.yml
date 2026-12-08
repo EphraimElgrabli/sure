@@ -135,6 +135,9 @@ he:
       not_configured: Trade Republic לא הוגדרה.
       pin_required: כדי להתחיל כניסה חדשה, יש להזין את קוד הPIN או הסיסמה לTrade Republic.
       verification_required: "תהליך הכניסה התחיל. יש לאשר אותו (שיטת האימות: %{method}), ואז ללחוץ על ״אישור כניסה״."
+      methods:
+        push: התראה באפליקציה
+        authenticator: אפליקציית אימות
     initiate_qr_login:
       not_configured: Trade Republic לא הוגדרה.
     poll_login:

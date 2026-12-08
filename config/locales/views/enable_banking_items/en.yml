@@ -142,3 +142,19 @@ en:
       title: Select Your Bank
     update:
       success: Enable Banking configuration updated.
+    cash_account_types:
+      cacc: Current/Checking Account
+      svgs: Savings Account
+      card: Card Account
+      crcd: Credit Card
+      loan: Loan Account
+      mort: Mortgage Account
+      odft: Overdraft Account
+      cash: Cash Account
+      tran: Transacting Account
+      sala: Salary Account
+      moma: Money Market Account
+      nrex: Non-Resident External Account
+      taxe: Tax Account
+      tras: Cash Trading Account
+      ondp: Overnight Deposit

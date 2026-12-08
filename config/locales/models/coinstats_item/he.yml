@@ -2,6 +2,11 @@
 he:
   models:
     coinstats_item:
+      exchange_linker:
+        exchange_required: יש לבחור זירת מסחר
+        credentials_required: יש להזין את פרטי הגישה לזירת המסחר
+        unsupported_connection: "החיבור לזירת המסחר אינו נתמך: %{connection_id}"
+        missing_fields: "חסרים שדות חובה של זירת המסחר: %{fields}"
       wallet_linker:
         no_tokens_found: לא נמצאו טוקנים בארנק
       syncer:

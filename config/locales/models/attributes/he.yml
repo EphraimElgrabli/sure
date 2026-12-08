@@ -10,6 +10,8 @@ he:
         insurance_rate_type: סוג ביטוח
         start_date: תאריך העמדת ההלוואה
         statement_close_day: יום סגירת הפירוט
+      account_provider:
+        account: חשבון
       akahu_item:
         app_token: טוקן אפליקציה
         name: שם
@@ -69,6 +71,9 @@ he:
         name: שם
         query_id: Query ID
         token: טוקן
+      impersonation_session:
+        impersonated: המשתמש הנבחר
+        impersonator: המתחזה
       import/row:
         account: חשבון
         amount: סכום
@@ -162,6 +167,17 @@ he:
         base_url: כתובת הבסיס
         name: שם
         user_id: מזהה משתמש
+      sso_provider:
+        client_id: Client ID
+        client_secret: Client Secret
+        enabled: פעיל
+        icon: סמל
+        issuer: מנפיק
+        label: תווית הכפתור
+        name: שם
+        redirect_uri: כתובת Callback
+        settings: הגדרות
+        strategy: אסטרטגיה
       sync_schedule:
         interval_minutes: מרווח בדקות
       tag:

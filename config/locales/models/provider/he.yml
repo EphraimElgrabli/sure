@@ -1,6 +1,52 @@
 ---
 he:
   providers:
+    config_fields:
+      plaid_client_id:
+        label: Client ID
+        description: ה-Client ID שלך מלוח הבקרה של Plaid
+      plaid_secret:
+        label: Secret Key
+        description: ה-Secret שלך מלוח הבקרה של Plaid
+      plaid_environment:
+        label: סביבה
+        description: הסביבה ב-Plaid היא אחת מהאפשרויות sandbox או development או production
+      plaid_eu_client_id:
+        label: Client ID
+        description: ה-Client ID שלך מלוח הבקרה של Plaid, עבור אזור האיחוד האירופי
+      plaid_eu_secret:
+        label: Secret Key
+        description: ה-Secret שלך מלוח הבקרה של Plaid, עבור אזור האיחוד האירופי
+      plaid_eu_environment:
+        label: סביבה
+        description: הסביבה ב-Plaid היא אחת מהאפשרויות sandbox או development או production
+    account_types:
+      brokerage: חשבון מסחר
+      cash: מזומן
+      checking: עו״ש
+      credit_card: כרטיס אשראי
+      crypto: קריפטו
+      cryptocurrency: מטבע קריפטוגרפי
+      depository: מזומן
+      epsv: EPSV
+      individual: חשבון יחיד
+      investment: השקעה
+      ira: IRA
+      joint: חשבון משותף
+      line_of_credit: מסגרת אשראי
+      loan: הלוואה
+      margin: מרג׳ין
+      mortgage: משכנתא
+      mutual: קרנות נאמנות
+      other: אחר
+      pension: פנסיה
+      retirement: פרישה
+      roth_ira: Roth IRA
+      rrsp: RRSP
+      savings: חיסכון
+      term_deposit: פיקדון לתקופה
+      tfsa: TFSA
+      transaction: עו״ש
     truelayer:
       description: חיבור לבנק הבריטי שלך באמצעות TrueLayer
     binance:

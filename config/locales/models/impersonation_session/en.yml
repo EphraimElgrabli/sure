@@ -1,0 +1,12 @@
+---
+en:
+  activerecord:
+    errors:
+      models:
+        impersonation_session:
+          attributes:
+            impersonator:
+              not_super_admin: "must be a super admin to impersonate"
+              same_as_impersonated: "cannot be the same as the impersonated user"
+            impersonated:
+              super_admin: "cannot be a super admin"

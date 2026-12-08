@@ -71,6 +71,8 @@ he:
       description: בהשקעה הזו חסרים ערכים, ולא הצלחנו לחשב את התשואה או את
         השווי שלה.
       missing_data: חסרים נתונים
+    new:
+      coming_soon: בקרוב...
     show:
       avg_cost_label: עלות ממוצעת
       current_market_price_label: מחיר שוק נוכחי

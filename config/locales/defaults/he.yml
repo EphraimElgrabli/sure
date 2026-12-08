@@ -82,6 +82,9 @@ he:
     - :month
     - :year
   datetime:
+    # Only the hyphenated form before a number is dropped: "כשעה" is one word,
+    # and "כמעט" starts with the same letter.
+    approximation_prefix: "כ-"
     distance_in_words:
       about_x_hours:
         one: כשעה

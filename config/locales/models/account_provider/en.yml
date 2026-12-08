@@ -1,0 +1,10 @@
+---
+en:
+  activerecord:
+    errors:
+      models:
+        account_provider:
+          attributes:
+            account:
+              financekit_publisher_exists: "already has an exclusive FinanceKit publisher"
+              outside_financekit_family: "must belong to the FinanceKit enrollment family"

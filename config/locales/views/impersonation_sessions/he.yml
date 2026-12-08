@@ -1,6 +1,15 @@
 ---
 he:
   impersonation_sessions:
+    approval_bar:
+      access_session: סשן גישה
+      access_request: בקשת גישה
+      request_notice: צוות התמיכה של Sure מבקש גישה לחשבון שלך (כנראה כדי לעזור בפנייה לתמיכה). אם הבקשה תאושר, כל הפעולות שיתבצעו יתועדו לצורכי אבטחה וביקורת.
+      approve: אישור
+      reject: דחייה
+      viewing_notice: "מישהו מצוות Sure Finances צופה כרגע בנתונים שלך. אפשר לסיים את הסשן בכל רגע."
+      end_session: סיום הסשן
+      something_went_wrong: "משהו השתבש. נא ליצור איתנו קשר."
     approve:
       success: הבקשה אושרה
     complete:

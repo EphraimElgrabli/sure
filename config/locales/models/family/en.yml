@@ -15,3 +15,9 @@ en:
         moniker: "Moniker"
         month_start_day: "Month start day"
         timezone: "Timezone"
+    errors:
+      models:
+        family:
+          attributes:
+            base:
+              cannot_delete_with_active_subscription: "Could not cancel active Stripe subscription. Please cancel it manually before deleting the family."

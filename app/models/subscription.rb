@@ -33,11 +33,11 @@ class Subscription < ApplicationRecord
   def name
     case interval
     when "month"
-      "Monthly Contribution"
+      I18n.t("subscriptions.names.month")
     when "year"
-      "Annual Contribution"
+      I18n.t("subscriptions.names.year")
     else
-      "Open demo"
+      I18n.t("subscriptions.names.demo")
     end
   end
 

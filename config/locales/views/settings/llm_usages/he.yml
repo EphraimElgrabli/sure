@@ -2,6 +2,23 @@
 he:
   settings:
     llm_usages:
+      cost_unavailable: "לא זמין"
+      operations:
+        chat: "צ׳אט"
+        bill_setup: "הגדרת חיוב"
+        extract_pdf: "חילוץ נתונים מ-PDF"
+        embed: "אינדוקס מסמכים"
+        search_documents: "חיפוש במסמכים"
+        categorize: "סיווג לקטגוריות"
+        shadow_categorize: "סיווג לקטגוריות להשוואה"
+        detect_merchants: "זיהוי בתי עסק"
+        enhance_merchants: "העשרת פרטי בתי עסק"
+        auto_categorize: "סיווג אוטומטי לקטגוריות"
+        auto_detect_merchants: "זיהוי אוטומטי של בתי עסק"
+        enhance_provider_merchants: "העשרת פרטי בתי עסק מהספק"
+        extract_bank_statement: "חילוץ נתונים מדף חשבון"
+        process_pdf: "עיבוד PDF"
+        suggest_bill_setup: "הצעה להגדרת חיוב"
       show:
         page_title: "שימוש ועלויות LLM"
         subtitle: "מעקב אחר השימוש בAI והעלויות המשוערות"
@@ -29,9 +46,10 @@ he:
         col_cost: "עלות"
         failed: "נכשלה"
         cancelled: "בוטלה"
+        http_status: "סטטוס HTTP: %{status}"
         no_usage_data: "לא נמצאו נתוני שימוש בתקופה שנבחרה"
         cost_estimates_title: "על הערכות העלות"
-        cost_estimates_description: "העלויות הן הערכה לפי המחירונים שפרסמו הספקים, שנבדקו לאחרונה בתאריך %{date}. העלויות בפועל עשויות להיות שונות. המחיר נקוב לכל מיליון טוקנים ומשתנה בין מודלים. במודלים מותאמים אישית או באירוח עצמי יוצג \"N/A\", והם לא נכללים בסך העלויות."
+        cost_estimates_description: "העלויות הן הערכה לפי המחירונים שפרסמו הספקים, שנבדקו לאחרונה בתאריך %{date}. העלויות בפועל עשויות להיות שונות. המחיר נקוב לכל מיליון טוקנים ומשתנה בין מודלים. במודלים מותאמים אישית או באירוח עצמי יוצג \"לא זמין\", והם לא נכללים בסך העלויות."
       requests:
         summary:
           one: "בקשה אחת"

@@ -153,7 +153,15 @@ he:
       provider_account_not_found: חשבון Mercury לא נמצא
       select_connection: יש לבחור חיבור Mercury לפני שמחברים חשבונות.
       success: "החשבון %{account_name} חובר בהצלחה לMercury"
+    account_metadata:
+      summary: "Mercury • USD • %{status}"
+      statuses:
+        active: פעיל
+        archived: בארכיון
+        deleted: נמחק
+        pending: ממתין
     setup_accounts:
+      page_title: הגדרת חשבונות Mercury
       account_type_label: "סוג חשבון:"
       all_accounts_linked: "כל החשבונות שלך בMercury כבר הוגדרו."
       api_error: "שגיאת API: %{message}"

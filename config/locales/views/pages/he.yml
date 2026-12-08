@@ -26,6 +26,9 @@ he:
       refresh_page: רענון הדף
     changelog:
       title: מה חדש
+      date_unavailable: תאריך לא זמין
+    release_notes:
+      empty: אין הערות גרסה
     release_notes_unavailable:
       name: הערות הגרסה לא זמינות
       body_html: "<p>לא ניתן לטעון כרגע את הערות הגרסה העדכניות. אפשר לנסות שוב מאוחר יותר, או להיכנס ישירות אל <a href='https://github.com/we-promise/sure/releases' target='_blank' rel='noopener noreferrer'>דף הגרסאות שלנו בGitHub</a>.</p>"

@@ -1,6 +1,18 @@
 he:
   subscriptions:
     self_hosted_alert: "%{product_name} לא זמינה במצב אירוח עצמי."
+    names:
+      month: "תרומה חודשית"
+      year: "תרומה שנתית"
+      demo: "הדגמה פתוחה"
+    plan_choice:
+      plans:
+        annual: "שנתי"
+        monthly: "חודשי"
+      per_year: "/שנה"
+      per_month: "/חודש"
+      charged_annually: "חיוב שנתי"
+      charged_monthly: "חיוב חודשי"
     upgrade:
       already_contributing: התמיכה שלך כבר פעילה. תודה!
       page_title: "שדרוג"

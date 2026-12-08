@@ -135,6 +135,9 @@ en:
       not_configured: Trade Republic is not configured.
       pin_required: Enter your Trade Republic PIN or password to start a new login.
       verification_required: "Login started. Confirm it via %{method}, then press Confirm login."
+      methods:
+        push: push
+        authenticator: authenticator
     initiate_qr_login:
       not_configured: Trade Republic is not configured.
     poll_login:
