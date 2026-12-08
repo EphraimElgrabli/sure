@@ -623,7 +623,7 @@ class ReportsController < ApplicationController
         end
 
         trends << {
-          month: current_month.strftime("%b %Y"),
+          month: I18n.l(current_month, format: :short_month_year),
           calendar_month: current_month,
           is_current_month: (current_month.month == Date.current.month && current_month.year == Date.current.year),
           income: income,

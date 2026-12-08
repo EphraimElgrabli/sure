@@ -89,6 +89,10 @@ he:
         unknown: לא ידוע
     new:
       title: הזנת פרטי כרטיס אשראי
+    subtypes:
+      credit_card:
+        short: כרטיס אשראי
+        long: כרטיס אשראי
     update:
       sophtron_balance_sign_error: לא הצלחנו להחיל את משמעות היתרה בSophtron.
         ההגדרה הקודמת נשמרה. נא לנסות שוב.

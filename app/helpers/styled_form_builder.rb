@@ -127,7 +127,7 @@ class StyledFormBuilder < ActionView::Helpers::FormBuilder
       DS::Button.new(
         text: value,
         type: "submit",
-        data: (options[:data] || {}).merge({ turbo_submits_with: "Submitting..." }),
+        data: (options[:data] || {}).merge({ turbo_submits_with: I18n.t("defaults.common.submitting") }),
         full_width: true
       )
     )
@@ -183,17 +183,18 @@ class StyledFormBuilder < ActionView::Helpers::FormBuilder
     def build_label(method, options)
       return "".html_safe unless options[:label]
 
-      label_text = options[:label]
+      label_text = (options[:label] unless options[:label] == true)
 
-      if options[:required]
-        label_text = @template.safe_join([
-          label_text == true ? method.to_s.humanize : label_text,
+      return label(method, label_text, class: "form-field__label") unless options[:required]
+
+      # The block form hands over the translated attribute name, which a label
+      # given a text argument never looks up.
+      label(method, class: "form-field__label") do |builder|
+        @template.safe_join([
+          label_text || builder.translation,
           @template.tag.span("*", class: "text-destructive ms-0.5")
         ])
       end
-
-      return label(method, class: "form-field__label") if label_text == true
-      label(method, label_text, class: "form-field__label")
     end
 
     def build_tooltip(tooltip_text)

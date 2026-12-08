@@ -33,7 +33,7 @@ class PropertiesController < ApplicationController
   def update
     if @account.update(property_params)
       @account.accountable.lock_saved_attributes!
-      @success_message = "Property details updated successfully."
+      @success_message = t(".success")
 
       if @account.active?
         render :edit
@@ -41,7 +41,7 @@ class PropertiesController < ApplicationController
         redirect_to balances_property_path(@account)
       end
     else
-      @error_message = "Unable to update property details."
+      @error_message = t(".failure")
       render :edit, status: :unprocessable_entity
     end
   end
@@ -73,7 +73,7 @@ class PropertiesController < ApplicationController
     end
 
     if result&.success?
-      @success_message = "Balance updated successfully."
+      @success_message = t(".success")
 
       if @account.active?
         render :balances
@@ -143,11 +143,11 @@ class PropertiesController < ApplicationController
           format.turbo_stream { stream_redirect_to return_path }
         end
       else
-        @success_message = "Address updated successfully."
+        @success_message = t(".success")
         render :address
       end
     else
-      @error_message = "Unable to update address. Please check the required fields."
+      @error_message = t(".failure")
       render :address, status: :unprocessable_entity
     end
   end

@@ -30,7 +30,7 @@
 
     <%# Period Navigation Tabs %>
     <div class="flex flex-wrap items-center justify-between gap-4">
-      <%= render DS::SegmentedControl.new(aria_label: t("reports.index.period_aria", default: "Report period"), class: "max-w-full overflow-x-auto no-scrollbar") do |sc| %>
+      <%= render DS::SegmentedControl.new(aria_label: t("reports.index.period_aria"), class: "max-w-full overflow-x-auto no-scrollbar") do |sc| %>
         <% %i[monthly quarterly ytd last_6_months last_12_months all_time custom].each do |ptype| %>
           <% sc.with_segment(t("reports.index.periods.#{ptype}"),
                active: @period_type == ptype,

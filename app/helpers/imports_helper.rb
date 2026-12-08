@@ -24,6 +24,18 @@ module ImportsHelper
     }.fetch(mapping_class.name)
   end
 
+  def import_type_label(import)
+    t("imports.type_labels.#{import.type.underscore}", default: import.type.titleize)
+  end
+
+  def import_type_short_label(import)
+    t("imports.table.row.type_labels.#{import.type.underscore}", default: import.type.titleize.delete_suffix(" Import"))
+  end
+
+  def import_record_label(key)
+    t("imports.record_labels.#{key}", default: key.to_s.humanize)
+  end
+
   def import_col_label(key)
     {
       date: I18n.t("imports.column_labels.date"),

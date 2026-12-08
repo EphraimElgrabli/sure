@@ -6,6 +6,7 @@ en:
       subtitle: Comprehensive insights into your financial health
       export: Export CSV
       print_report: Print Report
+      period_aria: Report period
       tag_filter:
         all: All tags
         selected:
@@ -262,6 +263,7 @@ en:
       close: Got it
     print:
       document_title: Financial Report
+      document_title_with_period: "%{title} - %{start_date} to %{end_date}"
       title: Financial Report
       generated_on: "Generated %{date}"
       # Summary section

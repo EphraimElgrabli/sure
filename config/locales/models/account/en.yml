@@ -25,7 +25,13 @@ en:
         family_id: "%{moniker}"
         logo: Logo
         name: Name
+        owner: Owner
         subtype: Subtype
+      account_share:
+        account: Account
+        permission: Permission
+        user: User
+        user_id: User
       depository:
         subtype: Account type
       investment:
@@ -41,6 +47,14 @@ en:
               too_large: must be smaller than %{max_size} MB
             base:
               cost_tag_other_family: The cost tag must be one of your own tags
+            owner:
+              must_belong_to_account_family: must belong to the same family as the account
+          opening_balance_date_not_before_entries: Opening balance date must be before the oldest entry date
+        account_share:
+          attributes:
+            user:
+              already_owner: is already the owner of this account
+              must_be_same_family: must be in the same family
     models:
       account: Account
       account/credit: Credit Card

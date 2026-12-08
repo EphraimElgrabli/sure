@@ -105,6 +105,9 @@ en:
         default: Default
         currency_label: Currency
         format_label: Format
+        amount_type_strategies:
+          signed_amount: Signed amount
+          custom_column: Custom column
         amount_type_strategy_label: Amount type strategy
         select_strategy: Select strategy
         set: Set
@@ -134,6 +137,7 @@ en:
         quantity_label: Quantity
         buys_are_positive: Buys are positive qty
         buys_are_negative: Buys are negative qty
+        signage_convention_label: Signage convention
         default: Default
         currency_label: Currency
         format_label: Format
@@ -175,6 +179,7 @@ en:
         leave_empty: Leave empty
         name_optional: Name (optional)
         select_format: Select format
+        signage_convention_label: Signage convention
         tags_optional: Tags (optional)
       actual_import:
         preconfigured_notice: We have pre-configured your Actual Budget import for you. Please proceed to the next step.
@@ -248,6 +253,11 @@ en:
         tag_mapping_description: Assign all of your imported file's tags to %{product_name}'s
           existing tags.  You can also add new tags or leave them uncategorized.
         tag_mapping_title: Assign your tags
+    mappings:
+      form:
+        unassigned: "(unassigned)"
+        select_option: Select an option
+        leave_unassigned: Leave unassigned
     uploads:
       sample_csv:
         unavailable: A sample CSV is not available for this import type.
@@ -256,10 +266,12 @@ en:
         qif_account_required: Please select an account for the QIF import
       update:
         qif_uploaded: "QIF file uploaded successfully."
+        qif_invalid: Must be a valid QIF file
         qif_account_required: Please select an account for the QIF import
         monarch_uploaded: Monarch exports uploaded.
         monarch_balances_required: Choose the Monarch balances export.
       show:
+        uploading: "Uploading %{name}..."
         monarch_title: Upload your Monarch exports
         monarch_description: Bring your accounts, transactions and balance history over from Monarch.
         monarch_export_title: Download your data from Monarch
@@ -319,6 +331,40 @@ en:
       account: "Account"
       category: "Category"
       tag: "Tag"
+    mapping_options:
+      new_account: Add as new account
+      new_category: Add as new category
+      new_tag: Add as new tag
+      account_types:
+        depository: Depository
+        investment: Investment
+        crypto: Crypto
+        property: Property
+        vehicle: Vehicle
+        other_asset: Other Asset
+        credit_card: Credit Card
+        loan: Loan
+        other_liability: Other Liability
+    import_option:
+      logo_alt: "%{name} logo"
+    drag_and_drop:
+      invalid_file: Please upload a valid CSV file.
+    record_labels:
+      accounts: Accounts
+      balances: Balances
+      categories: Categories
+      tags: Tags
+      merchants: Merchants
+      recurring_transactions: Recurring transactions
+      transactions: Transactions
+      transfers: Transfers
+      rejected_transfers: Rejected transfers
+      trades: Trades
+      holdings: Holdings
+      valuations: Valuations
+      budgets: Budgets
+      budget_categories: Budget categories
+      rules: Rules
     dry_run_resources:
       transactions: "Transactions"
       balances: "Balances"
@@ -422,20 +468,20 @@ en:
       error_title: "Unable to detect date format"
       error_description: "None of the supported date formats could parse the dates in this file. Please check that the file contains valid date entries."
     type_labels:
-      transaction_import: "Transaction import"
-      trade_import: "Trade import"
-      account_import: "Account import"
-      mint_import: "Mint import"
-      actual_import: "Actual import"
-      ynab_import: "YNAB import"
-      monarch_import: "Monarch import"
-      qif_import: "QIF import"
-      category_import: "Category import"
-      rule_import: "Rule import"
-      merchant_import: "Merchant import"
-      pdf_import: "PDF import"
-      document_import: "Document import"
-      sure_import: "Sure import"
+      transaction_import: "Transaction Import"
+      trade_import: "Trade Import"
+      account_import: "Account Import"
+      mint_import: "Mint Import"
+      actual_import: "Actual Import"
+      ynab_import: "Ynab Import"
+      monarch_import: "Monarch Import"
+      qif_import: "Qif Import"
+      category_import: "Category Import"
+      rule_import: "Rule Import"
+      merchant_import: "Merchant Import"
+      pdf_import: "Pdf Import"
+      document_import: "Document Import"
+      sure_import: "Sure Import"
     steps:
       upload: Upload
       accounts: Accounts
@@ -465,12 +511,13 @@ en:
           account_import: "Account"
           mint_import: "Mint"
           actual_import: "Actual"
-          ynab_import: "YNAB"
-          qif_import: "QIF"
+          ynab_import: "Ynab"
+          monarch_import: "Monarch"
+          qif_import: "Qif"
           category_import: "Category"
           rule_import: "Rule"
           merchant_import: "Merchant"
-          pdf_import: "PDF"
+          pdf_import: "Pdf"
           document_import: "Document"
           sure_import: "Sure"
         status:

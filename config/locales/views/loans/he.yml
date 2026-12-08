@@ -155,6 +155,12 @@ he:
         total_cost_with_insurance: עלות כוללת עם ביטוח
         total_insurance: ביטוח
         term: תקופת ההלוואה
+        term_months:
+          one: "חודש אחד"
+          other: "%{count} חודשים"
+        term_years:
+          one: "שנה אחת"
+          other: "%{count} שנים"
         type: סוג
         unknown: לא ידוע
         edit_loan_details: "עריכת פרטי ההלוואה"

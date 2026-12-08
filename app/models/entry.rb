@@ -777,7 +777,8 @@ class Entry < ApplicationRecord
   def split!(splits, lock_attributes: false)
     total = splits.sum { |s| s[:amount].to_d }
     unless total == amount
-      raise ActiveRecord::RecordInvalid.new(self), "Split amounts must sum to parent amount (expected #{amount}, got #{total})"
+      raise ActiveRecord::RecordInvalid.new(self),
+        I18n.t("activerecord.errors.models.entry.split_amounts_mismatch", expected: amount.to_s, got: total.to_s)
     end
 
     self.class.transaction do
@@ -1128,7 +1129,7 @@ class Entry < ApplicationRecord
     def cannot_unexclude_split_parent
       return unless excluded_changed?(from: true, to: false) && split_parent?
 
-      errors.add(:excluded, "cannot be toggled off for a split transaction")
+      errors.add(:excluded, :cannot_unexclude_split_parent)
     end
 
     def split_child_date_matches_parent
@@ -1136,7 +1137,7 @@ class Entry < ApplicationRecord
       return unless parent_entry.present?
       return if date == parent_entry.date
 
-      errors.add(:date, "must match the parent transaction date for split children")
+      errors.add(:date, :must_match_split_parent_date)
     end
 
     def prevent_individual_child_deletion

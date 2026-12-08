@@ -1,14 +1,13 @@
 class Rule::ActionExecutor::SetInvestmentActivityLabel < Rule::ActionExecutor
-  def label
-    "Set investment activity label"
-  end
-
   def type
     "select"
   end
 
+  # The stored value stays the English label; only its display is translated.
   def options
-    Transaction::ACTIVITY_LABELS.map { |l| [ l, l ] }
+    Transaction::ACTIVITY_LABELS.map do |l|
+      [ I18n.t("transactions.activity_labels.#{l.parameterize(separator: "_")}", default: l), l ]
+    end
   end
 
   def claimed_attributes

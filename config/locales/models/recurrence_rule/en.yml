@@ -9,6 +9,7 @@ en:
         weekday: "Weekday"
         weekday_ordinal: "Week of month"
         month_of_year: "Month"
+        position: "Position"
       recurring_transaction/recurrence_rules:
         base: "Recurrence rule:"
         frequency: "Frequency"
@@ -17,6 +18,7 @@ en:
         weekday: "Weekday"
         weekday_ordinal: "Week of month"
         month_of_year: "Month"
+        position: "Recurrence rules position"
     errors:
       models:
         recurrence_rule:

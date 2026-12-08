@@ -11,6 +11,14 @@ en:
         notes: Notes
         state: State
         linked_accounts: Linked accounts
+        icon: Icon
+        kind: Kind
+        progress_basis: Progress basis
+        target_mode: Target mode
+        target_months: Target months
+      goal/goal_accounts:
+        account_id: Goal accounts account
+        allocated_amount: Goal accounts allocated amount
     errors:
       models:
         goal:

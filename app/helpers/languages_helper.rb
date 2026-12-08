@@ -390,7 +390,8 @@ module LanguagesHelper
     I18n.available_locales
       .select { |locale| SUPPORTED_LOCALES.include?(locale.to_s) }
       .map do |locale|
-        label = LANGUAGE_MAPPING[locale.to_sym] || locale.to_s.humanize
+        english = LANGUAGE_MAPPING[locale.to_sym] || locale.to_s.humanize
+        label = I18n.t("languages.#{locale}", default: english)
         [ "#{label} (#{locale})", locale ]
       end
       .sort_by { |label, locale| label }

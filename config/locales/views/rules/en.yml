@@ -3,6 +3,11 @@ en:
   rules:
     no_action: No Action
     no_condition: No condition
+    condition_title: "If %{filter} %{operator} %{value}"
+    resource_types:
+      transaction:
+        singular: transaction
+        plural: transactions
     notification_baseline_timed_out: This rule is still off. Checking which transactions it already matches took too long, and without that check it would email all of them. Simplify its conditions, then turn it on again.
     category_rule_cta:
       close: Close
@@ -58,7 +63,9 @@ en:
       edit: Edit
       re_apply_rule: Re-apply rule
       delete: Delete
+      if: IF
       then: THEN
+      for: FOR
       and_more_conditions:
         one: and 1 more condition
         other: and %{count} more conditions
@@ -80,7 +87,9 @@ en:
       add_action: Add action
       all_past_and_future: All past and future %{resource}
       starting_from: Starting from
+      if: IF
       then: THEN
+      for: FOR
       stop_processing_label: Stop processing further rules
       stop_processing_description: Rules further down the list don't change transactions this rule matches.
       apply_immediately_label: Apply immediately to new and changed transactions
@@ -127,9 +136,29 @@ en:
     action_executors:
       append_transaction_notes: Add line to transaction notes
       set_transaction_notes: Set transaction notes
+      set_as_transfer_or_payment: Set as transfer or payment
+      set_transaction_category: Set transaction category
+      set_transaction_merchant: Set transaction merchant
+      set_transaction_name: Set transaction name
+      set_transaction_tags: Set transaction tags
+      split_transaction: Split transaction
+      set_investment_activity_label: Set investment activity label
+      exclude_transaction: Exclude from budgeting and reports
+      send_email_notification: Send email notification
+      fill_similar_merchants: Fill missing merchants from similar transactions (no AI)
+      bayes_categorize: Categorize with the classifier (no AI)
+      auto_detect_merchants:
+        label: Auto-detect merchants
+        label_with_cost: Auto-detect merchants with AI ($$)
+      auto_categorize:
+        label: Auto-categorize transactions with AI
+        cost_unavailable: "%{label} (cost: N/A)"
+        estimated_cost: "%{label} (~$%{cost} per 20 transactions)"
+        no_provider: "%{label} (no categorization provider configured)"
     actions:
       to_label: to
       value_placeholder: Enter a value
+      none_option: (none)
       split:
         type_fixed: Fixed amount
         type_percentage: Percentage
@@ -146,6 +175,15 @@ en:
         summary:
           one: "%{count} split"
           other: "%{count} splits"
+    new:
+      back: Back to rules
+      title: New %{resource} rule
+    edit:
+      back: Back to rules
+      title: Edit %{resource} rule
+      title_with_name: "Edit %{resource} rule \"%{name}\""
+    apply:
+      success: "%{resource} rule activated"
     update:
       success: Rule updated
     destroy:
@@ -194,9 +232,26 @@ en:
       confirm_button: Reset Cache
       success: AI cache is being cleared. This may take a few moments.
     condition_filters:
+      transaction_name:
+        label: Transaction name
+      transaction_amount:
+        label: Transaction amount
+      transaction_merchant:
+        label: Transaction merchant
+      transaction_category:
+        label: Transaction category
+      transaction_tag:
+        label: Transaction tag
+      transaction_details:
+        label: Transaction details
+      transaction_notes:
+        label: Transaction notes
+      transaction_account:
+        label: Transaction account
       transaction_additional_detail:
         label: Additional details (key=value)
       transaction_type:
+        label: Transaction type
         income: Income
         expense: Expense
         transfer: Transfer
@@ -216,6 +271,20 @@ en:
         greater_or_equal_to: Greater or equal to
         less_than: Less than
         less_than_or_equal_to: Less than or equal to
+      operator_codes:
+        like: like
+        not_like: not_like
+        starts_with: starts_with
+        ends_with: ends_with
+        matches_regex: matches_regex
+        equal: "="
+        not_equal: "!="
+        greater: ">"
+        greater_or_equal: ">="
+        less: "<"
+        less_or_equal: "<="
+        is_null: is_null
+        is_not_null: is_not_null
   rule:
     conditions:
       condition_group:
@@ -226,4 +295,5 @@ en:
         of_the_following_conditions: of the following conditions
         add_condition: Add condition
       condition:
+        and_prefix: and
         value_placeholder: Enter a value

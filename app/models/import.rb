@@ -1008,7 +1008,7 @@ class Import < ApplicationRecord
       line_count = raw_file_str.lines.count
 
       if rows_to_skip.to_i >= line_count
-        errors.add(:rows_to_skip, "must be less than the number of lines in the file (#{line_count})")
+        errors.add(:rows_to_skip, :exceeds_line_count, line_count: line_count)
       end
     end
 end

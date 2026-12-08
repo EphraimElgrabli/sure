@@ -47,6 +47,7 @@ fr:
       short: "%-d %b"
       short_month_year: "%b %Y"
       short_with_year: "%-d %b %Y"
+      short_with_year_unpadded: "%-d %b %Y"
     month_names:
     -
     - janvier
@@ -238,4 +239,5 @@ fr:
       default: "%d %B %Y %Hh %Mmin %Ss"
       long: "%A %d %B %Y %Hh%M"
       short: "%d %b %Hh%M"
+      short_with_year_and_time: "%-d %b %Y %Hh%M"
     pm: pm

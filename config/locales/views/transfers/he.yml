@@ -1,6 +1,9 @@
 ---
 he:
   transfers:
+    account_links:
+      missing_account: "שגיאת נתונים: חסר חשבון"
+      transfer_id: "מזהה העברה: %{id}"
     create:
       success: ההעברה נוצרה
       exchange_rate_unavailable: אין שער חליפין זמין למטבעות ולתאריך שנבחרו

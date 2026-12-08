@@ -9,6 +9,7 @@ he:
         weekday: "יום בשבוע"
         weekday_ordinal: "שבוע בחודש"
         month_of_year: "חודש"
+        position: "מיקום"
       recurring_transaction/recurrence_rules:
         base: "כלל החזרה"
         frequency: "תדירות"
@@ -17,6 +18,7 @@ he:
         weekday: "יום בשבוע"
         weekday_ordinal: "שבוע בחודש"
         month_of_year: "חודש"
+        position: "מיקום כלל ההחזרה"
     errors:
       models:
         recurrence_rule:

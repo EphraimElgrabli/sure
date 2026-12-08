@@ -6,7 +6,14 @@ he:
         part_transferred:
           one: "תנועה מפוצלת אחת לא נמחקה: חלק ממנה מקושר כהעברה. קודם יש להסיר את ההעברה."
           other: "%{count} תנועות מפוצלות לא נמחקו: בכל אחת מהן יש חלק שמקושר כהעברה. קודם יש להסיר את ההעברות האלה."
+        success:
+          one: "תנועה אחת נמחקה"
+          other: "%{count} תנועות נמחקו"
     bulk_updates:
+      create:
+        success:
+          one: "תנועה אחת עודכנה"
+          other: "%{count} תנועות עודכנו"
       new:
         cancel: ביטול
         category_label: קטגוריה
@@ -30,10 +37,13 @@ he:
         transactions_section: תנועות
     unknown_name: תנועה לא ידועה
     selection_bar:
+      delete: מחיקה
       duplicate: שכפול
-      edit: "עריכה:"
+      edit: עריכה
+      edit_heading: "{edit}: {count} {resource}"
       reconcile: התאמה
       selected: בבחירה
+      selected_text: "{count} {resource} {selected}"
     form:
       details: פרטים
       account: חשבון
@@ -65,6 +75,7 @@ he:
       no_matching_categories: אין קטגוריות תואמות
       submit: הוספת תנועה
       tag_search_placeholder: חיפוש או יצירה של תגית
+      tag_create_error: לא ניתן ליצור את התגית
       tags_label: תגיות
       tags_save_error: לא הצלחנו לשמור את התגיות. אפשר לשנות אותן שוב כדי לנסות מחדש, או לטעון מחדש את הדף.
       transfer: העברה
@@ -203,6 +214,8 @@ he:
           current: Bayes
           history: היסטוריית Bayes
     transaction:
+      one_time_expense_title: הוצאה חד-פעמית (לא נכללת בממוצעים)
+      one_time_income_title: הכנסה חד-פעמית (לא נכללת בממוצעים)
       pending: ממתינה
       pending_tooltip: תנועה ממתינה, עשויה להשתנות כשתיקלט
       linked_with_provider: מקושרת ל%{provider}
@@ -457,6 +470,10 @@ he:
       upload_failed: "העלאת הקובץ נכשלה. נא לנסות שוב או לפנות לתמיכה."
       delete_failed: "מחיקת הקובץ נכשלה. נא לנסות שוב או לפנות לתמיכה."
       upload: "העלאה"
+      upload_one_file: "העלאת קובץ אחד"
+      upload_many_files: "העלאת %{number} קבצים"
+      too_many_files: "יותר מדי קבצים (עד %{max})"
+      file_too_large: "הקובץ גדול מדי (עד %{size}MB)"
       no_attachments: "אין עדיין קבצים מצורפים"
       select_up_to: "אפשר לבחור עד %{count} קבצים (תמונות או PDF, עד %{size}MB לקובץ) • בשימוש: %{used} מתוך %{count}"
       files:

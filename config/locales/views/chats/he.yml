@@ -20,6 +20,9 @@ he:
     chat:
       edit_chat_title: "עריכת כותרת הצ׳אט"
       delete_chat: "מחיקת הצ׳אט"
+      updated_ago: "לפני %{time}"
+    chat_title:
+      new_chat: "צ׳אט חדש"
     chat_nav:
       all_chats: "כל הצ׳אטים"
       start_new_chat: "התחלת צ׳אט חדש"

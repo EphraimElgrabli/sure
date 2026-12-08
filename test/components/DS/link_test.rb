@@ -23,6 +23,18 @@ class DS::LinkTest < ViewComponent::TestCase
     refute_includes classes, "inline-flex"
   end
 
+  test "an icon-only link takes its accessible name from the locale" do
+    I18n.with_locale(:he) { render_inline(DS::Link.new(href: "/", icon: "plus", variant: "icon")) }
+
+    assert_selector "a[aria-label='#{I18n.t("ds.icon_labels.plus", locale: :he)}']"
+  end
+
+  test "an icon without a locale entry is named after the icon" do
+    render_inline(DS::Link.new(href: "/", icon: "layout-grid", variant: "icon"))
+
+    assert_selector "a[aria-label='Layout grid']"
+  end
+
   test "an icon-only link without a display override is a centred inline-flex box" do
     render_inline(DS::Link.new(href: "/", icon: "plus", variant: "icon"))
 

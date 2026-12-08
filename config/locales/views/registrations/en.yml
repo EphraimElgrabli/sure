@@ -3,7 +3,7 @@ en:
   helpers:
     label:
       user:
-        invite_code: Invite Code
+        invite_code: Invite code
     submit:
       user:
         create: Continue

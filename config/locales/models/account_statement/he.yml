@@ -15,6 +15,12 @@ he:
         original_file: קובץ דף החשבון
         period_end_on: סוף התקופה
         period_start_on: תחילת התקופה
+        byte_size: גודל הקובץ
+        checksum: סכום ביקורת
+        content_type: סוג הקובץ
+        match_confidence: רמת הוודאות בהתאמה
+        parser_confidence: רמת הוודאות בפענוח
+        suggested_account: החשבון המוצע
     errors:
       models:
         account_statement:

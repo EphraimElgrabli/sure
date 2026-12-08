@@ -58,6 +58,46 @@ en:
       resource_deletion_title: "Delete %{resource}?"
       resource_deletion_body: "Are you sure you want to delete %{resource}? This is not reversible."
       resource_deletion_btn_text: "Delete %{resource}"
+      nouns:
+        account:
+          heading: Account
+          body: account
+        all_categories:
+          heading: All Categories
+          body: all categories
+        all_rules:
+          heading: All Rules
+          body: all rules
+        all_tags:
+          heading: All Tags
+          body: all tags
+        attachment:
+          heading: Attachment
+          body: attachment
+        chat:
+          heading: Chat
+          body: chat
+        entry:
+          heading: Entry
+          body: entry
+        import:
+          heading: Import
+          body: import
+        rule:
+          heading: Rule
+          body: rule
+        statement:
+          heading: Statement
+          body: statement
+        transaction:
+          heading: Transaction
+          body: transaction
+        value_update:
+          heading: Value Update
+          body: value update
+        your_account:
+          heading: Your Account
+          body: your account
     family_moniker:
       group_plural: Groups
       group_singular: Group
@@ -67,6 +107,7 @@ en:
       no_change: "no change"
     cancel: Cancel
     transaction_tabs:
+      aria: Transaction type
       expense: Expense
       income: Income
       transfer: Transfer

@@ -175,6 +175,8 @@ he:
       manage_connections: "ניהול חיבורים"
       loading_connections: "טעינת חיבורים..."
       connections_error: "טעינת החיבורים נכשלה: %{message}"
+      load_failed_status: "הטעינה נכשלה (%{status})"
+      network_error: "שגיאת רשת"
       accounts_count:
         one: "חשבון אחד"
         other: "%{count} חשבונות"

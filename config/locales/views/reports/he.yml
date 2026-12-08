@@ -6,6 +6,7 @@ he:
       subtitle: תמונה מקיפה של המצב הפיננסי שלך
       export: ייצוא CSV
       print_report: הדפסת דוח
+      period_aria: תקופת הדוח
       tag_filter:
         all: כל התגיות
         selected:
@@ -262,6 +263,7 @@ he:
       close: הבנתי
     print:
       document_title: דוח פיננסי
+      document_title_with_period: "%{title} - %{start_date} עד %{end_date}"
       title: דוח פיננסי
       generated_on: "תאריך הפקה: %{date}"
       # Summary section

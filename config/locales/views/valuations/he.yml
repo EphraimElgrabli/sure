@@ -59,6 +59,7 @@ he:
       value: שווי
     new:
       title: יתרה חדשה
+      date: תאריך
       amount: סכום
       submit: הוספת עדכון יתרה
     show:

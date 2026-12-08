@@ -22,7 +22,7 @@ class Provider::SophtronAdapter < Provider::Base
     [ {
       key: "sophtron",
       name: "Sophtron",
-      description: "Connect to your bank via Sophtron's secure API aggregation service.",
+      description: I18n.t("providers.sophtron.description"),
       can_connect: true,
       new_account_path: ->(accountable_type, return_to) {
         Rails.application.routes.url_helpers.select_accounts_sophtron_items_path(

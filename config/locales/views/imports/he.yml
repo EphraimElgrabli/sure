@@ -104,6 +104,9 @@ he:
         default: ברירת מחדל
         currency_label: מטבע
         format_label: פורמט
+        amount_type_strategies:
+          signed_amount: סכום עם סימן
+          custom_column: עמודה מותאמת אישית
         amount_type_strategy_label: שיטה לקביעת סוג הסכום
         select_strategy: בחירת שיטה
         set: להגדיר את
@@ -133,6 +136,7 @@ he:
         quantity_label: כמות
         buys_are_positive: קניות בכמות חיובית
         buys_are_negative: קניות בכמות שלילית
+        signage_convention_label: מוסכמת סימנים
         default: ברירת מחדל
         currency_label: מטבע
         format_label: פורמט
@@ -174,6 +178,7 @@ he:
         leave_empty: להשאיר ריק
         name_optional: שם (לא חובה)
         select_format: בחירת פורמט
+        signage_convention_label: מוסכמת סימנים
         tags_optional: תגיות (לא חובה)
       actual_import:
         preconfigured_notice: ייבוא Actual Budget כבר הוגדר עבורך מראש. אפשר להמשיך לשלב הבא.
@@ -246,6 +251,11 @@ he:
         tag_mapping_description: יש לשייך את כל התגיות מהקובץ המיובא לתגיות הקיימות
           ב%{product_name}. אפשר גם להוסיף תגיות חדשות או להשאיר אותן ללא קטגוריה.
         tag_mapping_title: שיוך התגיות
+    mappings:
+      form:
+        unassigned: "(ללא שיוך)"
+        select_option: בחירת אפשרות
+        leave_unassigned: להשאיר ללא שיוך
     uploads:
       sample_csv:
         unavailable: אין קובץ CSV לדוגמה לסוג הייבוא הזה.
@@ -254,10 +264,12 @@ he:
         qif_account_required: נא לבחור חשבון לייבוא הQIF
       update:
         qif_uploaded: "קובץ הQIF הועלה בהצלחה."
+        qif_invalid: הקובץ חייב להיות קובץ QIF תקין
         qif_account_required: נא לבחור חשבון לייבוא הQIF
         monarch_uploaded: קובצי הייצוא מMonarch הועלו.
         monarch_balances_required: נא לבחור את קובץ ייצוא היתרות מMonarch.
       show:
+        uploading: "מתבצעת העלאה: %{name}"
         monarch_title: העלאת קובצי הייצוא מMonarch
         monarch_description: העברת החשבונות, התנועות והיסטוריית היתרות מMonarch.
         monarch_export_title: הורדת הנתונים מMonarch
@@ -317,6 +329,40 @@ he:
       account: "חשבון"
       category: "קטגוריה"
       tag: "תגית"
+    mapping_options:
+      new_account: הוספה כחשבון חדש
+      new_category: הוספה כקטגוריה חדשה
+      new_tag: הוספה כתגית חדשה
+      account_types:
+        depository: מזומן
+        investment: השקעה
+        crypto: קריפטו
+        property: נדל״ן
+        vehicle: רכב
+        other_asset: נכס אחר
+        credit_card: כרטיס אשראי
+        loan: הלוואה
+        other_liability: התחייבות אחרת
+    import_option:
+      logo_alt: "הלוגו של %{name}"
+    drag_and_drop:
+      invalid_file: נא להעלות קובץ CSV תקין.
+    record_labels:
+      accounts: חשבונות
+      balances: יתרות
+      categories: קטגוריות
+      tags: תגיות
+      merchants: בתי עסק
+      recurring_transactions: תנועות חוזרות
+      transactions: תנועות
+      transfers: העברות
+      rejected_transfers: העברות שנדחו
+      trades: פעולות מסחר
+      holdings: אחזקות
+      valuations: הערכות שווי
+      budgets: תקציבים
+      budget_categories: קטגוריות תקציב
+      rules: כללים
     dry_run_resources:
       transactions: "תנועות"
       balances: "יתרות"
@@ -464,6 +510,7 @@ he:
           mint_import: "Mint"
           actual_import: "Actual"
           ynab_import: "YNAB"
+          monarch_import: "Monarch"
           qif_import: "QIF"
           category_import: "קטגוריות"
           rule_import: "כללים"

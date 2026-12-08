@@ -94,6 +94,10 @@ class Rule::Condition < ApplicationRecord
     end
   end
 
+  def operator_display
+    Rule::ConditionFilter.operator_code_label(operator)
+  end
+
   def options
     rule.option_list([ :condition, condition_type ]) { filter.options }
   end

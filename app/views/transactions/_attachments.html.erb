@@ -11,7 +11,12 @@
           data: {
             controller: "attachment-upload",
             attachment_upload_max_files_value: Transaction::MAX_ATTACHMENTS_PER_TRANSACTION - transaction.attachments.count,
-            attachment_upload_max_size_value: Transaction::MAX_ATTACHMENT_SIZE
+            attachment_upload_max_size_value: Transaction::MAX_ATTACHMENT_SIZE,
+            attachment_upload_too_many_files_template_value: t(".too_many_files", max: "{max}"),
+            attachment_upload_file_too_large_template_value: t(".file_too_large", size: "{size}"),
+            attachment_upload_upload_one_label_value: t(".upload_one_file"),
+            attachment_upload_upload_many_template_value: t(".upload_many_files", number: "{number}"),
+            attachment_upload_upload_label_value: t(".upload")
           } do |form| %>
       <div class="space-y-3">
         <div>

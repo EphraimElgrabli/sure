@@ -86,6 +86,33 @@ he:
       rrif:
         short: RRIF
         long: קרן הכנסה רשומה לפרישה
+      non-registered:
+        short: לא רשום
+        long: חשבון השקעות לא רשום
+      fhsa:
+        short: FHSA
+        long: חשבון חיסכון לדירה ראשונה
+      rdsp:
+        short: RDSP
+        long: תוכנית חיסכון רשומה לאנשים עם מוגבלות
+      dpsp:
+        short: DPSP
+        long: תוכנית לשיתוף ברווחים בתשלום נדחה
+      prpp:
+        short: PRPP
+        long: תוכנית פנסיה רשומה משותפת
+      lif:
+        short: LIF
+        long: קרן הכנסה לכל החיים
+      lrif:
+        short: LRIF
+        long: קרן הכנסה נעולה לפרישה
+      prif:
+        short: PRIF
+        long: קרן הכנסה רשומה מוסדרת לפרישה
+      rlif:
+        short: RLIF
+        long: קרן הכנסה לכל החיים עם הגבלות
       # Australia
       super:
         short: Super
@@ -94,6 +121,9 @@ he:
         short: SMSF
         long: קרן Super בניהול עצמי
       # Europe
+      assurance_vie:
+        short: AV
+        long: Assurance Vie
       pea:
         short: PEA
         long: Plan d'Épargne en Actions

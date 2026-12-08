@@ -20,6 +20,9 @@ en:
     chat:
       edit_chat_title: "Edit chat title"
       delete_chat: "Delete chat"
+      updated_ago: "%{time} ago"
+    chat_title:
+      new_chat: "New chat"
     chat_nav:
       all_chats: "All chats"
       start_new_chat: "Start new chat"

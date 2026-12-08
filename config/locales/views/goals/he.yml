@@ -13,6 +13,7 @@ he:
       icon_heading: סמל
       poor_contrast: הניגודיות חלשה. אפשר לבחור צבע כהה יותר או
       auto_adjust: להתאים אוטומטית.
+      contrast_validity: הניגודיות חלשה. אפשר לבחור צבע כהה יותר או להתאים אוטומטית.
     index:
       title: יעדים
       subtitle: חיסכון למה שחשוב.
@@ -214,6 +215,8 @@ he:
         tooltip_projected: "תחזית: %{amount}"
         tooltip_saved: "נחסך: %{amount}"
         tooltip_target_relation: "%{percent}% מתוך יעד של %{target}"
+        chart_target: "יעד · %{amount}"
+        chart_shortfall: "חסרים %{amount}"
       catch_up:
         title: "חיסכון של עוד %{amount} בחודש יסגור את הפער"
         body: "קצב נוכחי: %{avg} בחודש · נדרשים %{required} בחודש כדי להגיע ליעד."
@@ -341,6 +344,9 @@ he:
       save: שמירת השינויים
       suggested_with_date: "כדי להגיע בזמן: חיסכון של {monthly} בחודש, בפריסה על {accounts}."
       suggested_no_date: קביעת תאריך יעד תאפשר לחזות מועד סיום.
+      account_count:
+        one: "חשבון אחד"
+        other: "%{count} חשבונות"
       errors:
         name_required: יש לתת שם ליעד.
         amount_required: יש להגדיר סכום יעד גדול מאפס.

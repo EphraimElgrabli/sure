@@ -26,6 +26,7 @@ en:
       icon: Icon
       auto_adjust: auto-adjust.
       poor_contrast: "Poor contrast, choose a darker color or"
+      contrast_validity: "Poor contrast, choose darker color or auto-adjust."
     destroy_all:
       success: All categories deleted
     index:

@@ -1,6 +1,11 @@
 ---
 he:
   lunchflow_items:
+    institution_summary:
+      none: "אין מוסדות פיננסיים מחוברים"
+      count:
+        one: "מוסד פיננסי אחד"
+        other: "%{count} מוסדות פיננסיים"
     default_connection_name: חיבור Lunch Flow
     errors:
       unexpected_error: אירעה שגיאה לא צפויה. נא לנסות שוב מאוחר יותר.

@@ -26,6 +26,7 @@ he:
       icon: סמל
       auto_adjust: להתאים אוטומטית.
       poor_contrast: "הניגודיות חלשה. אפשר לבחור צבע כהה יותר או"
+      contrast_validity: "הניגודיות חלשה. אפשר לבחור צבע כהה יותר או להתאים אוטומטית."
     destroy_all:
       success: כל הקטגוריות נמחקו
     index:

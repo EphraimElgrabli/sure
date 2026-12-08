@@ -3,6 +3,8 @@ en:
   properties:
     edit:
       edit: Edit %{account}
+      next: Next
+      save: Save
       title: Enter property manually
     form:
       address_line1: Street address
@@ -128,6 +130,7 @@ en:
         link_valuation: "Update value automatically with %{provider}"
         link_valuation_description: "This property's value is only updated manually."
     update_balances:
+      success: "Balance updated successfully."
       invalid_currency: "Choose a currency from the list."
       invalid_purchase_date: "Enter a purchase date that isn't in the future or more than 30 years ago."
     refresh_valuation:
@@ -154,6 +157,30 @@ en:
       agri_land:
         short: Agri Land
         long: Agricultural Land
+      single_family_home:
+        short: Single Family Home
+        long: Single Family Home
+      multi_family_home:
+        short: Multi-Family Home
+        long: Multi-Family Home
+      condominium:
+        short: Condo
+        long: Condominium
+      townhouse:
+        short: Townhouse
+        long: Townhouse
+      investment_property:
+        short: Investment Property
+        long: Investment Property
+      second_home:
+        short: Second Home
+        long: Second Home
+    update:
+      success: Property details updated successfully.
+      failure: Unable to update property details.
+    update_address:
+      success: Address updated successfully.
+      failure: Unable to update address. Please check the required fields.
     form_tabs:
       address: Address
       aria_label: Property details

@@ -59,6 +59,7 @@ en:
       value: value
     new:
       title: New balance
+      date: Date
       amount: Amount
       submit: Add balance update
     show:

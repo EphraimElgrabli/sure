@@ -1,6 +1,17 @@
 ---
 he:
   mercury_items:
+    sync_status:
+      no_accounts: "לא נמצאו חשבונות"
+      synced:
+        one: "חשבון אחד סונכרן"
+        other: "%{count} חשבונות סונכרנו"
+      synced_with_setup: "סונכרנו: %{linked}, דורשים הגדרה: %{unlinked}"
+    institution_summary:
+      none: "אין מוסדות פיננסיים מחוברים"
+      count:
+        one: "מוסד פיננסי אחד"
+        other: "%{count} מוסדות פיננסיים"
     default_connection_name: חיבור Mercury
     api_error:
       title: שגיאה בחיבור לMercury

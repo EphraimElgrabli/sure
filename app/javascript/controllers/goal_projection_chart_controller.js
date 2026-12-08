@@ -5,6 +5,7 @@ import {
   CHART_TOOLTIP_CONTEXT_CLASSES,
   CHART_TOOLTIP_VALUE_CLASSES,
 } from "utils/chart_tooltip";
+import { dateFormatter } from "utils/date_format";
 import { CHART_DIRECTION, isolate, ltrIsolate } from "utils/text_direction";
 
 // Projection chart for a goal. Renders:
@@ -50,6 +51,8 @@ export default class extends Controller {
     projectedTemplate: { type: String, default: "Projected: {amount}" },
     savedTemplate: { type: String, default: "Saved: {amount}" },
     targetRelationTemplate: { type: String, default: "{percent}% of {target} target" },
+    targetLabelTemplate: { type: String, default: "Target · {amount}" },
+    shortfallTemplate: { type: String, default: "{amount} short" },
   };
 
   connect() {
@@ -365,7 +368,14 @@ export default class extends Controller {
         .attr("stroke", containerBg)
         .attr("stroke-width", 4)
         .attr("stroke-linejoin", "round")
-        .text(`Target · ${data.target_amount_label}`);
+        .text(
+          isolate(
+            this.targetLabelTemplateValue.replace(
+              "{amount}",
+              () => data.target_amount_label,
+            ),
+          ),
+        );
     }
 
     const area = d3
@@ -446,7 +456,9 @@ export default class extends Controller {
         // is the "$X short" string when we fall short.
         const labelText = willHit
           ? data.projection_end_label
-          : (data.projection_shortfall_label ? `${data.projection_shortfall_label} short` : "");
+          : (data.projection_shortfall_label
+              ? isolate(this.shortfallTemplateValue.replace("{amount}", () => data.projection_shortfall_label))
+              : "");
         if (labelText) {
           pointLabel = svg
             .append("text")
@@ -538,7 +550,7 @@ export default class extends Controller {
     // Full 4-digit year so the terminal "Jan 2027" reads as the year, not
     // as "Jan 27" (which scans as January 27th). Slightly wider per tick;
     // the de-dupe logic below keeps the count sane.
-    const tickFmt = d3.timeFormat("%b %Y");
+    const tickFmt = dateFormatter("%b %Y", { year: "numeric", month: "short" });
     const tickCount = Math.min(5, Math.max(2, Math.round(innerWidth / 80)));
     const ticks = x.ticks(tickCount);
     const tickGroup = svg.append("g").attr("data-axis", "x");
@@ -666,7 +678,11 @@ export default class extends Controller {
       .style("cursor", "crosshair");
 
     const bisectDate = d3.bisector((d) => d.date).left;
-    const dateFmt = d3.timeFormat("%b %d, %Y");
+    const dateFmt = dateFormatter("%b %d, %Y", {
+      year: "numeric",
+      month: "short",
+      day: "numeric",
+    });
     const todayTs = today.getTime();
     const targetTs = target ? target.getTime() : null;
     const MS_PER_WEEK = 7 * 24 * 60 * 60 * 1000;

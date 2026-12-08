@@ -37,9 +37,9 @@ class DS::Link < DS::Buttonish
     end
 
     # Icon-only links have no visible text node, so screen readers fall
-    # back to announcing the href. Derive a humanized fallback from the
-    # icon key so AT users hear *something* meaningful; explicit
-    # `aria: { label: }` on the caller still wins. Mirrors DS::Button.
+    # back to announcing the href. Name them after the icon so AT users
+    # hear *something* meaningful; explicit `aria: { label: }` on the
+    # caller still wins. Mirrors DS::Button.
     #
     # When the link also opens in a new tab, fold the cue into the
     # generated `aria-label` itself — `aria-label` overrides the
@@ -48,7 +48,7 @@ class DS::Link < DS::Buttonish
     if icon_only? && icon.present?
       aria = (merged_opts[:aria] || {}).symbolize_keys
       if aria[:label].blank? && merged_opts[:"aria-label"].blank?
-        label = icon.to_s.tr("-_", " ").humanize
+        label = icon_label(icon.to_s.tr("-_", " ").humanize)
         if merged_opts[:target].to_s == "_blank"
           label = "#{label} #{I18n.t("ds.link.opens_in_new_tab", default: "(opens in new tab)")}"
         end

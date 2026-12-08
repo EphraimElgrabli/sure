@@ -1,0 +1,203 @@
+---
+# Field names used in validation messages for models without a locale file of
+# their own for them. Each value is what Rails would generate from the key, so
+# nested keys carry the association prefix.
+en:
+  activerecord:
+    attributes:
+      account/accountable:
+        day_count_convention: Accountable day count convention
+        down_payment: Accountable down payment
+        due_day: Accountable due day
+        insurance_rate: Accountable insurance rate
+        insurance_rate_type: Accountable insurance rate type
+        start_date: Accountable start date
+        statement_close_day: Accountable statement close day
+      akahu_item:
+        app_token: App token
+        name: Name
+        user_token: User token
+      api_key:
+        name: Name
+        scopes: Scopes
+        source: Source
+      binance_item:
+        api_key: Api key
+        api_secret: Api secret
+        name: Name
+      budget:
+        end_date: End date
+        start_date: Start date
+      budget_category:
+        budget_id: Budget
+      chat:
+        title: Title
+      coinbase_item:
+        api_key: Api key
+        api_secret: Api secret
+        name: Name
+      coinspot_item:
+        api_key: Api key
+        api_secret: Api secret
+        name: Name
+      coinstats_item:
+        api_key: Api key
+        exchange_portfolio_id: Exchange portfolio
+        name: Name
+      credit_card:
+        due_day: Due day
+        statement_close_day: Statement close day
+      enable_banking_item:
+        application_id: Application
+        country_code: Country code
+        name: Name
+        psu_type: Psu type
+      family_document:
+        filename: Filename
+      fio_item:
+        name: Name
+        token: Token
+      goal_account:
+        account_id: Account
+        allocated_amount: Allocated amount
+      holding:
+        amount: Amount
+        currency: Currency
+        date: Date
+        price: Price
+        qty: Qty
+      holding_lot:
+        manual_total_cost: Manual total cost
+      ibkr_item:
+        name: Name
+        query_id: Query
+        token: Token
+      import/row:
+        account: Account
+        amount: Amount
+        category: Category
+        currency: Currency
+        date: Date
+        entity_type: Entity type
+        name: Name
+        price: Price
+        qty: Qty
+        ticker: Ticker
+      indexa_capital_item:
+        name: Name
+      invitation:
+        email: Email
+        role: Role
+      kraken_item:
+        api_key: Api key
+        api_secret: Api secret
+        name: Name
+      loan:
+        day_count_convention: Day count convention
+        down_payment: Down payment
+        insurance_rate: Insurance rate
+        insurance_rate_type: Insurance rate type
+        start_date: Start date
+      loan/extra_repayment:
+        amount: Amount
+        frequency: Frequency
+      lunchflow_item:
+        api_key: Api key
+        name: Name
+        sync_start_date: Sync start date
+      merchant:
+        color: Color
+        logo: Logo
+        name: Name
+        type: Type
+      mercury_item:
+        base_url: Base url
+        name: Name
+        token: Token
+      message:
+        content: Content
+      monobank_item:
+        access_token: Access token
+        name: Name
+      onchain_wallet_item:
+        name: Name
+      plaid_item:
+        access_token: Access token
+        name: Name
+      questrade_item:
+        name: Name
+        refresh_token: Refresh token
+      recurring_allocation:
+        allocated_amount: Allocated amount
+        currency: Currency
+      recurring_occurrence:
+        currency: Currency
+        due_on: Due on
+        expected_amount: Expected amount
+        original_due_on: Original due on
+      redbark_item:
+        api_key: Api key
+        name: Name
+      security:
+        ticker: Ticker
+      security/price:
+        currency: Currency
+        date: Date
+        price: Price
+      security/split:
+        denominator: Denominator
+        ex_date: Ex date
+        numerator: Numerator
+      sharesight_account:
+        cash_mode: Cash mode
+        dividend_mode: Dividend mode
+        settlement_window_days: Settlement window days
+      sharesight_item:
+        client_id: Client
+        client_secret: Client secret
+      simplefin_item:
+        access_url: Access url
+        name: Name
+      snaptrade_item:
+        name: Name
+      sophtron_item:
+        access_key: Access key
+        base_url: Base url
+        name: Name
+        user_id: User
+      sync_schedule:
+        interval_minutes: Interval minutes
+      tag:
+        color: Color
+        name: Name
+      trade:
+        currency: Currency
+        exchange_rate: Exchange rate
+        investment_activity_label: Investment activity label
+        lot_source_entry: Lot source entry
+        price: Price
+        qty: Qty
+        security: Security
+      trade_republic_item:
+        phone_number: Phone number
+      trading212_item:
+        api_key: Api key
+        api_secret: Api secret
+      transfer:
+        date: Date
+        inflow_transaction_id: Inflow transaction
+        outflow_transaction_id: Outflow transaction
+      truelayer_item:
+        client_id: Client
+        client_secret: Client secret
+        name: Name
+      up_item:
+        access_token: Access token
+        name: Name
+      webauthn_credential:
+        nickname: Nickname
+      wise_item:
+        name: Name
+        profile_id: Profile
+        profile_type: Profile type
+        token: Token

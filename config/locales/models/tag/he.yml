@@ -1,5 +1,8 @@
 ---
 he:
+  activerecord:
+    models:
+      tag: תגית
   models:
     tag:
       untagged: ללא תגית

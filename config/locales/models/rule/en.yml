@@ -5,6 +5,28 @@ en:
       rule:
         new_rule_group_name: "New group"
         rule_group: "Group"
+        name: "Name"
+        resource_type: "Resource type"
+      rule/actions:
+        action_type: "Actions action type"
+        value: "Actions value"
+      rule/conditions:
+        condition_type: "Conditions condition type"
+        operator: "Conditions operator"
+        value: "Conditions value"
+      rule/conditions/sub_conditions:
+        condition_type: "Conditions sub conditions condition type"
+        operator: "Conditions sub conditions operator"
+        value: "Conditions sub conditions value"
+      rule/action:
+        action_type: "Action type"
+        value: "Value"
+      rule/condition:
+        condition_type: "Condition type"
+        operator: "Operator"
+        value: "Value"
+    models:
+      rule: Rule
     errors:
       models:
         rule:

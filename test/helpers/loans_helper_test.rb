@@ -3,6 +3,13 @@ require "test_helper"
 class LoansHelperTest < ActionView::TestCase
   include LoansHelper
 
+  test "the rate type label matches the form option, including provider values" do
+    assert_equal "Fixed", loan_rate_type_label(Loan.new(rate_type: "fixed"))
+    assert_equal "Adjustable", loan_rate_type_label(Loan.new(rate_type: "adjustable"))
+    assert_equal "Arm", loan_rate_type_label(Loan.new(rate_type: "arm"))
+    assert_nil loan_rate_type_label(Loan.new(rate_type: nil))
+  end
+
   test "every day-count convention the engine offers has a label" do
     options = loan_day_count_convention_options
 

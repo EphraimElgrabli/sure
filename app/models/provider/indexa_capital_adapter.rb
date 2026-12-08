@@ -19,7 +19,7 @@ class Provider::IndexaCapitalAdapter < Provider::Base
     [ {
       key: "indexa_capital",
       name: "Indexa Capital",
-      description: "Connect to your Indexa Capital account",
+      description: I18n.t("providers.indexa_capital.description"),
       can_connect: true,
       new_account_path: ->(accountable_type, return_to) {
         Rails.application.routes.url_helpers.select_accounts_indexa_capital_items_path(

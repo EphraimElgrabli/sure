@@ -25,7 +25,13 @@ he:
         family_id: "%{moniker}"
         logo: לוגו
         name: שם
+        owner: בעלים
         subtype: תת סוג
+      account_share:
+        account: חשבון
+        permission: הרשאה
+        user: משתמש
+        user_id: משתמש
       depository:
         subtype: סוג חשבון
       investment:
@@ -41,6 +47,14 @@ he:
               too_large: הקובץ חייב להיות קטן מ-%{max_size} MB
             base:
               cost_tag_other_family: תגית העלויות חייבת להיות אחת מהתגיות שלך
+            owner:
+              must_belong_to_account_family: הבעלים והחשבון חייבים להיות מאותו משק בית
+          opening_balance_date_not_before_entries: תאריך יתרת הפתיחה חייב להיות לפני תאריך הרשומה המוקדמת ביותר
+        account_share:
+          attributes:
+            user:
+              already_owner: החשבון כבר בבעלות המשתמש הזה
+              must_be_same_family: יש לבחור מישהו מאותו משק בית
     models:
       account: חשבון
       account/credit: כרטיס אשראי

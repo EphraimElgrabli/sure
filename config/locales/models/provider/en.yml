@@ -3,6 +3,27 @@ en:
   providers:
     truelayer:
       description: Connect to your UK bank via TrueLayer
+    binance:
+      description: Link to a Binance wallet
+    coinbase:
+      description: Link to a Coinbase wallet
+    coinstats:
+      description: Connect to your crypto wallet via CoinStats
+    enable_banking:
+      description: Connect to your bank via Enable Banking
+    indexa_capital:
+      description: Connect to your Indexa Capital account
+    plaid:
+      us_description: Connect to your US bank via Plaid
+      eu_description: Connect to your EU bank via Plaid
+    questrade:
+      description: Connect to your brokerage via Questrade
+    redbark:
+      description: Connect your Australian bank accounts via Redbark
+    simplefin:
+      description: Connect to your bank via SimpleFIN
+    sophtron:
+      description: Connect to your bank via Sophtron's secure API aggregation service.
     property_valuation:
       not_configured: This property data provider is not configured.
       missing_fields: Please provide a name and a complete US address (street, city, state, and ZIP code).

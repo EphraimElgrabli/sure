@@ -15,6 +15,21 @@ he:
         payment_url: "קישור לתשלום"
         bank_reference: "אסמכתה בנקאית"
         frequency_interval: "מרווח החזרה"
+        account: "חשבון"
+        amount: "סכום"
+        anchor_date: "תאריך הבסיס"
+        bill_type: "סוג החיוב"
+        category_id: "קטגוריה"
+        currency: "מטבע"
+        destination_account: "חשבון היעד"
+        end_after_count: "מספר המופעים לסיום"
+        end_on: "תאריך הסיום"
+        expected_amount_min: "הסכום המינימלי הצפוי"
+        expected_day_of_month: "היום הצפוי בחודש"
+        merchant: "בית עסק"
+        name: "שם"
+        occurrence_count: "מספר המופעים"
+        status: "סטטוס"
     errors:
       models:
         recurring_transaction:

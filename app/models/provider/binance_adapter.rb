@@ -26,7 +26,7 @@ class Provider::BinanceAdapter < Provider::Base
     [ {
       key: "binance",
       name: "Binance",
-      description: "Link to a Binance wallet",
+      description: I18n.t("providers.binance.description"),
       can_connect: true,
       new_account_path: ->(accountable_type, return_to) {
         Rails.application.routes.url_helpers.select_accounts_binance_items_path(

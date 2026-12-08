@@ -51,7 +51,9 @@ en:
         profile_subtitle: Customize how you appear on %{product_name}
         profile_title: Personal
         remove_invitation: Remove Invitation
+        remove_invitation_icon_label: X
         remove_member: Remove Member
+        remove_member_icon_label: X
         resend_confirmation_link: request a new confirmation email
         save: Save
         unconfirmed_email_notice_html: You have requested to change your email to %{email}. Please go to your email and confirm for the change to take effect. If you haven't received the email, please check your spam folder, or %{resend_link}.

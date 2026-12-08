@@ -1,6 +1,7 @@
 import { Controller } from "@hotwired/stimulus";
 import * as d3 from "d3";
 import { CHART_TOOLTIP_CLASSES } from "utils/chart_tooltip";
+import { dateFormatter } from "utils/date_format";
 import SettledResize from "utils/settled_resize";
 import { CHART_DIRECTION } from "utils/text_direction";
 
@@ -372,7 +373,13 @@ export default class extends Controller {
             this._normalDataPoints[this._normalDataPoints.length - 1].date,
           ])
           .tickSize(0)
-          .tickFormat(d3.timeFormat("%b %d, %Y")),
+          .tickFormat(
+            dateFormatter("%b %d, %Y", {
+              year: "numeric",
+              month: "short",
+              day: "numeric",
+            }),
+          ),
       )
       .select(".domain")
       .remove();

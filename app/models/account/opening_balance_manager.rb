@@ -53,7 +53,7 @@ class Account::OpeningBalanceManager
   def date_error(date)
     return nil unless date && oldest_entry_date && date >= oldest_entry_date
 
-    "Opening balance date must be before the oldest entry date"
+    I18n.t("activerecord.errors.models.account.opening_balance_date_not_before_entries")
   end
 
   # The date the opening balance must precede, if the account has other entries.

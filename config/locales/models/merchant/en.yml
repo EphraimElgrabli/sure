@@ -4,6 +4,8 @@ en:
     merchant:
       no_merchant: No merchant
   activerecord:
+    models:
+      family_merchant: Family merchant
     errors:
       models:
         family_merchant:

@@ -24,6 +24,7 @@ he:
       cancel: ביטול
     create_link:
       no_pending_oidc: לא נמצא אימות OIDC ממתין
+      invalid_credentials: האימייל או הסיסמה שגויים
     new_user:
       no_pending_oidc: לא נמצא אימות OIDC ממתין
       title: השלמת פרטי החשבון

@@ -48,6 +48,7 @@ nb:
       long: "%e. %B %Y"
       short: "%e. %b"
       short_with_year: "%-d. %b %Y"
+      short_with_year_unpadded: "%-d. %b %Y"
       month_year: "%B %Y"
       short_month_year: "%b %Y"
     month_names:
@@ -232,6 +233,7 @@ nb:
       default: "%A, %e. %B %Y, %H:%M"
       long: "%A, %e. %B %Y, %H:%M"
       short: "%e. %B, %H:%M"
+      short_with_year_and_time: "%-d. %b %Y, %H:%M"
     pm: pm
   global:
     expand: Utvid

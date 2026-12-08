@@ -297,6 +297,17 @@ class ApplicationHelperTest < ActionView::TestCase
     end
   end
 
+  test "format_date localizes month names in a custom date format" do
+    date = Date.new(2027, 1, 5)
+
+    assert_equal "Jan 05, 2027", format_date(date, :default, format_code: "%b %d, %Y")
+
+    I18n.with_locale(:he) do
+      month = I18n.t("date.abbr_month_names")[1]
+      assert_equal "#{month} 05, 2027", format_date(date, :default, format_code: "%b %d, %Y")
+    end
+  end
+
   private
     def capture_icon_classes
       captured = []

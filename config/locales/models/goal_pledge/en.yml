@@ -9,6 +9,7 @@ en:
         kind: Kind
         status: Status
         expires_at: Expires at
+        goal: Goal
     errors:
       models:
         goal_pledge:

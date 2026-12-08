@@ -46,9 +46,9 @@
   <%= summary_card title: t(".term") do %>
     <% if account.loan.term_months.present? %>
       <% if account.loan.term_months < 12 %>
-        <%= pluralize(account.loan.term_months, "month") %>
+        <%= t(".term_months", count: account.loan.term_months) %>
       <% else %>
-        <%= pluralize(account.loan.term_months / 12, "year") %>
+        <%= t(".term_years", count: account.loan.term_months / 12) %>
       <% end %>
     <% else %>
       <%= t(".unknown") %>
@@ -64,7 +64,7 @@
   <% end %>
 
   <%= summary_card title: t(".type") do %>
-    <%= account.loan.rate_type&.titleize || t(".unknown") %>
+    <%= loan_rate_type_label(account.loan) || t(".unknown") %>
   <% end %>
 
   <%# What the loan costs in total: the Schedule tab's "Total Cost" (principal

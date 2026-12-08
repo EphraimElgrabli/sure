@@ -1,5 +1,21 @@
 ---
 he:
+  activerecord:
+    attributes:
+      category:
+        color: צבע
+        family: משק בית
+        lucide_icon: סמל
+        name: שם
+        parent: קטגוריית אב
+    errors:
+      models:
+        category:
+          attributes:
+            parent:
+              too_many_levels: אפשר ליצור לכל היותר 2 רמות של תתי-קטגוריות
+    models:
+      category: קטגוריה
   models:
     category:
       uncategorized: ללא קטגוריה
