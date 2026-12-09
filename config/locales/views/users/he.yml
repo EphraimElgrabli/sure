@@ -6,8 +6,8 @@ he:
       email_change_failed: "שינוי כתובת האימייל נכשל."
       email_change_initiated: "הוראות לאישור נשלחות לכתובת האימייל החדשה. נא לבדוק את תיבת הדואר."
       success: "הפרופיל שלך עודכן."
-      ai_enabled: "עוזר ה-AI הופעל בהצלחה."
-      ai_disabled: "עוזר ה-AI כובה."
+      ai_enabled: "עוזר הAI הופעל בהצלחה."
+      ai_disabled: "עוזר הAI כובה."
     resend_confirmation_email:
       success: "הודעת אישור חדשה נמצאת בתור לשליחה."
       no_pending_change: "אין כרגע שינוי אימייל שממתין לאישור!"

@@ -214,8 +214,8 @@ he:
           current: Bayes
           history: היסטוריית Bayes
     transaction:
-      one_time_expense_title: הוצאה חד-פעמית (לא נכללת בממוצעים)
-      one_time_income_title: הכנסה חד-פעמית (לא נכללת בממוצעים)
+      one_time_expense_title: הוצאה חד פעמית (לא נכללת בממוצעים)
+      one_time_income_title: הכנסה חד פעמית (לא נכללת בממוצעים)
       pending: ממתינה
       pending_tooltip: תנועה ממתינה, עשויה להשתנות כשתיקלט
       linked_with_provider: מקושרת ל%{provider}

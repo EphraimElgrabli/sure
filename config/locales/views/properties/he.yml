@@ -161,8 +161,8 @@ he:
         short: בית פרטי
         long: בית פרטי
       multi_family_home:
-        short: בית רב-משפחתי
-        long: בית רב-משפחתי
+        short: בית רב משפחתי
+        long: בית רב משפחתי
       condominium:
         short: דירה בבית משותף
         long: דירה בבית משותף

@@ -13,7 +13,7 @@ he:
         category:
           attributes:
             parent:
-              too_many_levels: אפשר ליצור לכל היותר 2 רמות של תתי-קטגוריות
+              too_many_levels: אפשר ליצור לכל היותר 2 רמות של תתי קטגוריות
     models:
       category: קטגוריה
   models:
