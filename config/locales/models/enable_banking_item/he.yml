@@ -9,4 +9,4 @@ he:
         enable_banking_item:
           attributes:
             psu_type:
-              unsupported_by_aspsp: חייב להיות אחד מהסוגים שה-ASPSP תומך בהם
+              unsupported_by_aspsp: חייב להיות אחד מהסוגים שהASPSP תומך בהם

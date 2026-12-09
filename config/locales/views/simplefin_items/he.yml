@@ -67,7 +67,7 @@ he:
         loan: הלוואה או משכנתא
         other_asset: נכס אחר
       subtype_labels:
-        depository: "תת-סוג חשבון:"
+        depository: "תת סוג חשבון:"
         investment: "סוג השקעה:"
         loan: "סוג הלוואה:"
       subtype_messages:
@@ -171,9 +171,9 @@ he:
       balance_label: "יתרה:"
 
     subtype_select:
-      please_select_subtype: יש לבחור תת-סוג
+      please_select_subtype: יש לבחור תת סוג
       please_select_type: יש לבחור סוג
-      select_subtype: בחירת תת-סוג
+      select_subtype: בחירת תת סוג
       select_type: בחירת סוג
     error_tooltip:
       total: "שגיאות: %{total}"

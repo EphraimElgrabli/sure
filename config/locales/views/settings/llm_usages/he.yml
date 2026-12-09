@@ -6,7 +6,7 @@ he:
       operations:
         chat: "צ׳אט"
         bill_setup: "הגדרת חיוב"
-        extract_pdf: "חילוץ נתונים מ-PDF"
+        extract_pdf: "חילוץ נתונים מPDF"
         embed: "אינדוקס מסמכים"
         search_documents: "חיפוש במסמכים"
         categorize: "סיווג לקטגוריות"

@@ -20,4 +20,4 @@ he:
         family:
           attributes:
             base:
-              cannot_delete_with_active_subscription: "ביטול המנוי הפעיל ב-Stripe נכשל. יש לבטל אותו ידנית לפני מחיקת משק הבית."
+              cannot_delete_with_active_subscription: "ביטול המנוי הפעיל בStripe נכשל. יש לבטל אותו ידנית לפני מחיקת משק הבית."

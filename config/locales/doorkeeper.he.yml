@@ -73,7 +73,7 @@ he:
         title: 'נדרש אישור'
         prompt: 'לאשר ל%{client_name} להשתמש בחשבון שלך?'
         able_to: 'האפליקציה תוכל'
-        consent_notice: 'אישור הבקשה מאפשר לאפליקציה הזו לגשת לנתונים שלך ב-%{product_name} בהתאם להרשאות שלמעלה.'
+        consent_notice: 'אישור הבקשה מאפשר לאפליקציה הזו לגשת לנתונים שלך ב%{product_name} בהתאם להרשאות שלמעלה.'
         authorizing: 'מתבצע אישור...'
         denying: 'מתבצעת דחייה...'
       show:
@@ -166,4 +166,4 @@ he:
           home: 'בית'
       application:
         title: 'נדרשת הרשאת OAuth'
-        heading: 'אישור גישה ל-Sure'
+        heading: 'אישור גישה לSure'

@@ -2,4 +2,4 @@
 he:
   pwa:
     manifest:
-      description: "העוזר הפיננסי האישי שלך – %{product_name}."
+      description: "העוזר הפיננסי האישי שלך: %{product_name}."
