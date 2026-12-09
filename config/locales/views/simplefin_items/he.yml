@@ -8,20 +8,20 @@ he:
       connect: חיבור
       cancel: ביטול
     create:
-      success: החיבור ל-SimpleFIN נוסף בהצלחה! החשבונות שלך מסתנכרנים ברקע ויופיעו בקרוב.
+      success: החיבור לSimpleFIN נוסף בהצלחה! החשבונות שלך מסתנכרנים ברקע ויופיעו בקרוב.
       errors:
         blank_token: יש להזין טוקן הגדרה של SimpleFIN.
-        invalid_token: טוקן ההגדרה לא תקין. יש לוודא שהטוקן המלא הועתק מ-SimpleFIN Bridge.
+        invalid_token: טוקן ההגדרה לא תקין. יש לוודא שהטוקן המלא הועתק מSimpleFIN Bridge.
         token_compromised: ייתכן שטוקן ההגדרה נחשף, שתוקפו פג או שכבר נעשה בו שימוש. יש ליצור טוקן חדש.
         create_failed: "החיבור נכשל: %{message}"
         unexpected: אירעה שגיאה לא צפויה. נא לנסות שוב.
     destroy:
-      success: החיבור ל-SimpleFIN יוסר
+      success: החיבור לSimpleFIN יוסר
     update:
-      success: החיבור ל-SimpleFIN עודכן בהצלחה! החשבונות שלך מתחברים מחדש.
+      success: החיבור לSimpleFIN עודכן בהצלחה! החשבונות שלך מתחברים מחדש.
       errors:
         blank_token: יש להזין טוקן הגדרה של SimpleFIN.
-        invalid_token: טוקן ההגדרה לא תקין. יש לוודא שהטוקן המלא הועתק מ-SimpleFIN Bridge.
+        invalid_token: טוקן ההגדרה לא תקין. יש לוודא שהטוקן המלא הועתק מSimpleFIN Bridge.
         token_compromised: ייתכן שטוקן ההגדרה נחשף, שתוקפו פג או שכבר נעשה בו שימוש. יש ליצור טוקן חדש.
         update_failed: "עדכון החיבור נכשל: %{message}"
         unexpected: אירעה שגיאה לא צפויה. נא לנסות שוב.
@@ -30,16 +30,16 @@ he:
         label: "טוקן ההגדרה של SimpleFIN:"
         placeholder: "יש להדביק כאן את טוקן ההגדרה של SimpleFIN..."
         help_text: "הטוקן אמור להיות מחרוזת ארוכה שמתחילה באותיות ובמספרים"
-      title: עדכון החיבור ל-SimpleFIN
-      header_subtitle: כדי לחבר מחדש את חשבון ה-SimpleFIN שלך, צריך טוקן הגדרה חדש
-      connection_needs_update: "יש לעדכן את החיבור שלך ל-SimpleFIN:"
+      title: עדכון החיבור לSimpleFIN
+      header_subtitle: כדי לחבר מחדש את חשבון הSimpleFIN שלך, צריך טוקן הגדרה חדש
+      connection_needs_update: "יש לעדכן את החיבור שלך לSimpleFIN:"
       step_1_html: "יש להיכנס אל <a href=\"https://bridge.simplefin.org/simplefin/create\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-link hover:text-link underline\">SimpleFIN Bridge</a> וליצור טוקן הגדרה חדש"
       step_2: יש להעתיק את הטוקן ולהדביק אותו למטה
       step_3: "יש ללחוץ על ״עדכון״ כדי לשחזר את הגישה"
       update: עדכון
       cancel: ביטול
     setup_accounts:
-      title: הגדרת החשבונות שלך ב-SimpleFIN
+      title: הגדרת החשבונות שלך בSimpleFIN
       header_subtitle: יש לבחור את סוג החשבון המתאים לכל אחד מהחשבונות שיובאו
       choose_account_type: "יש לבחור את סוג החשבון המתאים לכל חשבון SimpleFIN:"
       account_type_checking_savings: עו״ש או חיסכון
@@ -47,7 +47,7 @@ he:
       account_type_credit_card: כרטיס אשראי
       account_type_credit_card_desc: חשבונות כרטיס אשראי
       account_type_investment: השקעה
-      account_type_investment_desc: "חשבונות מסחר, \u200E401(k) ו-IRA"
+      account_type_investment_desc: "חשבונות מסחר, \u200E401(k) וIRA"
       account_type_loan: הלוואה או משכנתא
       account_type_loan_desc: חשבונות חוב
       account_type_other_asset: נכס אחר
@@ -66,14 +66,14 @@ he:
           other: "%{count} תנועות • האחרונה %{when}"
         dormant: "אין פעילות כבר %{days} ימים"
         empty: "עדיין לא יובאו תנועות"
-        likely_closed: "אין פעילות לאחרונה והיתרה אפס — ייתכן שהכרטיס נסגר או הוחלף"
+        likely_closed: "אין פעילות לאחרונה והיתרה אפס, ייתכן שהכרטיס נסגר או הוחלף"
         today: "היום"
         yesterday: "אתמול"
         days_ago:
           one: "לפני יום"
           other: "לפני %{count} ימים"
       stale_accounts:
-        title: "חשבונות שכבר לא נמצאים ב-SimpleFIN"
+        title: "חשבונות שכבר לא נמצאים בSimpleFIN"
         description: "החשבונות האלה קיימים במסד הנתונים שלך, אבל SimpleFIN כבר לא מספקת אותם. זה יכול לקרות כשהגדרות החשבון משתנות אצל המקור."
         action_prompt: "מה לעשות?"
         action_delete: "מחיקת החשבון וכל התנועות"
@@ -88,10 +88,10 @@ he:
       success:
         one: "חשבון SimpleFIN אחד נוצר בהצלחה! התנועות והאחזקות שלך מיובאות ברקע."
         other: "%{count} חשבונות SimpleFIN נוצרו בהצלחה! התנועות והאחזקות שלך מיובאות ברקע."
-      stale_accounts_processed: "חשבונות שאינם עוד ב-SimpleFIN: נמחקו %{deleted}, הועברו %{moved}."
+      stale_accounts_processed: "חשבונות שאינם עוד בSimpleFIN: נמחקו %{deleted}, הועברו %{moved}."
       stale_accounts_errors:
-        one: "פעולה אחת על חשבון שאינו עוד ב-SimpleFIN נכשלה. לפרטים, יש לבדוק את היומנים."
-        other: "%{count} פעולות על חשבונות שאינם עוד ב-SimpleFIN נכשלו. לפרטים, יש לבדוק את היומנים."
+        one: "פעולה אחת על חשבון שאינו עוד בSimpleFIN נכשלה. לפרטים, יש לבדוק את היומנים."
+        other: "%{count} פעולות על חשבונות שאינם עוד בSimpleFIN נכשלו. לפרטים, יש לבדוק את היומנים."
     sync_status:
       no_accounts: לא נמצאו חשבונות
       synced:
@@ -106,15 +106,15 @@ he:
         one: "מוסד פיננסי אחד"
         other: "%{count} מוסדות פיננסיים"
     rate_limited:
-      daily_refresh: "הגעת למכסת הרענון היומית של SimpleFIN. נא לנסות שוב אחרי הרענון הבא של ה-Bridge (עד 24 שעות)."
+      daily_refresh: "הגעת למכסת הרענון היומית של SimpleFIN. נא לנסות שוב אחרי הרענון הבא של הBridge (עד 24 שעות)."
     stale_sync:
-      last_successful: "הסנכרון המוצלח האחרון היה לפני %{count} ימים. ייתכן שהחיבור שלך ל-SimpleFIN דורש טיפול."
+      last_successful: "הסנכרון המוצלח האחרון היה לפני %{count} ימים. ייתכן שהחיבור שלך לSimpleFIN דורש טיפול."
       no_transactions: "אין תנועות חדשות כבר %{count} ימים. כדאי לבדוק בלוח הבקרה של SimpleFIN שחיבורי הבנק פעילים."
     simplefin_item:
       add_new: הוספת חיבור חדש
       confirm_accept: מחיקת החיבור
       confirm_body: כל החשבונות בקבוצה הזו וכל הנתונים המשויכים אליהם יימחקו לצמיתות.
-      confirm_title: למחוק את החיבור ל-SimpleFIN?
+      confirm_title: למחוק את החיבור לSimpleFIN?
       delete: מחיקה
       deletion_in_progress: "(מתבצעת מחיקה...)"
       error: אירעה שגיאה בסנכרון הנתונים
@@ -140,29 +140,29 @@ he:
       stale_pending_note: "(ללא השפעה על התקציבים)"
       stale_pending_accounts: "בחשבונות: %{accounts}"
       reconciled_details_note: "(הפרטים בסיכום הסנכרון)"
-      duplicate_accounts_skipped: "חלק מהחשבונות דולגו כי הם כפולים — אפשר למזג אותם באמצעות ״חיבור חשבונות קיימים״."
+      duplicate_accounts_skipped: "חלק מהחשבונות דולגו כי הם כפולים. אפשר למזג אותם באמצעות ״חיבור חשבונות קיימים״."
     select_existing_account:
-      title: "חיבור החשבון %{account_name} ל-SimpleFIN"
+      title: "חיבור החשבון %{account_name} לSimpleFIN"
       description: יש לבחור חשבון SimpleFIN לחיבור לחשבון הקיים שלך
       cancel: ביטול
       link_account: חיבור חשבון
       no_accounts_found: "לא נמצאו חשבונות SimpleFIN ברמת %{moniker}."
       wait_for_sync: אם בוצע חיבור או סנכרון ממש עכשיו, כדאי לנסות שוב אחרי שהסנכרון יסתיים.
-      check_provider_health: כדאי לוודא תחת הגדרות ← ספקים שהחיבור שלך ל-SimpleFIN תקין.
+      check_provider_health: כדאי לוודא תחת הגדרות ← ספקים שהחיבור שלך לSimpleFIN תקין.
       unlink_to_move: כדי להעביר חיבור, צריך קודם לנתק אותו מתפריט הפעולות של החשבון.
       all_accounts_already_linked: נראה שכל חשבונות SimpleFIN כבר מחוברים.
       currently_linked_to: "מחובר כעת אל: %{account_name}"
 
     link_existing_account:
-      success: החשבון חובר בהצלחה ל-SimpleFIN
+      success: החשבון חובר בהצלחה לSimpleFIN
       errors:
         only_manual: אפשר לחבר רק חשבונות ידניים
-        different_provider: החשבון הזה מחובר לספק אחר. יש לנתק אותו קודם מאותו ספק, ואז לחבר אותו ל-SimpleFIN.
+        different_provider: החשבון הזה מחובר לספק אחר. יש לנתק אותו קודם מאותו ספק, ואז לחבר אותו לSimpleFIN.
         invalid_simplefin_account: נבחר חשבון SimpleFIN לא תקין
     dismiss_replacement_suggestion:
       dismissed: הצעת ההחלפה נדחתה
     replacement_prompt:
-      title: "ייתכן שהכרטיס שלך ב-%{institution} הוחלף"
+      title: "ייתכן שהכרטיס שלך ב%{institution} הוחלף"
       description: "החשבון ״%{account_name}״ מחובר אל ״%{old_name}״, שלא הייתה בו פעילות לאחרונה ויתרתו אפס. כרטיס חדש, ״%{new_name}״, פעיל כעת באותו מוסד פיננסי. חיבור מחדש ישמור על ההיסטוריה שלך."
       relink: חיבור לכרטיס החדש
       confirm_title: לחבר מחדש לכרטיס החדש?

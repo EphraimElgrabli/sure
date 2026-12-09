@@ -14,8 +14,8 @@ he:
     errors:
       account_processing_failed: לא ניתן היה לסנכרן את חשבון Up
       account_sync_schedule_failed: לא ניתן היה לתזמן את הסנכרון של חשבון Up
-      transactions_failed: לא ניתן היה לאחזר את התנועות מ-Up
-      sync_failed: לא ניתן היה לסנכרן את החיבור ל-Up
+      transactions_failed: לא ניתן היה לאחזר את התנועות מUp
+      sync_failed: לא ניתן היה לסנכרן את החיבור לUp
     sync_status:
       no_accounts: לא נמצאו חשבונות
       all_synced:
@@ -44,12 +44,12 @@ he:
       disconnect: ניתוק
       disconnect_confirm: "לנתק את %{name}?"
     create:
-      success: החיבור ל-Up נשמר.
+      success: החיבור לUp נשמר.
     update:
-      success: החיבור ל-Up עודכן.
+      success: החיבור לUp עודכן.
     destroy:
-      success: החיבור ל-Up תוזמן למחיקה.
-      unlink_failed: לא ניתן היה לנתק את החיבור ל-Up
+      success: החיבור לUp תוזמן למחיקה.
+      unlink_failed: לא ניתן היה לנתק את החיבור לUp
     select_accounts:
       title: חיבור חשבונות Up
       description: יש לבחור אילו חשבונות Up להוסיף.
@@ -76,11 +76,11 @@ he:
     link_existing_account:
       success: "חשבון Up חובר לחשבון %{account_name}."
       account_already_linked: החשבון הזה כבר מחובר לספק.
-      up_account_already_linked: חשבון ה-Up הזה כבר מחובר.
+      up_account_already_linked: חשבון הUp הזה כבר מחובר.
       no_account_selected: יש לבחור חשבון Up לחיבור.
     setup_accounts:
       title: חיבור חשבונות Up
-      subtitle: יש לבחור איך כל חשבון Up יופיע ב-Sure.
+      subtitle: יש לבחור איך כל חשבון Up יופיע בSure.
       no_credentials: יש להגדיר קודם את פרטי הגישה של Up.
       api_error: לא ניתן היה לאחזר את חשבונות Up.
       fetch_failed: לא ניתן היה לאחזר את החשבונות

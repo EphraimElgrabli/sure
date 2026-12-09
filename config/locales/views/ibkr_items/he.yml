@@ -3,7 +3,7 @@ he:
   providers:
     ibkr:
       named_connection: Interactive Brokers (%{name})
-      named_connection_description: חיבור חשבונות מה-Flex Query של %{name}
+      named_connection_description: חיבור חשבונות מהFlex Query של %{name}
       name: Interactive Brokers
       connection_description: חיבור דוח Flex Web Service של Interactive Brokers
       institution_name: Interactive Brokers
@@ -21,24 +21,24 @@ he:
       setup_accounts: הגדרת חשבונות
       delete: מחיקה
       accounts_need_setup: יש חשבונות שדורשים הגדרה
-      accounts_need_setup_description: יש לחבר חלק מהחשבונות מ-IBKR לחשבונות ב-Sure.
+      accounts_need_setup_description: יש לחבר חלק מהחשבונות מIBKR לחשבונות בSure.
       no_accounts_discovered: עדיין לא אותרו חשבונות IBKR.
-      no_accounts_discovered_description: אחרי הגדרת ה-Flex Query, יש להריץ סנכרון כדי לאתר חשבונות.
+      no_accounts_discovered_description: אחרי הגדרת הFlex Query, יש להריץ סנכרון כדי לאתר חשבונות.
     setup_accounts:
       page_title: הגדרת חשבונות Interactive Brokers
-      dialog_title: הגדרת החשבונות שלך ב-Interactive Brokers
-      subtitle: יש לבחור אילו חשבונות מסחר ב-IBKR לחבר.
+      dialog_title: הגדרת החשבונות שלך בInteractive Brokers
+      subtitle: יש לבחור אילו חשבונות מסחר בIBKR לחבר.
       info_box:
         title: ייבוא באמצעות Flex Query של IBKR
         items:
           item_1: אחזקות עם מחירים וכמויות עדכניים
           item_2: עלות רכישה לכל אחזקה
           item_3: פעולות מסחר, דיבידנדים, עמלות והפקדות או משיכות מזומן
-        warning: פעילות שקדמה לתקופה של ה-Flex Query מיובאת בסנכרונים הבאים, עד ארבע שנים אחורה
+        warning: פעילות שקדמה לתקופה של הFlex Query מיובאת בסנכרונים הבאים, עד ארבע שנים אחורה
       status:
-        fetching_accounts: אחזור חשבונות מ-Interactive Brokers...
+        fetching_accounts: אחזור חשבונות מInteractive Brokers...
         no_accounts_found_title: לא נמצאו חשבונות.
-        no_accounts_found_description: לא נמצאו חשבונות IBKR בדוח ה-Flex האחרון.
+        no_accounts_found_description: לא נמצאו חשבונות IBKR בדוח הFlex האחרון.
       available_accounts:
         title: חשבונות זמינים
         account_type_investment: השקעה
@@ -67,7 +67,7 @@ he:
     select_existing_account:
       title: חיבור חשבון Interactive Brokers
       no_accounts_available: עדיין אין חשבונות Interactive Brokers זמינים שאינם מחוברים.
-      run_sync_hint: "אחרי עדכון ה-Flex Query, יש להריץ סנכרון מתוך הגדרות ← ספקים."
+      run_sync_hint: "אחרי עדכון הFlex Query, יש להריץ סנכרון מתוך הגדרות ← ספקים."
       wait_for_sync: יש להמתין לסיום הסנכרון שמאתר את החשבונות.
       balance: יתרה
       link: חיבור
@@ -77,13 +77,13 @@ he:
     update:
       success: ההגדרות של Interactive Brokers עודכנו בהצלחה.
     destroy:
-      success: החיבור ל-Interactive Brokers תוזמן למחיקה.
+      success: החיבור לInteractive Brokers תוזמן למחיקה.
     select_accounts:
       not_configured: Interactive Brokers לא הוגדרה.
     link_existing_account:
       not_found: החשבון או הגדרות Interactive Brokers לא נמצאו.
-      only_manual_investment: אפשר לחבר ל-Interactive Brokers רק חשבונות השקעות ידניים.
-      already_linked: חשבון ה-Interactive Brokers הזה כבר מחובר.
+      only_manual_investment: אפשר לחבר לInteractive Brokers רק חשבונות השקעות ידניים.
+      already_linked: חשבון הInteractive Brokers הזה כבר מחובר.
       success: החיבור לחשבון Interactive Brokers בוצע בהצלחה.
       failed: חיבור חשבון Interactive Brokers נכשל.
     complete_account_setup:

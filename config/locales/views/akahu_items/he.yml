@@ -20,9 +20,9 @@ he:
     errors:
       account_processing_failed: לא ניתן היה לסנכרן את חשבון Akahu
       account_sync_schedule_failed: לא ניתן היה לתזמן את הסנכרון של חשבון Akahu
-      pending_transactions_failed: לא ניתן היה לאחזר את התנועות הממתינות מ-Akahu
-      transactions_failed: לא ניתן היה לאחזר את התנועות מ-Akahu
-      sync_failed: לא ניתן היה לסנכרן את החיבור ל-Akahu
+      pending_transactions_failed: לא ניתן היה לאחזר את התנועות הממתינות מAkahu
+      transactions_failed: לא ניתן היה לאחזר את התנועות מAkahu
+      sync_failed: לא ניתן היה לסנכרן את החיבור לAkahu
     sync_status:
       no_accounts: לא נמצאו חשבונות
       all_synced:
@@ -54,12 +54,12 @@ he:
       disconnect: ניתוק
       disconnect_confirm: "לנתק את %{name}?"
     create:
-      success: החיבור ל-Akahu נשמר.
+      success: החיבור לAkahu נשמר.
     update:
-      success: החיבור ל-Akahu עודכן.
+      success: החיבור לAkahu עודכן.
     destroy:
-      success: החיבור ל-Akahu תוזמן למחיקה.
-      unlink_failed: לא ניתן היה לנתק את החיבור ל-Akahu
+      success: החיבור לAkahu תוזמן למחיקה.
+      unlink_failed: לא ניתן היה לנתק את החיבור לAkahu
     select_accounts:
       title: חיבור חשבונות Akahu
       description: יש לבחור אילו חשבונות Akahu להוסיף.
@@ -86,10 +86,10 @@ he:
     link_existing_account:
       success: "חשבון Akahu חובר לחשבון %{account_name}."
       account_already_linked: החשבון הזה כבר מחובר לספק.
-      akahu_account_already_linked: חשבון ה-Akahu הזה כבר מחובר.
+      akahu_account_already_linked: חשבון הAkahu הזה כבר מחובר.
     setup_accounts:
       title: הגדרת חשבונות Akahu
-      subtitle: יש לבחור איך כל חשבון Akahu יופיע ב-Sure.
+      subtitle: יש לבחור איך כל חשבון Akahu יופיע בSure.
       no_credentials: יש להגדיר קודם את פרטי הגישה של Akahu.
       api_error: לא ניתן היה לאחזר את חשבונות Akahu.
       fetch_failed: לא ניתן היה לאחזר את החשבונות

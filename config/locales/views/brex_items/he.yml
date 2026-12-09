@@ -16,11 +16,11 @@ he:
       frozen: מוקפא
       FROZEN: מוקפא
     create:
-      success: החיבור ל-Brex נוצר בהצלחה
+      success: החיבור לBrex נוצר בהצלחה
     default_card_name: כרטיס Brex
     default_cash_name: "Brex Cash %{id}"
     destroy:
-      success: החיבור ל-Brex הוסר
+      success: החיבור לBrex הוסר
     index:
       title: חיבורי Brex
     institution_summary:
@@ -37,19 +37,19 @@ he:
       partial_setup: "סונכרנו: %{synced}, דורשים הגדרה: %{pending}"
     api_error:
       common_issues: "בעיות נפוצות:"
-      expired_credentials: יש להפיק טוקן API חדש ב-Brex.
+      expired_credentials: יש להפיק טוקן API חדש בBrex.
       expired_credentials_label: "תוקף פרטי הגישה פג:"
-      heading: לא ניתן להתחבר ל-Brex
-      invalid_token: יש לבדוק את טוקן ה-API בהגדרות הספקים.
+      heading: לא ניתן להתחבר לBrex
+      invalid_token: יש לבדוק את טוקן הAPI בהגדרות הספקים.
       invalid_token_label: "טוקן API לא תקין:"
       network: יש לבדוק את החיבור לאינטרנט.
       network_label: "בעיית רשת:"
       permissions: יש לוודא שהוגדרו לטוקן הרשאות הקריאה בלבד הנדרשות לחשבונות ולתנועות.
       permissions_label: "הרשאות לא מספיקות:"
-      service: ייתכן שה-API של Brex אינו זמין באופן זמני.
+      service: ייתכן שהAPI של Brex אינו זמין באופן זמני.
       service_label: "השירות מושבת:"
       settings_link: בדיקת הגדרות הספקים
-      title: שגיאה בחיבור ל-Brex
+      title: שגיאה בחיבור לBrex
     errors:
       unexpected_error: אירעה שגיאה לא צפויה. נא לנסות שוב מאוחר יותר.
     entries:
@@ -103,21 +103,21 @@ he:
       disconnect_confirm: "לנתק את %{name}?"
       encryption_warning:
         title: הצפנת מסד הנתונים לא הוגדרה
-        message: יש להגדיר מפתחות הצפנה של Active Record לפני שמוסיפים טוקנים של Brex בסביבת ייצור. ללא מפתחות הצפנה, פרטי הגישה ותמונות המצב מ-Brex נשמרים ב-Sure כטקסט גלוי, כמו רשומות של ספקים אחרים.
+        message: יש להגדיר מפתחות הצפנה של Active Record לפני שמוסיפים טוקנים של Brex בסביבת ייצור. ללא מפתחות הצפנה, פרטי הגישה ותמונות המצב מBrex נשמרים בSure כטקסט גלוי, כמו רשומות של ספקים אחרים.
       instructions:
-        copy_token_html: "יש להעתיק את הטוקן ולהוסיף אותו למטה כחיבור עם שם משלו. הטוקן נשמר ב-Sure אך ורק לצורך הסנכרון של משק הבית הזה."
+        copy_token_html: "יש להעתיק את הטוקן ולהוסיף אותו למטה כחיבור עם שם משלו. הטוקן נשמר בSure אך ורק לצורך הסנכרון של משק הבית הזה."
         create_token: "יש ליצור טוקן API עם הרשאות הקריאה בלבד הבאות: accounts.cash.readonly, accounts.card.readonly, transactions.cash.readonly, transactions.card.readonly"
-        open_tokens: יש לעבור להגדרות המפתחים (טוקני API) ב-Brex של החברה שרוצים לחבר
+        open_tokens: יש לעבור להגדרות המפתחים (טוקני API) בBrex של החברה שרוצים לחבר
         sign_in_html: "יש לגשת אל %{link} ולהיכנס לחשבון שרוצים לחבר"
       keep_token_placeholder: יש להשאיר ריק כדי לשמור את הטוקן הנוכחי
-      sandbox_note_html: "יש ליצור חיבור נפרד עם שם משלו לכל חברה/טוקן API ב-Brex שרוצים לסנכרן. בסביבת ייצור יש להשאיר את כתובת הבסיס ריקה. סביבת Staging מוגבלת לבדיקות באישור Brex ואינה פועלת עם טוקנים של לקוחות."
+      sandbox_note_html: "יש ליצור חיבור נפרד עם שם משלו לכל חברה/טוקן API בBrex שרוצים לסנכרן. בסביבת ייצור יש להשאיר את כתובת הבסיס ריקה. סביבת Staging מוגבלת לבדיקות באישור Brex ואינה פועלת עם טוקנים של לקוחות."
       setup_accounts: הגדרת חשבונות
       sync: סנכרון
       token_label: טוקן
       token_placeholder: יש להדביק כאן את הטוקן
       update_connection: עדכון החיבור
     provider_connection:
-      default_description: חיבור לחשבון ה-Brex שלך
+      default_description: חיבור לחשבון הBrex שלך
       default_name: Brex
       description: "חיבור באמצעות %{name}"
       name: "Brex - %{name}"
@@ -125,12 +125,12 @@ he:
       accounts_selected: חשבונות נבחרו
       api_error: "שגיאת API: %{message}"
       cancel: ביטול
-      configure_name_in_brex: לא ניתן לייבא - יש להגדיר שם לחשבון ב-Brex
-      description: יש לבחור את החשבונות שרוצים לחבר לחשבון שלך ב-%{product_name}.
+      configure_name_in_brex: לא ניתן לייבא - יש להגדיר שם לחשבון בBrex
+      description: יש לבחור את החשבונות שרוצים לחבר לחשבון שלך ב%{product_name}.
       link_accounts: חיבור החשבונות שנבחרו
-      no_accounts_found: לא נמצאו חשבונות. יש לבדוק את הגדרת טוקן ה-API.
+      no_accounts_found: לא נמצאו חשבונות. יש לבדוק את הגדרת טוקן הAPI.
       no_api_token: לא נמצא טוקן API של Brex. יש להגדיר אותו בהגדרות הספקים.
-      no_credentials_configured: יש להגדיר קודם את טוקן ה-API של Brex בהגדרות הספקים.
+      no_credentials_configured: יש להגדיר קודם את טוקן הAPI של Brex בהגדרות הספקים.
       no_name_placeholder: "(ללא שם)"
       select_connection: יש לבחור חיבור Brex בהגדרות הספקים.
       title: בחירת חשבונות Brex
@@ -140,31 +140,31 @@ he:
       all_accounts_already_linked: כל חשבונות Brex כבר מחוברים
       api_error: "שגיאת API: %{message}"
       cancel: ביטול
-      configure_name_in_brex: לא ניתן לייבא - יש להגדיר שם לחשבון ב-Brex
+      configure_name_in_brex: לא ניתן לייבא - יש להגדיר שם לחשבון בBrex
       description: יש לבחור חשבון Brex לחיבור לחשבון הזה. התנועות יסונכרנו וכפילויות יוסרו אוטומטית.
       link_account: חיבור חשבון
       no_account_specified: לא צוין חשבון
-      no_accounts_found: לא נמצאו חשבונות Brex. יש לבדוק את הגדרת טוקן ה-API.
+      no_accounts_found: לא נמצאו חשבונות Brex. יש לבדוק את הגדרת טוקן הAPI.
       no_api_token: לא נמצא טוקן API של Brex. יש להגדיר אותו בהגדרות הספקים.
-      no_credentials_configured: יש להגדיר קודם את טוקן ה-API של Brex בהגדרות הספקים.
+      no_credentials_configured: יש להגדיר קודם את טוקן הAPI של Brex בהגדרות הספקים.
       no_name_placeholder: "(ללא שם)"
       select_connection: יש לבחור חיבור Brex בהגדרות הספקים.
-      title: "חיבור החשבון %{account_name} ל-Brex"
+      title: "חיבור החשבון %{account_name} לBrex"
       unexpected_error: אירעה שגיאה לא צפויה. נא לנסות שוב מאוחר יותר.
     setup_required:
-      description: לפני שאפשר לחבר חשבונות Brex, צריך להגדיר את טוקן ה-API של Brex.
-      heading: טוקן ה-API לא הוגדר
+      description: לפני שאפשר לחבר חשבונות Brex, צריך להגדיר את טוקן הAPI של Brex.
+      heading: טוקן הAPI לא הוגדר
       settings_link: מעבר להגדרות הספקים
       setup_steps: "שלבי ההגדרה:"
       steps:
-        enter_token: יש להזין את טוקן ה-API של Brex
+        enter_token: יש להזין את טוקן הAPI של Brex
         find_section_html: "יש לאתר את האזור <strong>Brex</strong>"
         open_settings_html: "יש לעבור אל <strong>הגדרות ← ספקים</strong>"
         return_to_link: יש לחזור לכאן כדי לחבר את החשבונות
       title: נדרשת הגדרה של Brex
     subtype_select:
       placeholder:
-        subtype: בחירת תת-סוג
+        subtype: בחירת תת סוג
         type: בחירת סוג
     link_existing_account:
       account_already_linked: החשבון הזה כבר מחובר לספק
@@ -173,13 +173,13 @@ he:
       missing_parameters: חסרים פרמטרים נדרשים
       no_account_specified: לא צוין חשבון
       no_api_token: לא נמצא טוקן API של Brex. יש להגדיר אותו בהגדרות הספקים.
-      provider_account_already_linked: חשבון ה-Brex הזה כבר מחובר לחשבון אחר
+      provider_account_already_linked: חשבון הBrex הזה כבר מחובר לחשבון אחר
       provider_account_not_found: חשבון Brex לא נמצא
       select_connection: יש לבחור חיבור Brex לפני שמחברים חשבונות.
-      success: "החשבון %{account_name} חובר בהצלחה ל-Brex"
+      success: "החשבון %{account_name} חובר בהצלחה לBrex"
     setup_accounts:
       account_type_label: "סוג חשבון:"
-      all_accounts_linked: "כל החשבונות שלך ב-Brex כבר הוגדרו."
+      all_accounts_linked: "כל החשבונות שלך בBrex כבר הוגדרו."
       api_error: "שגיאת API: %{message}"
       fetch_failed: "אחזור החשבונות נכשל"
       no_accounts_to_setup: "אין חשבונות להגדרה"
@@ -192,7 +192,7 @@ he:
         loan: הלוואה או משכנתא
         other_asset: נכס אחר
       subtype_labels:
-        depository: "תת-סוג חשבון:"
+        depository: "תת סוג חשבון:"
         credit_card: ""
         investment: "סוג השקעה:"
         loan: "סוג הלוואה:"
@@ -235,7 +235,7 @@ he:
       subtitle: יש לבחור את סוג החשבון המתאים לכל אחד מהחשבונות שיובאו
       sync_start_date_help: יש לבחור כמה זמן אחורה לסנכרן את היסטוריית התנועות. זמינה היסטוריה של עד 3 שנים.
       sync_start_date_label: "סנכרון תנועות החל מתאריך:"
-      title: הגדרת החשבונות שלך ב-Brex
+      title: הגדרת החשבונות שלך בBrex
     complete_account_setup:
       all_skipped: "בוצע דילוג על כל החשבונות. לא נוצרו חשבונות."
       creation_failed: "יצירת החשבונות נכשלה: %{error}"
@@ -262,14 +262,14 @@ he:
         other: "הייבוא של %{count} חשבונות Brex נכשל."
       calculating_balances: חישוב יתרות...
       checking_account_configuration: בדיקת הגדרות החשבונות...
-      credentials_invalid: טוקן ה-API של Brex או הרשאות החשבון אינם תקינים
+      credentials_invalid: טוקן הAPI של Brex או הרשאות החשבון אינם תקינים
       failed: הסנכרון נכשל. נא לנסות שוב או לפנות לתמיכה.
-      import_failed: הייבוא מ-Brex נכשל.
-      import_failed_with_error: "הייבוא מ-Brex נכשל: %{error}"
-      importing_accounts: ייבוא חשבונות מ-Brex...
+      import_failed: הייבוא מBrex נכשל.
+      import_failed_with_error: "הייבוא מBrex נכשל: %{error}"
+      importing_accounts: ייבוא חשבונות מBrex...
       processing_transactions: עיבוד תנועות...
       transactions_failed:
         one: ייבוא התנועות נכשל בחשבון Brex אחד.
         other: "ייבוא התנועות נכשל ב-%{count} חשבונות Brex."
     update:
-      success: החיבור ל-Brex עודכן
+      success: החיבור לBrex עודכן

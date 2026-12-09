@@ -3,36 +3,36 @@ he:
   mercury_items:
     default_connection_name: חיבור Mercury
     api_error:
-      title: שגיאה בחיבור ל-Mercury
-      unable_to_connect: לא ניתן להתחבר ל-Mercury
+      title: שגיאה בחיבור לMercury
+      unable_to_connect: לא ניתן להתחבר לMercury
       common_issues: "בעיות נפוצות:"
       invalid_api_token_label: טוקן API לא תקין
-      invalid_api_token_desc: יש לבדוק את טוקן ה-API בהגדרות הספקים
+      invalid_api_token_desc: יש לבדוק את טוקן הAPI בהגדרות הספקים
       expired_credentials_label: תוקף פרטי הגישה פג
-      expired_credentials_desc: יש להפיק טוקן API חדש ב-Mercury
+      expired_credentials_desc: יש להפיק טוקן API חדש בMercury
       insufficient_permissions_label: הרשאות לא מספיקות
       insufficient_permissions_desc: יש לוודא שלטוקן יש הרשאת קריאה בלבד
       network_issue_label: בעיית רשת
       network_issue_desc: יש לבדוק את החיבור לאינטרנט
       service_down_label: השירות מושבת
-      service_down_desc: ייתכן שה-API של Mercury אינו זמין באופן זמני
+      service_down_desc: ייתכן שהAPI של Mercury אינו זמין באופן זמני
       check_provider_settings: בדיקת הגדרות הספקים
     errors:
       unexpected_error: אירעה שגיאה לא צפויה. נא לנסות שוב מאוחר יותר.
     setup_required:
       title: נדרשת הגדרה של Mercury
-      api_token_not_configured: טוקן ה-API לא הוגדר
-      api_token_description: לפני שאפשר לחבר חשבונות Mercury, צריך להגדיר את טוקן ה-API של Mercury.
+      api_token_not_configured: טוקן הAPI לא הוגדר
+      api_token_description: לפני שאפשר לחבר חשבונות Mercury, צריך להגדיר את טוקן הAPI של Mercury.
       setup_steps_title: "שלבי ההגדרה:"
       setup_step_1_html: "יש לעבור אל <strong>הגדרות ← ספקים</strong>"
       setup_step_2_html: "יש לאתר את האזור <strong>Mercury</strong>"
-      setup_step_3: יש להזין את טוקן ה-API של Mercury
+      setup_step_3: יש להזין את טוקן הAPI של Mercury
       setup_step_4: יש לחזור לכאן כדי לחבר את החשבונות
       go_to_provider_settings: מעבר להגדרות הספקים
     create:
-      success: החיבור ל-Mercury נוצר בהצלחה
+      success: החיבור לMercury נוצר בהצלחה
     destroy:
-      success: החיבור ל-Mercury הוסר
+      success: החיבור לMercury הוסר
     index:
       title: חיבורי Mercury
     loading:
@@ -87,9 +87,9 @@ he:
         create_token: יש ליצור טוקן API חדש עם הרשאת ״Read Only״ (קריאה בלבד)
         open_tokens: יש לעבור אל Settings > Developer > API Tokens
         sign_in_html: "יש לגשת אל %{link} ולהיכנס לחשבון שרוצים לחבר"
-        whitelist_ip_html: "<strong>חשוב:</strong> יש להוסיף את כתובת ה-IP של השרת שלך לרשימת הכתובות המורשות (whitelist) של הטוקן"
+        whitelist_ip_html: "<strong>חשוב:</strong> יש להוסיף את כתובת הIP של השרת שלך לרשימת הכתובות המורשות (whitelist) של הטוקן"
       keep_token_placeholder: יש להשאיר ריק כדי לשמור את הטוקן הנוכחי
-      sandbox_note_html: "לכל כניסה או טוקן API של Mercury שרוצים לסנכרן, יש ליצור חיבור נפרד עם שם משלו. לבדיקות בסביבת Sandbox יש להזין <code>https://api-sandbox.mercury.com/api/v1</code> ככתובת הבסיס. Mercury מחייבת אישור מראש של כתובות IP, ולכן צריך להוסיף את כתובת ה-IP שלך בלוח הבקרה של Mercury."
+      sandbox_note_html: "לכל כניסה או טוקן API של Mercury שרוצים לסנכרן, יש ליצור חיבור נפרד עם שם משלו. לבדיקות בסביבת Sandbox יש להזין <code>https://api-sandbox.mercury.com/api/v1</code> ככתובת הבסיס. Mercury מחייבת אישור מראש של כתובות IP, ולכן צריך להוסיף את כתובת הIP שלך בלוח הבקרה של Mercury."
       setup_accounts: הגדרת חשבונות
       setup_title: "הוראות הגדרה:"
       sync: סנכרון
@@ -105,13 +105,13 @@ he:
       accounts_selected: חשבונות נבחרו
       api_error: "שגיאת API: %{message}"
       cancel: ביטול
-      configure_name_in_mercury: לא ניתן לייבא - יש להגדיר שם לחשבון ב-Mercury
+      configure_name_in_mercury: לא ניתן לייבא - יש להגדיר שם לחשבון בMercury
       credit_accounts_temporarily_unavailable: חשבונות האשראי של Mercury אינם זמינים באופן זמני. נא לנסות שוב.
-      description: יש לבחור את החשבונות שרוצים לחבר לחשבון שלך ב-%{product_name}.
+      description: יש לבחור את החשבונות שרוצים לחבר לחשבון שלך ב%{product_name}.
       link_accounts: חיבור החשבונות שנבחרו
-      no_accounts_found: לא נמצאו חשבונות. יש לבדוק את הגדרת טוקן ה-API.
-      no_api_token: טוקן ה-API של Mercury לא הוגדר. יש להגדיר אותו בהגדרות.
-      no_credentials_configured: יש להגדיר קודם את טוקן ה-API של Mercury בהגדרות הספקים.
+      no_accounts_found: לא נמצאו חשבונות. יש לבדוק את הגדרת טוקן הAPI.
+      no_api_token: טוקן הAPI של Mercury לא הוגדר. יש להגדיר אותו בהגדרות.
+      no_credentials_configured: יש להגדיר קודם את טוקן הAPI של Mercury בהגדרות הספקים.
       no_name_placeholder: "(ללא שם)"
       select_connection: יש לבחור חיבור Mercury בהגדרות הספקים.
       title: בחירת חשבונות Mercury
@@ -121,15 +121,15 @@ he:
       all_accounts_already_linked: כל חשבונות Mercury כבר מחוברים
       api_error: "שגיאת API: %{message}"
       cancel: ביטול
-      configure_name_in_mercury: לא ניתן לייבא - יש להגדיר שם לחשבון ב-Mercury
+      configure_name_in_mercury: לא ניתן לייבא - יש להגדיר שם לחשבון בMercury
       description: יש לבחור חשבון Mercury לחיבור לחשבון הזה. התנועות יסונכרנו וכפילויות יוסרו אוטומטית.
       link_account: חיבור חשבון
       no_account_specified: לא צוין חשבון
-      no_api_token: טוקן ה-API של Mercury לא הוגדר. יש להגדיר אותו בהגדרות.
-      no_credentials_configured: יש להגדיר קודם את טוקן ה-API של Mercury בהגדרות הספקים.
+      no_api_token: טוקן הAPI של Mercury לא הוגדר. יש להגדיר אותו בהגדרות.
+      no_credentials_configured: יש להגדיר קודם את טוקן הAPI של Mercury בהגדרות הספקים.
       no_name_placeholder: "(ללא שם)"
       select_connection: יש לבחור חיבור Mercury בהגדרות הספקים.
-      title: "חיבור החשבון %{account_name} ל-Mercury"
+      title: "חיבור החשבון %{account_name} לMercury"
       unexpected_error: אירעה שגיאה לא צפויה. נא לנסות שוב מאוחר יותר.
     link_existing_account:
       account_already_linked: החשבון הזה כבר מחובר לספק
@@ -138,17 +138,17 @@ he:
       missing_parameters: חסרים פרמטרים נדרשים
       no_account_specified: לא צוין חשבון
       no_api_token: לא נמצא טוקן API של Mercury. יש להגדיר אותו בהגדרות הספקים.
-      provider_account_already_linked: חשבון ה-Mercury הזה כבר מחובר לחשבון אחר
+      provider_account_already_linked: חשבון הMercury הזה כבר מחובר לחשבון אחר
       provider_account_not_found: חשבון Mercury לא נמצא
       select_connection: יש לבחור חיבור Mercury לפני שמחברים חשבונות.
-      success: "החשבון %{account_name} חובר בהצלחה ל-Mercury"
+      success: "החשבון %{account_name} חובר בהצלחה לMercury"
     setup_accounts:
       account_type_label: "סוג חשבון:"
-      all_accounts_linked: "כל החשבונות שלך ב-Mercury כבר הוגדרו."
+      all_accounts_linked: "כל החשבונות שלך בMercury כבר הוגדרו."
       api_error: "שגיאת API: %{message}"
       fetch_failed: "אחזור החשבונות נכשל"
       no_accounts_to_setup: "אין חשבונות להגדרה"
-      no_api_token: "טוקן ה-API של Mercury לא הוגדר. יש לבדוק את הגדרות החיבור."
+      no_api_token: "טוקן הAPI של Mercury לא הוגדר. יש לבדוק את הגדרות החיבור."
       account_types:
         skip: דילוג על החשבון הזה
         depository: חשבון עו״ש או חיסכון
@@ -157,7 +157,7 @@ he:
         loan: הלוואה או משכנתא
         other_asset: נכס אחר
       subtype_labels:
-        depository: "תת-סוג חשבון:"
+        depository: "תת סוג חשבון:"
         credit_card: ""
         investment: "סוג השקעה:"
         loan: "סוג הלוואה:"
@@ -200,7 +200,7 @@ he:
       subtitle: יש לבחור את סוג החשבון המתאים לכל אחד מהחשבונות שיובאו
       sync_start_date_help: יש לבחור כמה זמן אחורה לסנכרן את היסטוריית התנועות. זמינה היסטוריה של עד 3 שנים.
       sync_start_date_label: "סנכרון תנועות החל מתאריך:"
-      title: הגדרת החשבונות שלך ב-Mercury
+      title: הגדרת החשבונות שלך בMercury
     complete_account_setup:
       all_skipped: "בוצע דילוג על כל החשבונות. לא נוצרו חשבונות."
       creation_failed: "יצירת החשבונות נכשלה: %{error}"
@@ -212,7 +212,7 @@ he:
       unexpected_error: אירעה שגיאה לא צפויה
     subtype_select:
       placeholder:
-        subtype: בחירת תת-סוג
+        subtype: בחירת תת סוג
         type: בחירת סוג
     sync:
       success: הסנכרון התחיל
@@ -231,14 +231,14 @@ he:
         other: "%{count} חשבונות דורשים הגדרה..."
       calculating_balances: חישוב יתרות...
       checking_account_configuration: בדיקת הגדרות החשבונות...
-      credentials_invalid: טוקן ה-API של Mercury או הרשאות החשבון אינם תקינים
+      credentials_invalid: טוקן הAPI של Mercury או הרשאות החשבון אינם תקינים
       failed: הסנכרון נכשל. נא לנסות שוב או לפנות לתמיכה.
-      import_failed: הייבוא מ-Mercury נכשל.
-      import_failed_with_error: "הייבוא מ-Mercury נכשל: %{error}"
-      importing_accounts: ייבוא חשבונות מ-Mercury...
+      import_failed: הייבוא מMercury נכשל.
+      import_failed_with_error: "הייבוא מMercury נכשל: %{error}"
+      importing_accounts: ייבוא חשבונות מMercury...
       processing_transactions: עיבוד תנועות...
       transactions_failed:
         one: "ייבוא התנועות נכשל בחשבון Mercury אחד."
         other: "ייבוא התנועות נכשל ב-%{count} חשבונות Mercury."
     update:
-      success: החיבור ל-Mercury עודכן
+      success: החיבור לMercury עודכן

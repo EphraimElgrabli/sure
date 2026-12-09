@@ -22,10 +22,10 @@ he:
         other: "%{count} חשבונות דורשים הגדרה..."
       calculating_balances: חישוב יתרות...
       checking_account_configuration: בדיקת הגדרות החשבונות...
-      credentials_invalid: מפתח ה-API של Lunch Flow או הרשאות החשבון אינם תקינים
+      credentials_invalid: מפתח הAPI של Lunch Flow או הרשאות החשבון אינם תקינים
       failed: הסנכרון נכשל. נא לנסות שוב או לפנות לתמיכה.
-      import_failed: הייבוא מ-Lunch Flow נכשל.
-      importing_accounts: ייבוא חשבונות מ-Lunchflow...
+      import_failed: הייבוא מLunch Flow נכשל.
+      importing_accounts: ייבוא חשבונות מLunchflow...
       processing_transactions: עיבוד תנועות ואחזקות...
       accounts_failed:
         one: "ייבוא Lunchflow: העדכון של חשבון אחד נכשל"
@@ -35,33 +35,33 @@ he:
         one: "ייבוא Lunchflow: אחזור התנועות נכשל בחשבון אחד"
         other: "ייבוא Lunchflow: אחזור התנועות נכשל ב-%{count} חשבונות"
     api_error:
-      title: שגיאה בחיבור ל-Lunch Flow
-      unable_to_connect: לא ניתן להתחבר ל-Lunch Flow
+      title: שגיאה בחיבור לLunch Flow
+      unable_to_connect: לא ניתן להתחבר לLunch Flow
       common_issues: "בעיות נפוצות:"
       invalid_api_key_label: מפתח API לא תקין
-      invalid_api_key_desc: יש לבדוק את מפתח ה-API בהגדרות הספקים
+      invalid_api_key_desc: יש לבדוק את מפתח הAPI בהגדרות הספקים
       expired_credentials_label: תוקף פרטי הגישה פג
-      expired_credentials_desc: יש להפיק מפתח API חדש ב-Lunch Flow
+      expired_credentials_desc: יש להפיק מפתח API חדש בLunch Flow
       network_issue_label: בעיית רשת
       network_issue_desc: יש לבדוק את החיבור לאינטרנט
       service_down_label: השירות מושבת
-      service_down_desc: ייתכן שה-API של Lunch Flow אינו זמין באופן זמני
+      service_down_desc: ייתכן שהAPI של Lunch Flow אינו זמין באופן זמני
       check_provider_settings: בדיקת הגדרות הספקים
       unexpected_error: אירעה שגיאה לא צפויה. נא לנסות שוב מאוחר יותר.
     setup_required:
       title: נדרשת הגדרה של Lunch Flow
-      api_key_not_configured: מפתח ה-API לא הוגדר
-      api_key_description: לפני שאפשר לחבר חשבונות Lunch Flow, צריך להגדיר את מפתח ה-API של Lunch Flow.
+      api_key_not_configured: מפתח הAPI לא הוגדר
+      api_key_description: לפני שאפשר לחבר חשבונות Lunch Flow, צריך להגדיר את מפתח הAPI של Lunch Flow.
       setup_steps_title: "שלבי ההגדרה:"
       setup_step_1_html: "יש לעבור אל <strong>הגדרות ← ספקים</strong>"
       setup_step_2_html: "יש לאתר את האזור <strong>Lunch Flow</strong>"
-      setup_step_3: יש להזין את מפתח ה-API של Lunch Flow
+      setup_step_3: יש להזין את מפתח הAPI של Lunch Flow
       setup_step_4: יש לחזור לכאן כדי לחבר את החשבונות
       go_to_provider_settings: מעבר להגדרות הספקים
     create:
-      success: החיבור ל-Lunch Flow נוצר בהצלחה
+      success: החיבור לLunch Flow נוצר בהצלחה
     destroy:
-      success: החיבור ל-Lunch Flow הוסר
+      success: החיבור לLunch Flow הוסר
     index:
       title: חיבורי Lunch Flow
     loading:
@@ -78,7 +78,7 @@ he:
       invalid_account_type: סוג חשבון Lunch Flow שאינו נתמך
       link_failed: חיבור החשבונות נכשל
       no_accounts_selected: נא לבחור לפחות חשבון אחד
-      no_api_token: מפתח ה-API של Lunch Flow לא הוגדר. יש להגדיר אותו בהגדרות.
+      no_api_token: מפתח הAPI של Lunch Flow לא הוגדר. יש להגדיר אותו בהגדרות.
       partial_invalid: "חשבונות שחוברו בהצלחה: %{created_count}. חשבונות שכבר היו מחוברים: %{already_linked_count}. חשבונות עם שם לא תקין: %{invalid_count}"
       partial_success: "חשבונות שחוברו בהצלחה: %{created_count}. חשבונות שכבר היו מחוברים (%{already_linked_count}): %{already_linked_names}"
       select_connection: יש לבחור חיבור Lunch Flow לפני שמחברים חשבונות.
@@ -111,18 +111,18 @@ he:
       unlinked: לא מחוברים
     subtype_select:
       placeholder:
-        subtype: בחירת תת-סוג
+        subtype: בחירת תת סוג
         type: בחירת סוג
     select_accounts:
       accounts_selected: חשבונות נבחרו
       api_error: "שגיאת API: %{message}"
       cancel: ביטול
-      configure_name_in_lunchflow: לא ניתן לייבא - יש להגדיר שם לחשבון ב-Lunchflow
-      description: יש לבחור את החשבונות שרוצים לחבר לחשבון שלך ב-%{product_name}.
+      configure_name_in_lunchflow: לא ניתן לייבא - יש להגדיר שם לחשבון בLunchflow
+      description: יש לבחור את החשבונות שרוצים לחבר לחשבון שלך ב%{product_name}.
       link_accounts: חיבור החשבונות שנבחרו
-      no_accounts_found: לא נמצאו חשבונות. יש לבדוק את הגדרת מפתח ה-API.
-      no_api_token: מפתח ה-API של Lunch Flow לא הוגדר. יש להגדיר אותו בהגדרות.
-      no_credentials_configured: יש להגדיר קודם את מפתח ה-API של Lunch Flow בהגדרות הספקים.
+      no_accounts_found: לא נמצאו חשבונות. יש לבדוק את הגדרת מפתח הAPI.
+      no_api_token: מפתח הAPI של Lunch Flow לא הוגדר. יש להגדיר אותו בהגדרות.
+      no_credentials_configured: יש להגדיר קודם את מפתח הAPI של Lunch Flow בהגדרות הספקים.
       no_name_placeholder: "(ללא שם)"
       select_connection: יש לבחור חיבור Lunch Flow בהגדרות הספקים.
       title: בחירת חשבונות Lunch Flow
@@ -132,15 +132,15 @@ he:
       all_accounts_already_linked: כל חשבונות Lunch Flow כבר מחוברים
       api_error: "שגיאת API: %{message}"
       cancel: ביטול
-      configure_name_in_lunchflow: לא ניתן לייבא - יש להגדיר שם לחשבון ב-Lunchflow
+      configure_name_in_lunchflow: לא ניתן לייבא - יש להגדיר שם לחשבון בLunchflow
       description: יש לבחור חשבון Lunch Flow לחיבור לחשבון הזה. התנועות יסונכרנו וכפילויות יוסרו אוטומטית.
       link_account: חיבור חשבון
       no_account_specified: לא צוין חשבון
-      no_api_token: מפתח ה-API של Lunch Flow לא הוגדר. יש להגדיר אותו בהגדרות.
-      no_credentials_configured: יש להגדיר קודם את מפתח ה-API של Lunch Flow בהגדרות הספקים.
+      no_api_token: מפתח הAPI של Lunch Flow לא הוגדר. יש להגדיר אותו בהגדרות.
+      no_credentials_configured: יש להגדיר קודם את מפתח הAPI של Lunch Flow בהגדרות הספקים.
       no_name_placeholder: "(ללא שם)"
       select_connection: יש לבחור חיבור Lunch Flow בהגדרות הספקים.
-      title: "חיבור החשבון %{account_name} ל-Lunch Flow"
+      title: "חיבור החשבון %{account_name} לLunch Flow"
       unexpected_error: אירעה שגיאה לא צפויה. נא לנסות שוב מאוחר יותר.
     link_existing_account:
       account_already_linked: החשבון הזה כבר מחובר לספק
@@ -148,18 +148,18 @@ he:
       invalid_account_name: לא ניתן לחבר חשבון ללא שם
       missing_parameters: חסרים פרמטרים נדרשים
       no_account_specified: לא צוין חשבון
-      no_api_token: מפתח ה-API של Lunch Flow לא הוגדר. יש להגדיר אותו בהגדרות.
-      provider_account_already_linked: חשבון ה-Lunch Flow הזה כבר מחובר לחשבון אחר
+      no_api_token: מפתח הAPI של Lunch Flow לא הוגדר. יש להגדיר אותו בהגדרות.
+      provider_account_already_linked: חשבון הLunch Flow הזה כבר מחובר לחשבון אחר
       provider_account_not_found: חשבון Lunch Flow לא נמצא
       select_connection: יש לבחור חיבור Lunch Flow לפני שמחברים חשבונות.
-      success: "החשבון %{account_name} חובר בהצלחה ל-Lunch Flow"
+      success: "החשבון %{account_name} חובר בהצלחה לLunch Flow"
     setup_accounts:
       account_type_label: "סוג חשבון:"
-      all_accounts_linked: "כל החשבונות שלך ב-Lunch Flow כבר הוגדרו."
+      all_accounts_linked: "כל החשבונות שלך בLunch Flow כבר הוגדרו."
       api_error: "שגיאת API: %{message}"
       fetch_failed: "אחזור החשבונות נכשל"
       no_accounts_to_setup: "אין חשבונות להגדרה"
-      no_api_token: "מפתח ה-API של Lunch Flow לא הוגדר. יש לבדוק את הגדרות החיבור."
+      no_api_token: "מפתח הAPI של Lunch Flow לא הוגדר. יש לבדוק את הגדרות החיבור."
       page_title: הגדרת חשבונות Lunch Flow
       account_types:
         skip: דילוג על החשבון הזה
@@ -169,7 +169,7 @@ he:
         loan: הלוואה או משכנתא
         other_asset: נכס אחר
       subtype_labels:
-        depository: "תת-סוג חשבון:"
+        depository: "תת סוג חשבון:"
         credit_card: ""
         investment: "סוג השקעה:"
         loan: "סוג הלוואה:"
@@ -212,7 +212,7 @@ he:
       subtitle: יש לבחור את סוג החשבון המתאים לכל אחד מהחשבונות שיובאו
       sync_start_date_help: יש לבחור כמה זמן אחורה לסנכרן את היסטוריית התנועות. זמינה היסטוריה של עד 3 שנים.
       sync_start_date_label: "סנכרון תנועות החל מתאריך:"
-      title: הגדרת החשבונות שלך ב-Lunch Flow
+      title: הגדרת החשבונות שלך בLunch Flow
     complete_account_setup:
       all_skipped: "בוצע דילוג על כל החשבונות. לא נוצרו חשבונות."
       creation_failed: "יצירת החשבונות נכשלה: %{error}"
@@ -225,4 +225,4 @@ he:
     sync:
       success: הסנכרון התחיל
     update:
-      success: החיבור ל-Lunch Flow עודכן
+      success: החיבור לLunch Flow עודכן
