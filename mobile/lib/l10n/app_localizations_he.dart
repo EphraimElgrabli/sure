@@ -127,7 +127,7 @@ class AppLocalizationsHe extends AppLocalizations {
   String get chatListEmpty => 'אין עדיין צ׳אטים';
 
   @override
-  String get chatListEmptySubtitle => 'אפשר להתחיל שיחה עם עוזר ה-AI שלך';
+  String get chatListEmptySubtitle => 'אפשר להתחיל שיחה עם עוזר הAI שלך';
 
   @override
   String get chatListDeleteTitle => 'מחיקת צ׳אט';
@@ -644,7 +644,7 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get settingsProxyHeadersNote =>
-      'האפליקציה שולחת את הכותרות עם בקשות ה-API. ייתכן שדפי SSO בדפדפן חיצוני לא יקבלו אותן.';
+      'האפליקציה שולחת את הכותרות עם בקשות הAPI. ייתכן שדפי SSO בדפדפן חיצוני לא יקבלו אותן.';
 
   @override
   String get settingsProxyHeadersSaved => 'כותרות הפרוקסי נשמרו';
@@ -768,7 +768,7 @@ class AppLocalizationsHe extends AppLocalizations {
   String get loginSignUpSuffix => '!';
 
   @override
-  String get loginMfaInfo => 'אימות דו-שלבי פעיל. נא להזין את הקוד.';
+  String get loginMfaInfo => 'אימות דו שלבי פעיל. נא להזין את הקוד.';
 
   @override
   String get loginMfaCodeRequired => 'נא להזין קוד אימות';
@@ -918,7 +918,7 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get navEnableAiChatContent =>
-      'צ׳אט ה-AI כבוי כרגע בהגדרות החשבון שלך. להפעיל אותו עכשיו?';
+      'צ׳אט הAI כבוי כרגע בהגדרות החשבון שלך. להפעיל אותו עכשיו?';
 
   @override
   String get navEnableAiChatNotNow => 'לא עכשיו';
@@ -927,7 +927,7 @@ class AppLocalizationsHe extends AppLocalizations {
   String get navEnableAiChatConfirm => 'הפעלת AI';
 
   @override
-  String get navEnableAiChatFailed => 'לא ניתן להפעיל את ה-AI כרגע.';
+  String get navEnableAiChatFailed => 'לא ניתן להפעיל את הAI כרגע.';
 
   @override
   String get transactionsListEditTooltip => 'עריכת תנועה';
@@ -997,14 +997,14 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get backendConfigUrlScheme =>
-      'הכתובת חייבת להתחיל ב-http://\u200E או ב-https://\u200E';
+      'הכתובת חייבת להתחיל בhttp://\u200E או בhttps://\u200E';
 
   @override
   String get backendConfigUrlInvalid => 'נא להזין כתובת תקינה';
 
   @override
   String get backendConfigHeadersHelp =>
-      'האפליקציה שולחת את הכותרות עם בקשות ה-API. ייתכן שדפי SSO בדפדפן חיצוני לא יקבלו אותן.';
+      'האפליקציה שולחת את הכותרות עם בקשות הAPI. ייתכן שדפי SSO בדפדפן חיצוני לא יקבלו אותן.';
 
   @override
   String get recentTransactionsUnknownAccount => 'חשבון לא מוכר';
@@ -1136,11 +1136,11 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get budgetsNoBudgetMessage =>
-      'תקציבים נוצרים ב-Sure בדפדפן. כדי להגדיר תקציב לחודש הזה, יש לפתוח שם את \"תקציבים\".';
+      'תקציבים נוצרים בSure בדפדפן. כדי להגדיר תקציב לחודש הזה, יש לפתוח שם את \"תקציבים\".';
 
   @override
   String get budgetsNotSetUpMessage =>
-      'עדיין לא הוגדרו תקרות הוצאה לחודש הזה. אפשר להגדיר אותן ב-Sure בדפדפן.';
+      'עדיין לא הוגדרו תקרות הוצאה לחודש הזה. אפשר להגדיר אותן בSure בדפדפן.';
 
   @override
   String get budgetsNoCategories => 'אין החודש קטגוריות מתוקצבות או הוצאות.';
