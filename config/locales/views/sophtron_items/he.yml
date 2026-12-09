@@ -6,35 +6,35 @@ he:
     new:
       title: חיבור Sophtron
       user_id: מזהה משתמש
-      user_id_placeholder: הדבקת מזהה המשתמש שלך ב-Sophtron
+      user_id_placeholder: הדבקת מזהה המשתמש שלך בSophtron
       access_key: Access Key
-      access_key_placeholder: הדבקת ה-Access Key שלך מ-Sophtron
+      access_key_placeholder: הדבקת הAccess Key שלך מSophtron
       connect: חיבור
       cancel: ביטול
     create:
-      success: החיבור ל-Sophtron נוצר בהצלחה
+      success: החיבור לSophtron נוצר בהצלחה
     destroy:
-      success: החיבור ל-Sophtron הוסר
+      success: החיבור לSophtron הוסר
     update:
-      success: החיבור ל-Sophtron עודכן בהצלחה! החשבונות שלך מתחברים מחדש.
+      success: החיבור לSophtron עודכן בהצלחה! החשבונות שלך מתחברים מחדש.
       errors:
         blank_user_id: נא להזין מזהה משתמש של Sophtron.
-        invalid_user_id: מזהה המשתמש אינו תקין. יש לוודא שהמזהה המלא הועתק מ-Sophtron.
+        invalid_user_id: מזהה המשתמש אינו תקין. יש לוודא שהמזהה המלא הועתק מSophtron.
         user_id_compromised: ייתכן שמזהה המשתמש נחשף, שתוקפו פג או שכבר נעשה בו שימוש. יש ליצור מזהה חדש.
         blank_access_key: נא להזין Access Key של Sophtron.
-        invalid_access_key: ה-Access Key אינו תקין. יש לוודא שהמפתח המלא הועתק מ-Sophtron.
-        access_key_compromised: ייתכן שה-Access Key נחשף, שתוקפו פג או שכבר נעשה בו שימוש. יש ליצור מפתח חדש.
+        invalid_access_key: הAccess Key אינו תקין. יש לוודא שהמפתח המלא הועתק מSophtron.
+        access_key_compromised: ייתכן שהAccess Key נחשף, שתוקפו פג או שכבר נעשה בו שימוש. יש ליצור מפתח חדש.
         update_failed: "עדכון החיבור נכשל: %{message}"
         unexpected: אירעה שגיאה לא צפויה. נא לנסות שוב או לפנות לתמיכה.
     edit:
       user_id:
-        label: "מזהה משתמש ב-Sophtron:"
-        placeholder: "הדבקת מזהה המשתמש שלך ב-Sophtron כאן..."
+        label: "מזהה משתמש בSophtron:"
+        placeholder: "הדבקת מזהה המשתמש שלך בSophtron כאן..."
         help_text: "מזהה המשתמש אמור להיות מחרוזת ארוכה שמתחילה באותיות ובספרות"
       access_key:
         label: "Access Key של Sophtron:"
-        placeholder: "הדבקת ה-Access Key שלך מ-Sophtron כאן..."
-        help_text: "ה-Access Key אמור להיות מחרוזת ארוכה שמתחילה באותיות ובספרות"
+        placeholder: "הדבקת הAccess Key שלך מSophtron כאן..."
+        help_text: "הAccess Key אמור להיות מחרוזת ארוכה שמתחילה באותיות ובספרות"
     index:
       title: חיבורי Sophtron
     loading:
@@ -44,7 +44,7 @@ he:
       all_already_linked:
         one: "החשבון שנבחר (%{names}) כבר מחובר"
         other: "כל %{count} החשבונות שנבחרו כבר מחוברים: %{names}"
-      api_error: "שגיאת חיבור ל-API"
+      api_error: "שגיאת חיבור לAPI"
       invalid_account_names:
         one: "לא ניתן לחבר חשבון ללא שם"
         other: "לא ניתן לחבר %{count} חשבונות ללא שם"
@@ -55,10 +55,10 @@ he:
       success:
         one: "חשבון אחד חובר בהצלחה"
         other: "%{count} חשבונות חוברו בהצלחה"
-      no_credentials_configured: "קודם יש להגדיר בהגדרות הספקים את מזהה המשתמש ואת ה-Access Key של ה-API של Sophtron."
-      no_accounts_found: לא נמצאו חשבונות. נא לבדוק את הגדרת מפתח ה-API.
-      no_access_key: ה-Access Key של Sophtron לא הוגדר. יש להגדיר אותו בהגדרות.
-      no_user_id: מזהה המשתמש ב-Sophtron לא הוגדר. יש להגדיר אותו בהגדרות.
+      no_credentials_configured: "קודם יש להגדיר בהגדרות הספקים את מזהה המשתמש ואת הAccess Key של הAPI של Sophtron."
+      no_accounts_found: לא נמצאו חשבונות. נא לבדוק את הגדרת מפתח הAPI.
+      no_access_key: הAccess Key של Sophtron לא הוגדר. יש להגדיר אותו בהגדרות.
+      no_user_id: מזהה המשתמש בSophtron לא הוגדר. יש להגדיר אותו בהגדרות.
       no_institution_connected: קודם יש לחבר בנק באמצעות Sophtron.
     connect:
       cancel: ביטול
@@ -76,16 +76,16 @@ he:
       api_error: "החיבור דרך Sophtron נכשל: %{message}"
       missing_parameters: יש לבחור מוסד פיננסי ולהזין את פרטי הכניסה לבנק.
     connection_status:
-      api_error: "שגיאת חיבור ל-API: %{message}"
+      api_error: "שגיאת חיבור לAPI: %{message}"
       attempt: "ניסיון %{attempt} מתוך %{max}"
       check_again: בדיקה נוספת
       failed: Sophtron לא הצליחה להשלים את החיבור למוסד הפיננסי הזה.
-      failed_timeout: ב-Sophtron תם זמן ההמתנה בעוד המוסד הפיננסי משלים את הכניסה.
+      failed_timeout: בSophtron תם זמן ההמתנה בעוד המוסד הפיננסי משלים את הכניסה.
       timeout: Sophtron לא השלימה את החיבור בזמן הצפוי. אפשר לבדוק שוב, או לנסות להתחבר מחדש מאוחר יותר.
       title: מתבצע חיבור דרך Sophtron
       waiting: Sophtron עדיין מתחברת למוסד הפיננסי שלך.
     mfa:
-      captcha: הטקסט שמופיע ב-CAPTCHA
+      captcha: הטקסט שמופיע בCAPTCHA
       captcha_alt: תמונת CAPTCHA של Sophtron
       phone_confirmed: אישרתי בטלפון
       submit: שליחה
@@ -108,7 +108,7 @@ he:
       manual_sync_action_for: "מעבר לסנכרון ידני עבור %{institution}"
       automatic_sync_for: "מעבר לסנכרון אוטומטי עבור %{institution}"
       setup_action: הגדרת חשבונות חדשים
-      setup_description: "%{linked} מתוך %{total} חשבונות מחוברים. יש לבחור סוג חשבון לכל חשבון חדש שיובא מ-Sophtron."
+      setup_description: "%{linked} מתוך %{total} חשבונות מחוברים. יש לבחור סוג חשבון לכל חשבון חדש שיובא מSophtron."
       setup_needed: חשבונות חדשים מוכנים להגדרה
       status: "סנכרון אחרון לפני %{timestamp}"
       status_never: טרם בוצע סנכרון
@@ -119,62 +119,62 @@ he:
       unlinked: לא מחוברים
     preload_accounts:
       preload_accounts: טעינת חשבונות מראש
-      api_error: "שגיאת חיבור ל-API"
+      api_error: "שגיאת חיבור לAPI"
       unexpected_error: "אירעה שגיאה לא צפויה"
-      no_credentials_configured: "קודם יש להגדיר בהגדרות הספקים את מזהה המשתמש ואת ה-Access Key של ה-API של Sophtron."
-      no_accounts_found: לא נמצאו חשבונות. נא לבדוק את הגדרת מפתח ה-API.
-      no_access_key: ה-Access Key של Sophtron לא הוגדר. יש להגדיר אותו בהגדרות.
-      no_user_id: מזהה המשתמש ב-Sophtron לא הוגדר. יש להגדיר אותו בהגדרות.
+      no_credentials_configured: "קודם יש להגדיר בהגדרות הספקים את מזהה המשתמש ואת הAccess Key של הAPI של Sophtron."
+      no_accounts_found: לא נמצאו חשבונות. נא לבדוק את הגדרת מפתח הAPI.
+      no_access_key: הAccess Key של Sophtron לא הוגדר. יש להגדיר אותו בהגדרות.
+      no_user_id: מזהה המשתמש בSophtron לא הוגדר. יש להגדיר אותו בהגדרות.
     select_accounts:
       accounts_selected: חשבונות נבחרו
-      api_error: "שגיאת חיבור ל-API"
+      api_error: "שגיאת חיבור לAPI"
       unexpected_error: "אירעה שגיאה לא צפויה"
       cancel: ביטול
-      configure_name_in_sophtron: לא ניתן לייבא - יש להגדיר שם לחשבון ב-Sophtron
-      description: יש לבחור את החשבונות לחיבור לחשבון שלך ב-%{product_name}.
+      configure_name_in_sophtron: לא ניתן לייבא - יש להגדיר שם לחשבון בSophtron
+      description: יש לבחור את החשבונות לחיבור לחשבון שלך ב%{product_name}.
       link_accounts: חיבור החשבונות שנבחרו
-      no_accounts_found: לא נמצאו חשבונות. נא לבדוק את הגדרת מפתח ה-API.
-      no_access_key: ה-Access Key של Sophtron לא הוגדר. יש להגדיר אותו בהגדרות.
-      no_user_id: מזהה המשתמש ב-Sophtron לא הוגדר. יש להגדיר אותו בהגדרות.
-      no_credentials_configured: "קודם יש להגדיר בהגדרות הספקים את מזהה המשתמש ואת ה-Access Key של ה-API של Sophtron."
+      no_accounts_found: לא נמצאו חשבונות. נא לבדוק את הגדרת מפתח הAPI.
+      no_access_key: הAccess Key של Sophtron לא הוגדר. יש להגדיר אותו בהגדרות.
+      no_user_id: מזהה המשתמש בSophtron לא הוגדר. יש להגדיר אותו בהגדרות.
+      no_credentials_configured: "קודם יש להגדיר בהגדרות הספקים את מזהה המשתמש ואת הAccess Key של הAPI של Sophtron."
       no_institution_connected: קודם יש לחבר בנק באמצעות Sophtron.
       no_name_placeholder: "(ללא שם)"
       title: בחירת חשבונות Sophtron
     select_existing_account:
       account_already_linked: החשבון הזה כבר מחובר לספק
       all_accounts_already_linked: כל חשבונות Sophtron כבר מחוברים
-      api_error: "שגיאת חיבור ל-API"
+      api_error: "שגיאת חיבור לAPI"
       cancel: ביטול
-      configure_name_in_sophtron: לא ניתן לייבא - יש להגדיר שם לחשבון ב-Sophtron
+      configure_name_in_sophtron: לא ניתן לייבא - יש להגדיר שם לחשבון בSophtron
       description: יש לבחור חשבון Sophtron לחיבור לחשבון הזה. התנועות יסונכרנו וכפילויות יוסרו אוטומטית.
       link_account: חיבור חשבון
       no_account_specified: לא צוין חשבון
-      no_accounts_found: לא נמצאו חשבונות Sophtron. נא לבדוק את הגדרת מפתח ה-API.
-      no_access_key: ה-Access Key של Sophtron לא הוגדר. יש להגדיר אותו בהגדרות.
-      no_user_id: מזהה המשתמש ב-Sophtron לא הוגדר. יש להגדיר אותו בהגדרות.
+      no_accounts_found: לא נמצאו חשבונות Sophtron. נא לבדוק את הגדרת מפתח הAPI.
+      no_access_key: הAccess Key של Sophtron לא הוגדר. יש להגדיר אותו בהגדרות.
+      no_user_id: מזהה המשתמש בSophtron לא הוגדר. יש להגדיר אותו בהגדרות.
       no_institution_connected: קודם יש לחבר בנק באמצעות Sophtron.
       no_name_placeholder: "(ללא שם)"
-      title: "חיבור החשבון %{account_name} ל-Sophtron"
+      title: "חיבור החשבון %{account_name} לSophtron"
       unexpected_error: "אירעה שגיאה לא צפויה"
     link_existing_account:
       account_already_linked: החשבון הזה כבר מחובר לספק
-      api_error: "שגיאת חיבור ל-API"
+      api_error: "שגיאת חיבור לAPI"
       unexpected_error: "אירעה שגיאה לא צפויה"
       invalid_account_name: לא ניתן לחבר חשבון ללא שם
-      sophtron_account_already_linked: החשבון הזה ב-Sophtron כבר מחובר לחשבון אחר
+      sophtron_account_already_linked: החשבון הזה בSophtron כבר מחובר לחשבון אחר
       sophtron_account_not_found: חשבון Sophtron לא נמצא
       missing_parameters: חסרים פרמטרים נדרשים
       no_institution_connected: קודם יש לחבר בנק באמצעות Sophtron.
-      success: "החשבון %{account_name} חובר בהצלחה ל-Sophtron"
+      success: "החשבון %{account_name} חובר בהצלחה לSophtron"
     setup_accounts:
       account_type_label: "סוג חשבון:"
       all_accounts_linked: "כל חשבונות Sophtron שלך כבר הוגדרו."
-      api_error: "שגיאת חיבור ל-API"
+      api_error: "שגיאת חיבור לAPI"
       unexpected_error: "אירעה שגיאה לא צפויה"
       fetch_failed: "אחזור החשבונות נכשל"
       no_accounts_to_setup: "אין חשבונות להגדרה"
-      no_access_key: "ה-Access Key של Sophtron לא הוגדר. נא לבדוק את הגדרות החיבור."
-      no_user_id: "מזהה המשתמש ב-Sophtron לא הוגדר. נא לבדוק את הגדרות החיבור."
+      no_access_key: "הAccess Key של Sophtron לא הוגדר. נא לבדוק את הגדרות החיבור."
+      no_user_id: "מזהה המשתמש בSophtron לא הוגדר. נא לבדוק את הגדרות החיבור."
       no_institution_connected: "המוסד הפיננסי עדיין לא מחובר דרך Sophtron."
       account_types:
         skip: דילוג על החשבון הזה
@@ -184,7 +184,7 @@ he:
         loan: הלוואה או משכנתא
         other_asset: נכס אחר
       subtype_labels:
-        depository: "תת-סוג חשבון:"
+        depository: "תת סוג חשבון:"
         credit_card: ""
         investment: "סוג השקעה:"
         loan: "סוג הלוואה:"
@@ -205,7 +205,7 @@ he:
     complete_account_setup:
       all_skipped: "בוצע דילוג על כל החשבונות. לא נוצרו חשבונות."
       creation_failed: "יצירת החשבונות נכשלה"
-      api_error: "שגיאת חיבור ל-API"
+      api_error: "שגיאת חיבור לAPI"
       unexpected_error: "אירעה שגיאה לא צפויה"
       no_accounts: "אין חשבונות להגדרה."
       success: "חשבונות שנוצרו בהצלחה: %{count}."
@@ -213,67 +213,67 @@ he:
       already_running: סנכרון ידני של Sophtron כבר מתבצע.
       api_error: "הסנכרון הידני של Sophtron נכשל: %{message}"
       failed: הסנכרון הידני של Sophtron נכשל
-      no_linked_accounts: למוסד הפיננסי הזה ב-Sophtron אין חשבונות מחוברים לסנכרון.
+      no_linked_accounts: למוסד הפיננסי הזה בSophtron אין חשבונות מחוברים לסנכרון.
       processing_failed: בסנכרון הידני של Sophtron לא ניתן היה לעבד את התנועות המעודכנות.
       success: הסנכרון התחיל
     toggle_manual_sync:
-      success_disabled: המוסד הפיננסי ב-Sophtron יסתנכרן אוטומטית.
-      success_enabled: המוסד הפיננסי ב-Sophtron דורש מעכשיו סנכרון ידני.
+      success_disabled: המוסד הפיננסי בSophtron יסתנכרן אוטומטית.
+      success_enabled: המוסד הפיננסי בSophtron דורש מעכשיו סנכרון ידני.
     manual_sync_complete:
       close: סגירה
       description: עדכון יתרות החשבונות יסתיים ברקע.
-      message: התנועות הורדו לאחר האימות ב-Sophtron.
+      message: התנועות הורדו לאחר האימות בSophtron.
       title: הסנכרון של Sophtron התחיל
     sophtron_setup_required:
       title: נדרשת הגדרה של Sophtron
       message: >
-        כדי להשלים את הגדרת החיבור ל-Sophtron, יש לעבור לעמוד הגדרות הספקים ולפעול לפי ההוראות למתן הרשאה ולהגדרת החיבור.
+        כדי להשלים את הגדרת החיבור לSophtron, יש לעבור לעמוד הגדרות הספקים ולפעול לפי ההוראות למתן הרשאה ולהגדרת החיבור.
       go_to_provider_settings: מעבר להגדרות הספקים
-      heading: "מזהה המשתמש וה-Access Key לא הוגדרו"
-      description: "לפני שאפשר לחבר חשבונות Sophtron, צריך להגדיר את מזהה המשתמש ואת ה-Access Key שלך ב-Sophtron."
+      heading: "מזהה המשתמש והAccess Key לא הוגדרו"
+      description: "לפני שאפשר לחבר חשבונות Sophtron, צריך להגדיר את מזהה המשתמש ואת הAccess Key שלך בSophtron."
       setup_steps_title: "שלבי ההגדרה:"
       step_1_html: "יש לעבור אל <strong>הגדרות ← ספקי סנכרון בנקים</strong>"
       step_2_html: "יש לאתר את המקטע <strong>Sophtron</strong>"
-      step_3_html: "יש להזין את מזהה המשתמש ואת ה-Access Key שלך ב-Sophtron"
+      step_3_html: "יש להזין את מזהה המשתמש ואת הAccess Key שלך בSophtron"
       step_4: "יש לחזור לכאן כדי לחבר את החשבונות שלך"
     api_error:
-      title: "שגיאת חיבור ל-Sophtron"
-      unable_to_connect: "לא ניתן להתחבר ל-Sophtron"
+      title: "שגיאת חיבור לSophtron"
+      unable_to_connect: "לא ניתן להתחבר לSophtron"
       institution_unable_to_connect: "לא ניתן להתחבר למוסד הפיננסי"
       common_issues_title: "תקלות נפוצות:"
       incorrect_user_id: "מזהה משתמש שגוי: יש לוודא את מזהה המשתמש בהגדרות הספקים"
-      invalid_access_key: "Access Key לא תקין: יש לבדוק את ה-Access Key בהגדרות הספקים"
-      expired_credentials: "פרטי גישה שתוקפם פג: יש ליצור ב-Sophtron מזהה משתמש ו-Access Key חדשים"
+      invalid_access_key: "Access Key לא תקין: יש לבדוק את הAccess Key בהגדרות הספקים"
+      expired_credentials: "פרטי גישה שתוקפם פג: יש ליצור בSophtron מזהה משתמש וAccess Key חדשים"
       network_issue: "בעיית רשת: יש לבדוק את החיבור לאינטרנט"
-      service_down: "השירות מושבת: ייתכן שה-API של Sophtron אינו זמין באופן זמני"
+      service_down: "השירות מושבת: ייתכן שהAPI של Sophtron אינו זמין באופן זמני"
       bad_credentials: "פרטי הכניסה לבנק: יש לוודא ששם המשתמש והסיסמה נכונים"
       verification_code: "קוד אימות: יש לוודא שהוזן הקוד העדכני ביותר לפני שתוקפו פג"
       institution_timeout: "תם זמן ההמתנה למוסד הפיננסי: תהליך הכניסה בעמוד של הבנק לא הסתיים בזמן"
-      unsupported_mfa: "תמיכה באימות רב-שלבי (MFA): ייתכן ש-Sophtron אינה תומכת בתהליך האימות הנוכחי של המוסד הזה"
+      unsupported_mfa: "תמיכה באימות רב שלבי (MFA): ייתכן שSophtron אינה תומכת בתהליך האימות הנוכחי של המוסד הזה"
       check_provider_settings: "בדיקת הגדרות הספקים"
       try_again: "ניסיון חיבור נוסף"
     select_option: "בחירת %{type}"
-    subtype: "תת-סוג"
+    subtype: "תת סוג"
     type: "סוג"
     sophtron_panel:
       setup_instructions_title: "הוראות הגדרה:"
       setup_instructions:
-        step_1_html: 'את פרטי הגישה ל-API מקבלים באתר <a href="%{url}" target="_blank" rel="noopener noreferrer" class="link">Sophtron</a>'
-        step_2: "יש להעתיק את מזהה המשתמש (User ID) ואת ה-Access Key מהגדרות החשבון שלך ב-Sophtron"
-        step_3: "יש להדביק את הפרטים למטה וללחוץ על כפתור השמירה; מזהה הלקוח שלך ב-Sophtron (Customer ID) ייווצר אוטומטית, או שייעשה שימוש בקיים"
+        step_1_html: 'את פרטי הגישה לAPI מקבלים באתר <a href="%{url}" target="_blank" rel="noopener noreferrer" class="link">Sophtron</a>'
+        step_2: "יש להעתיק את מזהה המשתמש (User ID) ואת הAccess Key מהגדרות החשבון שלך בSophtron"
+        step_3: "יש להדביק את הפרטים למטה וללחוץ על כפתור השמירה; מזהה הלקוח שלך בSophtron (Customer ID) ייווצר אוטומטית, או שייעשה שימוש בקיים"
       field_descriptions_title: "תיאור השדות:"
       field_descriptions:
-        user_id_html: "<strong>מזהה משתמש (User ID):</strong> מזהה המשתמש שלך ב-Sophtron"
-        access_key_html: "<strong>Access Key:</strong> ה-Access Key שלך מ-Sophtron"
-        base_url_html: "<strong>כתובת בסיס (Base URL):</strong> כתובת נקודת הקצה של ה-API של Sophtron, בדרך כלל https://api.sophtron.com/api"
+        user_id_html: "<strong>מזהה משתמש (User ID):</strong> מזהה המשתמש שלך בSophtron"
+        access_key_html: "<strong>Access Key:</strong> הAccess Key שלך מSophtron"
+        base_url_html: "<strong>כתובת בסיס (Base URL):</strong> כתובת נקודת הקצה של הAPI של Sophtron, בדרך כלל https://api.sophtron.com/api"
       fields:
         user_id:
           label: "מזהה משתמש (User ID)"
-          placeholder_new: "הדבקת מזהה המשתמש שלך ב-Sophtron"
+          placeholder_new: "הדבקת מזהה המשתמש שלך בSophtron"
           placeholder_edit: "••••••••"
         access_key:
           label: "Access Key"
-          placeholder_new: "הדבקת ה-Access Key שלך מ-Sophtron"
+          placeholder_new: "הדבקת הAccess Key שלך מSophtron"
           placeholder_edit: "••••••••"
         base_url:
           label: "כתובת בסיס (Base URL)"
@@ -282,7 +282,7 @@ he:
       update: "עדכון ההגדרות"
     syncer:
       manual_sync_required: "המוסד הפיננסי הזה דורש סנכרון ידני של Sophtron; בסנכרון האוטומטי יבוצע דילוג על החשבונות שלו."
-      importing_accounts: "ייבוא חשבונות מ-Sophtron..."
+      importing_accounts: "ייבוא חשבונות מSophtron..."
       checking_account_configuration: "בדיקת הגדרות החשבונות..."
       accounts_need_setup: "חשבונות שדורשים הגדרה: %{count}"
       processing_transactions: "עיבוד תנועות בחשבונות המחוברים..."

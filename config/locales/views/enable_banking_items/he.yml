@@ -10,11 +10,11 @@ he:
       authorization_failed: "התחלת תהליך ההרשאה נכשלה: %{message}"
       bank_required: נא לבחור בנק.
       invalid_redirect: כתובת ההרשאה שהתקבלה אינה תקינה. נא לנסות שוב.
-      redirect_uri_not_allowed: ההפניה אינה מורשית. יש להגדיר את `%{callback_url}` בהגדרות האפליקציה שלך ב-Enable Banking.
+      redirect_uri_not_allowed: ההפניה אינה מורשית. יש להגדיר את `%{callback_url}` בהגדרות האפליקציה שלך בEnable Banking.
       unexpected_error: אירעה שגיאה לא צפויה. נא לנסות שוב.
     callback:
       authorization_error: ההרשאה נכשלה
-      invalid_callback: פרמטרי ה-callback אינם תקינים.
+      invalid_callback: פרמטרי הcallback אינם תקינים.
       item_not_found: החיבור לא נמצא.
       session_failed: לא ניתן היה להשלים את ההרשאה
       success: החיבור לבנק שלך בוצע בהצלחה. החשבונות שלך מסתנכרנים כעת.
@@ -26,15 +26,15 @@ he:
     create:
       success: ההגדרה של Enable Banking הושלמה בהצלחה.
     destroy:
-      success: החיבור ל-Enable Banking נכנס לתור למחיקה.
+      success: החיבור לEnable Banking נכנס לתור למחיקה.
     link_accounts:
       already_linked: החשבונות שנבחרו כבר מחוברים.
       link_failed: חיבור החשבונות נכשל
       no_accounts_selected: לא נבחרו חשבונות.
-      no_session: אין חיבור פעיל ל-Enable Banking. צריך לחבר קודם בנק.
+      no_session: אין חיבור פעיל לEnable Banking. צריך לחבר קודם בנק.
       success: "חשבונות שחוברו בהצלחה: %{count}."
     link_existing_account:
-      success: החשבון חובר בהצלחה ל-Enable Banking
+      success: החשבון חובר בהצלחה לEnable Banking
       errors:
         only_manual: אפשר לחבר רק חשבונות ידניים
         invalid_enable_banking_account: חשבון Enable Banking שנבחר אינו תקין
@@ -49,11 +49,11 @@ he:
       delete: מחיקה
       setup_needed: נדרשת הגדרה
       setup_needed_description:
-        one: חשבון אחד שיובא מ-Enable Banking דורש הגדרה
-        other: "%{count} חשבונות שיובאו מ-Enable Banking דורשים הגדרה"
+        one: חשבון אחד שיובא מEnable Banking דורש הגדרה
+        other: "%{count} חשבונות שיובאו מEnable Banking דורשים הגדרה"
       set_up_accounts: הגדרת חשבונות
       no_accounts_found: לא נמצאו חשבונות
-      no_accounts_found_description: לא נמצאו חשבונות ב-Enable Banking. כדאי לנסות לסנכרן שוב.
+      no_accounts_found_description: לא נמצאו חשבונות בEnable Banking. כדאי לנסות לסנכרן שוב.
     select_existing_account:
       title: חיבור חשבון Enable Banking
       all_linked: נראה שכל חשבונות Enable Banking כבר מחוברים.
@@ -66,7 +66,7 @@ he:
       title: הגדרת חשבונות Enable Banking שלך
       header_subtitle: בחירת סוג החשבון המתאים לכל חשבון שיובא
       choose_account_type: "יש לבחור את סוג החשבון המתאים לכל חשבון Enable Banking:"
-      skip_notice: "הדילוג נשמר: חשבונות שבוצע עליהם דילוג לא ייובאו ל-Sure עד שיחוברו לחשבון."
+      skip_notice: "הדילוג נשמר: חשבונות שבוצע עליהם דילוג לא ייובאו לSure עד שיחוברו לחשבון."
       historical_data_range: "טווח הנתונים ההיסטוריים:"
       sync_start_date_label: "סנכרון תנועות החל מתאריך:"
       sync_start_date_help: לא חובה. אם השדה יישאר ריק, תיובא כל ההיסטוריה שהבנק מספק; כמה אחורה אפשר להגיע תלוי בבנק. אם נבחר תאריך, תנועות שקדמו לו לא ייובאו.
@@ -79,7 +79,7 @@ he:
         loan: הלוואה או משכנתא
         other_asset: נכס אחר
       subtype_labels:
-        depository: "תת-סוג חשבון:"
+        depository: "תת סוג חשבון:"
         investment: "סוג השקעה:"
         loan: "סוג הלוואה:"
       subtype_messages:
@@ -90,7 +90,7 @@ he:
       creating_accounts: מתבצעת יצירת חשבונות...
       cancel: ביטול
       psd2_savings_notice: "לתשומת לבך: בחלק מחשבונות החיסכון המפוקחים בצרפת (Livret A, PEL, LEP, LDDS) הגישה דרך בנקאות פתוחה (PSD2) עשויה להיות מוגבלת או לא קיימת. אם חסר חשבון חיסכון, אפשר להוסיף אותו ידנית."
-      select_subtype: בחירת תת-סוג
+      select_subtype: בחירת תת סוג
       select_type: בחירת סוג
     new:
       link_enable_banking_title: חיבור Enable Banking
@@ -107,12 +107,12 @@ he:
       remove_confirm: להסיר את החיבור הזה?
       remove: הסרה
       add_connection: הוספת חיבור
-      not_configured: החיבור ל-Enable Banking לא הוגדר
-      not_configured_description: לפני שאפשר לחבר חשבונות Enable Banking, צריך להגדיר את החיבור ל-Enable Banking.
+      not_configured: החיבור לEnable Banking לא הוגדר
+      not_configured_description: לפני שאפשר לחבר חשבונות Enable Banking, צריך להגדיר את החיבור לEnable Banking.
       setup_steps_title: "שלבי ההגדרה:"
       setup_step_1_html: "יש לעבור אל <strong>הגדרות ← ספקים</strong>"
       setup_step_2_html: "יש לאתר את המקטע <strong>Enable Banking</strong>"
-      setup_step_3: יש להזין את פרטי הגישה שלך ל-Enable Banking
+      setup_step_3: יש להזין את פרטי הגישה שלך לEnable Banking
       setup_step_4: יש לחזור לכאן כדי לחבר את החשבונות שלך
       go_to_provider_settings: מעבר להגדרות הספקים
     reauthorize:
@@ -122,7 +122,7 @@ he:
       beta_label: בטא
       cancel: ביטול
       check_country: נא לבדוק את הגדרת קוד המדינה.
-      credentials_required: קודם יש להגדיר את פרטי הגישה ל-Enable Banking.
+      credentials_required: קודם יש להגדיר את פרטי הגישה לEnable Banking.
       description: יש לבחור את הבנק שבו מנוהלים החשבונות שרוצים לחבר.
       no_banks: אין בנקים זמינים במדינה או באזור הזה.
       no_search_results: אין בנקים שתואמים לחיפוש.

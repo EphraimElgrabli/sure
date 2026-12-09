@@ -19,7 +19,7 @@ he:
     # Syncer status messages
     sync:
       status:
-        importing: "ייבוא חשבונות מ-IndexaCapital..."
+        importing: "ייבוא חשבונות מIndexaCapital..."
         processing: "עיבוד אחזקות ופעולות..."
         calculating: "חישוב יתרות..."
         importing_data: "ייבוא נתוני החשבון..."
@@ -30,8 +30,8 @@ he:
     # Panel (settings view)
     panel:
       setup_instructions: "הוראות הגדרה:"
-      step_1: "יש להיכנס ללוח הבקרה שלך ב-Indexa Capital וליצור טוקן API לקריאה בלבד"
-      step_2: "יש להדביק את טוקן ה-API למטה וללחוץ על כפתור השמירה"
+      step_1: "יש להיכנס ללוח הבקרה שלך בIndexa Capital וליצור טוקן API לקריאה בלבד"
+      step_2: "יש להדביק את טוקן הAPI למטה וללחוץ על כפתור השמירה"
       step_3: "לאחר חיבור מוצלח, יש לעבור ללשונית ״חשבונות״ כדי להגדיר חשבונות חדשים"
       field_descriptions: "תיאור השדות:"
       optional: "(לא חובה)"
@@ -43,32 +43,32 @@ he:
       fields:
         api_token:
           label: "טוקן API"
-          description: "טוקן ה-API לקריאה בלבד מלוח הבקרה של Indexa Capital"
-          placeholder_new: "הדבקת טוקן ה-API כאן"
+          description: "טוקן הAPI לקריאה בלבד מלוח הבקרה של Indexa Capital"
+          placeholder_new: "הדבקת טוקן הAPI כאן"
           placeholder_update: "טוקן API חדש לעדכון"
         username:
           label: "שם משתמש"
-          description: "שם המשתמש או האימייל שלך ב-Indexa Capital"
+          description: "שם המשתמש או האימייל שלך בIndexa Capital"
           placeholder_new: "הדבקת שם המשתמש כאן"
           placeholder_update: "שם משתמש חדש לעדכון"
         document:
           label: "מספר תעודה מזהה"
-          description: "מספר התעודה המזהה שלך ב-Indexa Capital"
+          description: "מספר התעודה המזהה שלך בIndexa Capital"
           placeholder_new: "הדבקת מספר התעודה כאן"
           placeholder_update: "מספר תעודה חדש לעדכון"
         password:
           label: "סיסמה"
-          description: "הסיסמה שלך ל-Indexa Capital"
+          description: "הסיסמה שלך לIndexa Capital"
           placeholder_new: "הדבקת הסיסמה כאן"
           placeholder_update: "סיסמה חדשה לעדכון"
 
     # CRUD success messages
     create:
-      success: "החיבור ל-IndexaCapital נוצר בהצלחה"
+      success: "החיבור לIndexaCapital נוצר בהצלחה"
     update:
-      success: "החיבור ל-IndexaCapital עודכן"
+      success: "החיבור לIndexaCapital עודכן"
     destroy:
-      success: "החיבור ל-IndexaCapital הוסר"
+      success: "החיבור לIndexaCapital הוסר"
     index:
       title: "חיבורי IndexaCapital"
 
@@ -88,7 +88,7 @@ he:
         other: "לא ניתן לחבר %{count} חשבונות ללא שם"
       link_failed: "חיבור החשבונות נכשל"
       no_accounts_selected: "נא לבחור לפחות חשבון אחד"
-      no_api_key: "לא נמצאו פרטי גישה ל-IndexaCapital. יש להגדיר אותם בהגדרות הספקים."
+      no_api_key: "לא נמצאו פרטי גישה לIndexaCapital. יש להגדיר אותם בהגדרות הספקים."
       partial_invalid: "חשבונות שחוברו בהצלחה: %{created_count}. חשבונות שכבר היו מחוברים: %{already_linked_count}. חשבונות עם שם לא תקין: %{invalid_count}"
       partial_success: "חשבונות שחוברו בהצלחה: %{created_count}. חשבונות שכבר היו מחוברים (%{already_linked_count}): %{already_linked_names}"
       success:
@@ -109,9 +109,9 @@ he:
       provider_name: "IndexaCapital"
       requires_update: "נדרש עדכון לחיבור"
       setup_action: "הגדרת חשבונות חדשים"
-      setup_description: "%{linked} מתוך %{total} חשבונות מחוברים. יש לבחור סוג חשבון לכל חשבון חדש שיובא מ-IndexaCapital."
+      setup_description: "%{linked} מתוך %{total} חשבונות מחוברים. יש לבחור סוג חשבון לכל חשבון חדש שיובא מIndexaCapital."
       setup_needed: "חשבונות חדשים מוכנים להגדרה"
-      status: "סנכרון אחרון לפני %{timestamp} — %{summary}"
+      status: "סנכרון אחרון לפני %{timestamp}: %{summary}"
       status_never: "טרם בוצע סנכרון"
       syncing: "מתבצע סנכרון..."
       total: "סה״כ"
@@ -123,12 +123,12 @@ he:
       accounts_selected: "חשבונות נבחרו"
       api_error: "שגיאת API: %{message}"
       cancel: "ביטול"
-      configure_name_in_provider: "לא ניתן לייבא - יש להגדיר שם לחשבון ב-IndexaCapital"
-      description: "יש לבחור את החשבונות לחיבור לחשבון שלך ב-%{product_name}."
+      configure_name_in_provider: "לא ניתן לייבא - יש להגדיר שם לחשבון בIndexaCapital"
+      description: "יש לבחור את החשבונות לחיבור לחשבון שלך ב%{product_name}."
       link_accounts: "חיבור החשבונות שנבחרו"
-      no_accounts_found: "לא נמצאו חשבונות. נא לבדוק את פרטי הגישה ל-IndexaCapital."
-      no_api_key: "פרטי הגישה ל-IndexaCapital לא הוגדרו. יש להגדיר אותם בהגדרות."
-      no_credentials_configured: "קודם יש להגדיר את פרטי הגישה ל-IndexaCapital בהגדרות הספקים."
+      no_accounts_found: "לא נמצאו חשבונות. נא לבדוק את פרטי הגישה לIndexaCapital."
+      no_api_key: "פרטי הגישה לIndexaCapital לא הוגדרו. יש להגדיר אותם בהגדרות."
+      no_credentials_configured: "קודם יש להגדיר את פרטי הגישה לIndexaCapital בהגדרות הספקים."
       no_name_placeholder: "(ללא שם)"
       title: "בחירת חשבונות IndexaCapital"
 
@@ -140,33 +140,33 @@ he:
       balance_label: "יתרה:"
       cancel: "ביטול"
       cancel_button: "ביטול"
-      configure_name_in_provider: "לא ניתן לייבא - יש להגדיר שם לחשבון ב-IndexaCapital"
+      configure_name_in_provider: "לא ניתן לייבא - יש להגדיר שם לחשבון בIndexaCapital"
       connect_hint: "כדי להפעיל סנכרון אוטומטי, יש לחבר חשבון IndexaCapital."
       description: "יש לבחור חשבון IndexaCapital לחיבור לחשבון הזה. התנועות יסונכרנו וכפילויות יוסרו אוטומטית."
-      header: "חיבור ל-IndexaCapital"
+      header: "חיבור לIndexaCapital"
       link_account: "חיבור חשבון"
       link_button: "חיבור החשבון הזה"
       linking_to: "חיבור אל:"
       no_account_specified: "לא צוין חשבון"
       no_accounts: "לא נמצאו חשבונות IndexaCapital שאינם מחוברים."
       no_accounts_found: "לא נמצאו חשבונות IndexaCapital. נא לבדוק את פרטי הגישה."
-      no_api_key: "פרטי הגישה ל-IndexaCapital לא הוגדרו. יש להגדיר אותם בהגדרות."
-      no_credentials_configured: "קודם יש להגדיר את פרטי הגישה ל-IndexaCapital בהגדרות הספקים."
+      no_api_key: "פרטי הגישה לIndexaCapital לא הוגדרו. יש להגדיר אותם בהגדרות."
+      no_credentials_configured: "קודם יש להגדיר את פרטי הגישה לIndexaCapital בהגדרות הספקים."
       no_name_placeholder: "(ללא שם)"
       settings_link: "מעבר להגדרות הספקים"
       subtitle: "בחירת חשבון IndexaCapital"
-      title: "חיבור החשבון %{account_name} ל-IndexaCapital"
+      title: "חיבור החשבון %{account_name} לIndexaCapital"
 
     # Link existing account
     link_existing_account:
       account_already_linked: "החשבון הזה כבר מחובר לספק"
       api_error: "שגיאת API: %{message}"
       invalid_account_name: "לא ניתן לחבר חשבון ללא שם"
-      provider_account_already_linked: "החשבון הזה ב-IndexaCapital כבר מחובר לחשבון אחר"
+      provider_account_already_linked: "החשבון הזה בIndexaCapital כבר מחובר לחשבון אחר"
       provider_account_not_found: "חשבון IndexaCapital לא נמצא"
       missing_parameters: "חסרים פרמטרים נדרשים"
-      no_api_key: "לא נמצאו פרטי גישה ל-IndexaCapital. יש להגדיר אותם בהגדרות הספקים."
-      success: "החשבון %{account_name} חובר בהצלחה ל-IndexaCapital"
+      no_api_key: "לא נמצאו פרטי גישה לIndexaCapital. יש להגדיר אותם בהגדרות הספקים."
+      success: "החשבון %{account_name} חובר בהצלחה לIndexaCapital"
 
     # Setup accounts wizard
     setup_accounts:
@@ -179,11 +179,11 @@ he:
       creating: "מתבצעת יצירת חשבונות..."
       fetch_failed: "אחזור החשבונות נכשל"
       import_selected: "ייבוא החשבונות שנבחרו"
-      instructions: "יש לבחור את החשבונות לייבוא מ-IndexaCapital. אפשר לבחור כמה חשבונות."
-      skip_notice: "על חשבונות שלא סומנו יבוצע דילוג: הנתונים שלהם לא ייטענו ל-Sure עד שיחוברו לחשבון."
-      no_accounts: "לא נמצאו בחיבור הזה ל-IndexaCapital חשבונות שאינם מחוברים."
+      instructions: "יש לבחור את החשבונות לייבוא מIndexaCapital. אפשר לבחור כמה חשבונות."
+      skip_notice: "על חשבונות שלא סומנו יבוצע דילוג: הנתונים שלהם לא ייטענו לSure עד שיחוברו לחשבון."
+      no_accounts: "לא נמצאו בחיבור הזה לIndexaCapital חשבונות שאינם מחוברים."
       no_accounts_to_setup: "אין חשבונות להגדרה"
-      no_api_key: "פרטי הגישה ל-IndexaCapital לא הוגדרו. נא לבדוק את הגדרות החיבור."
+      no_api_key: "פרטי הגישה לIndexaCapital לא הוגדרו. נא לבדוק את הגדרות החיבור."
       select_all: "בחירת הכול"
       account_types:
         skip: "דילוג על החשבון הזה"
@@ -194,7 +194,7 @@ he:
         loan: "הלוואה או משכנתא"
         other_asset: "נכס אחר"
       subtype_labels:
-        depository: "תת-סוג חשבון:"
+        depository: "תת סוג חשבון:"
         credit_card: ""
         investment: "סוג השקעה:"
         crypto: ""
@@ -250,4 +250,4 @@ he:
 
     # Preload accounts
     preload_accounts:
-      no_credentials_configured: "קודם יש להגדיר את פרטי הגישה ל-IndexaCapital בהגדרות הספקים."
+      no_credentials_configured: "קודם יש להגדיר את פרטי הגישה לIndexaCapital בהגדרות הספקים."

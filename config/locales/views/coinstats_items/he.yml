@@ -35,8 +35,8 @@ he:
       blockchain_select_blank: בחירת בלוקצ׳יין
       link_wallet_submit: חיבור ארנק קריפטו
       link_exchange_title: חיבור API של זירת מסחר
-      link_exchange_description: עם מפתח API לקריאה בלבד מזירת המסחר, אפשר לסנכרן דרך CoinStats יתרות ותנועות מ-Bitvavo, מ-Binance ומזירות מסחר נתמכות נוספות.
-      link_exchange_note: אם זירת המסחר דורשת הפעלה של מפתח ה-API או אישור באימייל, יש להשלים את השלב הזה לפני החיבור כאן.
+      link_exchange_description: עם מפתח API לקריאה בלבד מזירת המסחר, אפשר לסנכרן דרך CoinStats יתרות ותנועות מBitvavo, מBinance ומזירות מסחר נתמכות נוספות.
+      link_exchange_note: אם זירת המסחר דורשת הפעלה של מפתח הAPI או אישור באימייל, יש להשלים את השלב הזה לפני החיבור כאן.
       exchange_select_blank: בחירת זירת מסחר
       exchange_label: זירת מסחר
       link_exchange_submit: חיבור זירת מסחר
@@ -47,8 +47,8 @@ he:
       not_configured_step3_html: יש לפעול לפי <strong>הוראות ההגדרה</strong> כדי להשלים את הגדרת הספק
       go_to_settings: מעבר להגדרות הספקים
       setup_instructions: "הוראות הגדרה:"
-      step1_html: את מפתח ה-API מקבלים באתר <a href="https://openapi.coinstats.app/" class="link" target="_blank" rel="noopener noreferrer">CoinStats Public API Dashboard</a>.
-      step2: יש להזין את מפתח ה-API למטה וללחוץ על ״הגדרה״.
+      step1_html: את מפתח הAPI מקבלים באתר <a href="https://openapi.coinstats.app/" class="link" target="_blank" rel="noopener noreferrer">CoinStats Public API Dashboard</a>.
+      step2: יש להזין את מפתח הAPI למטה וללחוץ על ״הגדרה״.
       step3_html: לאחר חיבור מוצלח, יש לעבור ללשונית <a href="%{accounts_url}" class="link" data-turbo-frame="_top">חשבונות</a> כדי להגדיר את חשבונות הקריפטו.
       api_key_label: מפתח API
       api_key_placeholder: שדה חובה
@@ -73,4 +73,4 @@ he:
       update_api_key: עדכון מפתח API
       delete: מחיקה
       no_wallets_title: אין ארנקי קריפטו מחוברים
-      no_wallets_message: כרגע אין ארנקי קריפטו שמחוברים ל-CoinStats.
+      no_wallets_message: כרגע אין ארנקי קריפטו שמחוברים לCoinStats.

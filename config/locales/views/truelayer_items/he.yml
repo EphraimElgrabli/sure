@@ -8,15 +8,15 @@ he:
     update:
       success: פרטי הגישה של TrueLayer עודכנו.
     destroy:
-      success: החיבור ל-TrueLayer תוזמן למחיקה.
+      success: החיבור לTrueLayer תוזמן למחיקה.
     connect:
-      credentials_required: יש להוסיף קודם את ה-Client ID ואת ה-Client secret של TrueLayer.
+      credentials_required: יש להוסיף קודם את הClient ID ואת הClient secret של TrueLayer.
     sync:
       not_connected: יש לחבר בנק לפני הסנכרון.
     callback:
       authorization_error: "ההרשאה מול TrueLayer נכשלה: %{error}"
-      authorization_failed: "לא ניתן היה להשלים את החיבור ל-TrueLayer: %{message}"
-      invalid_callback: תוקף הכניסה ל-TrueLayer פג, או שהיא לא תואמת להפעלה הנוכחית. יש להתחיל מחדש.
+      authorization_failed: "לא ניתן היה להשלים את החיבור לTrueLayer: %{message}"
+      invalid_callback: תוקף הכניסה לTrueLayer פג, או שהיא לא תואמת להפעלה הנוכחית. יש להתחיל מחדש.
       success: הבנק חובר. החשבונות שלך מיובאים כעת, ואפשר יהיה להגדיר אותם בתום הסנכרון.
     truelayer_item:
       consent_expiring: "תוקף הגישה לבנק יפוג בתאריך %{date}"
@@ -45,11 +45,11 @@ he:
           other: "סונכרנו: %{linked}, דורשים הגדרה: %{unlinked}"
     subtype_select:
       placeholder:
-        subtype: בחירת תת-סוג
+        subtype: בחירת תת סוג
         type: בחירת סוג
     setup_accounts:
       account_type_label: "סוג חשבון:"
-      all_accounts_linked: כל החשבונות שלך ב-TrueLayer כבר הוגדרו.
+      all_accounts_linked: כל החשבונות שלך בTrueLayer כבר הוגדרו.
       cancel: ביטול
       choose_account_type: "יש לבחור את סוג החשבון המתאים לכל חשבון TrueLayer:"
       create_accounts: יצירת חשבונות
@@ -61,14 +61,14 @@ he:
       subtitle: יש לבחור את סוג החשבון המתאים לכל אחד מהחשבונות שיובאו
       sync_start_date_help: תנועות שקדמו לתאריך הזה לא ייכללו. אפשר להשאיר ריק כדי לשמור את כל מה שהבנק סיפק.
       sync_start_date_label: ייבוא תנועות מתאריך
-      title: הגדרת החשבונות שלך ב-TrueLayer
+      title: הגדרת החשבונות שלך בTrueLayer
       account_types:
         skip: דילוג על החשבון הזה
         depository: חשבון עו״ש או חיסכון
         credit_card: כרטיס אשראי
         loan: הלוואה או משכנתא
       subtype_labels:
-        depository: "תת-סוג חשבון:"
+        depository: "תת סוג חשבון:"
         credit_card: ""
         loan: "סוג הלוואה:"
       subtype_messages:
@@ -84,19 +84,19 @@ he:
       description: יש לבחור את חשבון TrueLayer לחיבור. התנועות שלו יסתנכרנו לחשבון הזה.
       link_account: חיבור חשבון
       no_accounts: אין חשבונות TrueLayer שאינם מחוברים. יש לחבר קודם בנק דרך הגדרות ← ספקים.
-      title: "חיבור החשבון %{account_name} ל-TrueLayer"
+      title: "חיבור החשבון %{account_name} לTrueLayer"
     link_existing_account:
-      already_linked: חשבון ה-TrueLayer הזה כבר מחובר לחשבון אחר.
-      only_manual: אפשר לחבר ל-TrueLayer רק חשבונות ידניים.
-      success: "החשבון %{account_name} חובר ל-TrueLayer."
+      already_linked: חשבון הTrueLayer הזה כבר מחובר לחשבון אחר.
+      only_manual: אפשר לחבר לTrueLayer רק חשבונות ידניים.
+      success: "החשבון %{account_name} חובר לTrueLayer."
   settings:
     providers:
       truelayer_panel:
         client_id_label: Client ID
-        client_id_placeholder: לדוגמה sure-abc123 (ב-Mock Bank המזהה מתחיל ב-sandbox)
+        client_id_placeholder: לדוגמה sure-abc123 (בMock Bank המזהה מתחיל בsandbox)
         client_secret_label: Client secret
-        client_secret_placeholder_new: יש להדביק את ה-Client secret
-        client_secret_placeholder_update: יש להשאיר ריק כדי לשמור את ה-Client secret הנוכחי
+        client_secret_placeholder_new: יש להדביק את הClient secret
+        client_secret_placeholder_update: יש להשאיר ריק כדי לשמור את הClient secret הנוכחי
         connect_bank: חיבור בנק
         consent_expires: "תוקף הגישה לבנק יפוג בתאריך %{date}"
         reconnect: חיבור מחדש
@@ -104,10 +104,10 @@ he:
         remove: הסרה
         remove_confirm: להסיר את החיבור לבנק הזה? החשבונות המחוברים ישמרו את ההיסטוריה שלהם, אבל יפסיקו להסתנכרן.
         save_credentials: שמירת פרטי הגישה
-        step_1_html: "יש ליצור אפליקציה ב-%{link} ולהעתיק את ה-Client ID ואת ה-Client secret שלה."
+        step_1_html: "יש ליצור אפליקציה ב%{link} ולהעתיק את הClient ID ואת הClient secret שלה."
         step_2_html: "יש להוסיף את %{callback_url} לשדה Allowed redirect URIs של האפליקציה."
-        step_3: יש לשמור את פרטי הגישה למטה ואז לחבר בנק. ההיסטוריה המלאה מיובאת ל-Sure בדקות הספורות שאחרי אישור הגישה.
-        step_4: בנקים בבריטניה מבקשים לחבר מחדש כל 90 יום; לפני שתוקף הגישה פג, יופיע ב-Sure כפתור ״חיבור מחדש״.
+        step_3: יש לשמור את פרטי הגישה למטה ואז לחבר בנק. ההיסטוריה המלאה מיובאת לSure בדקות הספורות שאחרי אישור הגישה.
+        step_4: בנקים בבריטניה מבקשים לחבר מחדש כל 90 יום; לפני שתוקף הגישה פג, יופיע בSure כפתור ״חיבור מחדש״.
         sync: סנכרון
         syncing: מתבצע סנכרון...
         update_credentials: עדכון פרטי הגישה

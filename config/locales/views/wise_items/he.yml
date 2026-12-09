@@ -7,15 +7,15 @@ he:
     entries:
       default_name: תנועת Wise
       fee_name: עמלת Wise
-      refund_name: החזר כספי מ-Wise
+      refund_name: החזר כספי מWise
     activities:
       jar_deposit: העברה אל Jar
       jar_withdrawal: העברה מתוך Jar
       transfer_to_jar: "העברה אל %{jar}"
       transfer_from_jar: "העברה מתוך %{jar}"
-      interest: ריבית מ-Wise
+      interest: ריבית מWise
       asset_fee: עמלת Wise Assets
-      default_name: פעילות ב-Wise
+      default_name: פעילות בWise
     sync_status:
       no_accounts: לא נמצאו חשבונות
       all_synced:
@@ -23,26 +23,26 @@ he:
         other: "%{count} חשבונות סונכרנו"
       partial_setup: "סונכרנו: %{synced}, דורשים הגדרה: %{pending}"
     create:
-      no_profiles_found: לא נמצאו פרופילים ב-Wise. יש לבדוק את טוקן ה-API.
+      no_profiles_found: לא נמצאו פרופילים בWise. יש לבדוק את טוקן הAPI.
       invalid_token: טוקן API לא תקין. יש לבדוק אותו ולנסות שוב.
-      connection_failed: לא ניתן היה להתחבר ל-Wise. נא לנסות שוב מאוחר יותר.
+      connection_failed: לא ניתן היה להתחבר לWise. נא לנסות שוב מאוחר יותר.
     destroy:
-      success: החיבור ל-Wise הוסר
+      success: החיבור לWise הוסר
     update:
-      success: החיבור ל-Wise עודכן
+      success: החיבור לWise עודכן
     sync:
       success: הסנכרון התחיל
     syncer:
-      importing_accounts: ייבוא חשבונות מ-Wise...
+      importing_accounts: ייבוא חשבונות מWise...
       checking_account_configuration: בדיקת הגדרות החשבונות...
       accounts_need_setup:
         one: חשבון אחד דורש הגדרה...
         other: "%{count} חשבונות דורשים הגדרה..."
       processing_transactions: עיבוד תנועות...
       calculating_balances: חישוב יתרות...
-      credentials_invalid: טוקן ה-API של Wise אינו תקין או שההרשאות אינן מספיקות
+      credentials_invalid: טוקן הAPI של Wise אינו תקין או שההרשאות אינן מספיקות
       failed: הסנכרון נכשל. נא לנסות שוב או לפנות לתמיכה.
-      import_failed: הייבוא מ-Wise נכשל.
+      import_failed: הייבוא מWise נכשל.
       accounts_failed:
         one: הייבוא של יתרה אחת נכשל.
         other: "הייבוא של %{count} יתרות נכשל."
@@ -56,19 +56,19 @@ he:
         one: לא ניתן היה לתזמן את הסנכרון של חשבון Wise אחד.
         other: "לא ניתן היה לתזמן את הסנכרון של %{count} חשבונות Wise."
       fetch_failed:
-        one: בקשה אחת ל-Wise נכשלה. היא תישלח שוב בסנכרון הבא.
-        other: "%{count} בקשות ל-Wise נכשלו. הן יישלחו שוב בסנכרון הבא."
+        one: בקשה אחת לWise נכשלה. היא תישלח שוב בסנכרון הבא.
+        other: "%{count} בקשות לWise נכשלו. הן יישלחו שוב בסנכרון הבא."
     provider_panel:
       add_connection: הוספת חיבור Wise
       token_label: טוקן API
-      token_placeholder: יש להדביק את טוקן ה-API האישי מ-Wise
+      token_placeholder: יש להדביק את טוקן הAPI האישי מWise
       keep_token_placeholder: יש להשאיר ריק כדי לשמור את הטוקן הנוכחי
       connection_name_label: שם החיבור
       connection_name_placeholder: Wise אישי
       sync_start_date_label: ייבוא תנועות מתאריך
       sync_start_date_help: דפי החשבון של Wise מיובאים מהתאריך הזה ואילך. השארת ברירת המחדל תייבא עד שנה של היסטוריה.
       import_all_history_label: ייבוא היסטוריית התנועות המלאה
-      import_all_history_help: ייבוא כל ההיסטוריה מ-Wise (העברות, פעילויות ודפי חשבון) ולא רק את השנה האחרונה. במקרה כזה, כל יתרה מתחילה ב-0 ביום שבו נפתחה ב-Wise.
+      import_all_history_help: ייבוא כל ההיסטוריה מWise (העברות, פעילויות ודפי חשבון) ולא רק את השנה האחרונה. במקרה כזה, כל יתרה מתחילה ב-0 ביום שבו נפתחה בWise.
       connect: חיבור Wise
       update_connection: עדכון החיבור
       setup_accounts: הגדרת חשבונות
@@ -84,21 +84,21 @@ he:
         sign_in_html: "יש לגשת אל %{link} ולהיכנס לחשבון שלך"
         open_tokens: "יש לעבור אל Settings → Connect and manage apps → Developer tools → API tokens"
         create_token: "יש ליצור טוקן API אישי חדש עם גישה לקריאה בלבד"
-        copy_token_html: "יש להעתיק את הטוקן ולהדביק אותו למטה. השימוש בו ב-Sure הוא אך ורק לסנכרון היתרות והתנועות שלך."
+        copy_token_html: "יש להעתיק את הטוקן ולהדביק אותו למטה. השימוש בו בSure הוא אך ורק לסנכרון היתרות והתנועות שלך."
       sca:
         title: אימות לקוח חזק (SCA)
-        description: כדי לקרוא דפי חשבון מלאים, כולל תשלומים נכנסים, Wise דורשת חתימה על אתגר עם טוקן חד-פעמי. כדי להפעיל זאת, יש ליצור כאן זוג מפתחות ולרשום את המפתח הציבורי ב-Wise.
+        description: כדי לקרוא דפי חשבון מלאים, כולל תשלומים נכנסים, Wise דורשת חתימה על אתגר עם טוקן חד פעמי. כדי להפעיל זאת, יש ליצור כאן זוג מפתחות ולרשום את המפתח הציבורי בWise.
         public_key_label: מפתח ציבורי (PEM)
-        registered_help_html: "יש לרשום את המפתח הזה ב-Wise: Settings → Connect and manage apps → Developer tools → Public keys → Add public key."
+        registered_help_html: "יש לרשום את המפתח הזה בWise: Settings → Connect and manage apps → Developer tools → Public keys → Add public key."
         copy: העתקה
         copied: הועתק!
         generate: יצירת זוג מפתחות
         regenerate: יצירת זוג מפתחות מחדש
-        regenerate_confirm: "פעולה זו יוצרת זוג מפתחות חדש. המפתח הציבורי הקודם ימשיך להתקבל ב-Wise עד שיוסר ידנית בחשבון Wise שלך — אין ל-Sure דרך לבטל אותו מרחוק. כדי שדפי החשבון יסתנכרנו שוב, יהיה צורך לרשום ב-Wise את המפתח הציבורי החדש. להמשיך?"
+        regenerate_confirm: "פעולה זו יוצרת זוג מפתחות חדש. המפתח הציבורי הקודם ימשיך להתקבל בWise עד שיוסר ידנית בחשבון Wise שלך. אין לSure דרך לבטל אותו מרחוק. כדי שדפי החשבון יסתנכרנו שוב, יהיה צורך לרשום בWise את המפתח הציבורי החדש. להמשיך?"
     provider_connection:
       default_name: Wise
-      default_description: חיבור החשבון הרב-מטבעי שלך ב-Wise
-      name: "Wise — %{name}"
+      default_description: חיבור החשבון הרב מטבעי שלך בWise
+      name: "Wise: %{name}"
       description: "חיבור באמצעות %{name}"
     link_profiles:
       session_expired: תוקף ההפעלה פג. נא לנסות להתחבר שוב.
@@ -109,7 +109,7 @@ he:
         other: "%{count} פרופילים של Wise חוברו בהצלחה"
     select_profiles:
       session_expired: תוקף ההפעלה פג. נא לנסות להתחבר שוב.
-      title: בחירת פרופילים ב-Wise
+      title: בחירת פרופילים בWise
       subtitle: יש לבחור אילו פרופילים לחבר
       description: בחשבון Wise שלך יש כמה פרופילים. יש לבחור את אלה שרוצים לסנכרן עם Sure.
       unnamed_profile: "(פרופיל ללא שם)"
@@ -122,50 +122,50 @@ he:
       error: שגיאת סנכרון
       status: "סנכרון אחרון לפני %{timestamp}"
       status_never: טרם בוצע סנכרון
-      status_with_summary: "סנכרון אחרון לפני %{timestamp} — %{summary}"
+      status_with_summary: "סנכרון אחרון לפני %{timestamp}: %{summary}"
       delete: ניתוק
       setup_needed: חשבונות חדשים מוכנים להגדרה
-      setup_description: "%{linked} מתוך %{total} חשבונות מחוברים. יש ליצור חשבונות ב-Sure ליתרות המטבע שלך ב-Wise."
+      setup_description: "%{linked} מתוך %{total} חשבונות מחוברים. יש ליצור חשבונות בSure ליתרות המטבע שלך בWise."
       setup_action: הגדרת חשבונות
       no_accounts_title: עדיין אין חשבונות מחוברים
-      no_accounts_description: יש להריץ סנכרון כדי לאתר את היתרות שלך ב-Wise, ואז לחבר אותן לחשבונות ב-Sure.
+      no_accounts_description: יש להריץ סנכרון כדי לאתר את היתרות שלך בWise, ואז לחבר אותן לחשבונות בSure.
     setup_accounts:
       title: הגדרת חשבונות Wise
-      subtitle: חיבור יתרות המטבע שלך ב-Wise
-      description: יש ליצור חשבון ב-Sure לכל יתרת מטבע ב-Wise שרוצים לעקוב אחריה. כל מטבע הופך לחשבון נפרד.
+      subtitle: חיבור יתרות המטבע שלך בWise
+      description: יש ליצור חשבון בSure לכל יתרת מטבע בWise שרוצים לעקוב אחריה. כל מטבע הופך לחשבון נפרד.
       no_accounts_to_setup: כל החשבונות הוגדרו
-      all_accounts_linked: כל יתרות המטבע שלך ב-Wise חוברו לחשבונות ב-Sure.
+      all_accounts_linked: כל יתרות המטבע שלך בWise חוברו לחשבונות בSure.
       create_account: יצירת חשבון
       done: סיום
     select_accounts:
-      title: בחירת יתרה ב-Wise
-      description: יש לבחור את יתרת המטבע ב-Wise שרוצים לחבר לחשבון שלך ב-%{product_name}.
-      no_accounts_found: כל היתרות ב-Wise כבר מחוברות לחשבונות ב-Sure.
+      title: בחירת יתרה בWise
+      description: יש לבחור את יתרת המטבע בWise שרוצים לחבר לחשבון שלך ב%{product_name}.
+      no_accounts_found: כל היתרות בWise כבר מחוברות לחשבונות בSure.
       no_connection: לא נמצא חיבור Wise. יש לחבר קודם את Wise בהגדרות הספקים.
       link_account: חיבור יתרה
       cancel: ביטול
     select_existing_account:
-      not_found: החשבון או היתרה ב-Wise לא נמצאו.
-      title: "חיבור החשבון %{account_name} ל-Wise"
-      description: יש לבחור את יתרת המטבע ב-Wise לחיבור לחשבון הזה. התנועות יסונכרנו אוטומטית.
+      not_found: החשבון או היתרה בWise לא נמצאו.
+      title: "חיבור החשבון %{account_name} לWise"
+      description: יש לבחור את יתרת המטבע בWise לחיבור לחשבון הזה. התנועות יסונכרנו אוטומטית.
       no_accounts_found: לא נמצאו יתרות Wise שאינן מחוברות.
       link_account: חיבור יתרה
       cancel: ביטול
     link_accounts:
-      not_found: היתרה ב-Wise לא נמצאה.
-      success: היתרה ב-Wise חוברה לחשבון בהצלחה.
-      failed: חיבור היתרה ב-Wise נכשל. נא לנסות שוב.
+      not_found: היתרה בWise לא נמצאה.
+      success: היתרה בWise חוברה לחשבון בהצלחה.
+      failed: חיבור היתרה בWise נכשל. נא לנסות שוב.
     link_existing_account:
-      not_found: החשבון או היתרה ב-Wise לא נמצאו.
+      not_found: החשבון או היתרה בWise לא נמצאו.
       account_already_linked: החשבון הזה כבר מחובר לספק.
       unsupported_account_type: אפשר לחבר יתרות Wise רק לחשבונות מזומן.
-      currency_mismatch: "היתרה הזו ב-Wise היא ב-%{balance_currency}, אבל החשבון מתנהל ב-%{account_currency}. יש לבחור יתרה במטבע של החשבון."
-      success: "החשבון %{account_name} חובר בהצלחה ל-Wise"
+      currency_mismatch: "היתרה הזו בWise היא ב%{balance_currency}, אבל החשבון מתנהל ב%{account_currency}. יש לבחור יתרה במטבע של החשבון."
+      success: "החשבון %{account_name} חובר בהצלחה לWise"
       failed: חיבור החשבון נכשל. נא לנסות שוב.
     complete_account_setup:
-      not_found: היתרה ב-Wise לא נמצאה.
+      not_found: היתרה בWise לא נמצאה.
       success: החשבון נוצר וחובר בהצלחה.
       failed: יצירת החשבון נכשלה. נא לנסות שוב.
     generate_sca_keypair:
-      success: נוצר זוג מפתחות SCA חדש. כדי להשלים את ההפעלה, יש לרשום את המפתח הציבורי ב-Wise.
+      success: נוצר זוג מפתחות SCA חדש. כדי להשלים את ההפעלה, יש לרשום את המפתח הציבורי בWise.
       failed: יצירת זוג מפתחות SCA חדש נכשלה. נא לנסות שוב.

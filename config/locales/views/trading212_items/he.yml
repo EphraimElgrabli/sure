@@ -3,7 +3,7 @@ he:
   providers:
     trading212:
       name: Trading 212
-      connection_description: חיבור חשבון השקעות ב-Trading 212 באמצעות מפתח API
+      connection_description: חיבור חשבון השקעות בTrading 212 באמצעות מפתח API
       institution_name: Trading 212
   trading212_items:
     defaults:
@@ -13,30 +13,30 @@ he:
       environment_label_live: חשבון אמיתי
       environment_label_demo: חשבון הדגמה
       syncing: מתבצע סנכרון
-      requires_update: יש לבדוק את מפתח ה-API
+      requires_update: יש לבדוק את מפתח הAPI
       error: שגיאה
       synced: סנכרון אחרון לפני %{time}. %{summary}.
       never_synced: טרם בוצע סנכרון.
       setup_accounts: הגדרת חשבונות
       delete: מחיקה
       accounts_need_setup: החשבון דורש הגדרה
-      accounts_need_setup_description: יש לחבר את חשבון Trading 212 שלך לחשבון ב-Sure.
+      accounts_need_setup_description: יש לחבר את חשבון Trading 212 שלך לחשבון בSure.
       no_accounts_discovered: עדיין לא אותר חשבון Trading 212.
-      no_accounts_discovered_description: כדי לאתר את החשבון שלך, יש להפעיל סנכרון לאחר שמירת מפתח ה-API.
+      no_accounts_discovered_description: כדי לאתר את החשבון שלך, יש להפעיל סנכרון לאחר שמירת מפתח הAPI.
     setup_accounts:
       page_title: הגדרת חשבון Trading 212
       dialog_title: הגדרת חשבון Trading 212 שלך
-      subtitle: חיבור חשבון ההשקעות שלך ב-Trading 212.
+      subtitle: חיבור חשבון ההשקעות שלך בTrading 212.
       info_box:
-        title: ייבוא דרך ה-API של Trading 212
+        title: ייבוא דרך הAPI של Trading 212
         items:
           item_1: אחזקות נוכחיות עם מחירים וכמויות
           item_2: היסטוריית הוראות מלאה (קניות ומכירות)
           item_3: דיבידנדים ותנועות מזומן
       status:
-        fetching_accounts: טעינת החשבון מ-Trading 212...
+        fetching_accounts: טעינת החשבון מTrading 212...
         no_accounts_found_title: לא נמצא חשבון.
-        no_accounts_found_description: לא נמצא חשבון Trading 212. יש לוודא שמפתח ה-API תקין.
+        no_accounts_found_description: לא נמצא חשבון Trading 212. יש לוודא שמפתח הAPI תקין.
       available_accounts:
         title: חשבון זמין
         account_type_investment: השקעות
@@ -58,7 +58,7 @@ he:
         done: סיום
     sync:
       status:
-        checking_credentials: בדיקת פרטי הגישה ל-Trading 212...
+        checking_credentials: בדיקת פרטי הגישה לTrading 212...
         importing_account: ייבוא חשבון Trading 212...
         checking_configuration: בדיקת הגדרות החשבונות...
         accounts_need_setup:
@@ -75,7 +75,7 @@ he:
     select_existing_account:
       title: חיבור חשבון Trading 212
       no_accounts_available: עדיין אין חשבונות Trading 212 זמינים שאינם מחוברים.
-      run_sync_hint: "לאחר שמירת מפתח ה-API, יש להפעיל סנכרון דרך הגדרות ← ספקים."
+      run_sync_hint: "לאחר שמירת מפתח הAPI, יש להפעיל סנכרון דרך הגדרות ← ספקים."
       wait_for_sync: יש להמתין לסיום הסנכרון שמאתר את החשבון.
       balance: יתרה
       link: חיבור
@@ -85,13 +85,13 @@ he:
     update:
       success: ההגדרות של Trading 212 עודכנו בהצלחה.
     destroy:
-      success: החיבור ל-Trading 212 תוזמן למחיקה.
+      success: החיבור לTrading 212 תוזמן למחיקה.
     select_accounts:
       not_configured: Trading 212 לא הוגדרה.
     link_existing_account:
       not_found: החשבון או הגדרות Trading 212 לא נמצאו.
-      only_manual_investment: אפשר לחבר ל-Trading 212 רק חשבונות השקעות ידניים.
-      already_linked: החשבון הזה ב-Trading 212 כבר מחובר.
+      only_manual_investment: אפשר לחבר לTrading 212 רק חשבונות השקעות ידניים.
+      already_linked: החשבון הזה בTrading 212 כבר מחובר.
       success: החיבור לחשבון Trading 212 בוצע בהצלחה.
       failed: חיבור חשבון Trading 212 נכשל.
     complete_account_setup:
